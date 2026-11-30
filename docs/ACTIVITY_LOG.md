@@ -6,6 +6,9 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Pending
 
+- [ ] **✍️ Text prüfen false alarm (2026-11-30):** "Mir hilft es, wenn ich deutsche Lieder
+  höre." gives `nomen-gross: deutsche` (`engine/textCheck.js`).
+
 - [ ] **📊 Alle Formen – learner review (asked 2026-10-22):** show the learner where the
   buttons are (card back, 🔁 Formen after an answer, 📋 Wortlisten row) and adjust.
   (`um·ziehen`: done 2026-10-22, the learner chose "ist umgezogen".)
@@ -183,6 +186,13 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-11-30 – 🧱 Sätze for Sprachen lernen and Kultur
+- Two new sets in `speaking/chunks.json`, each 11 sentences + one dialogue: 🔤 "Über das
+  Sprachenlernen sprechen" and 🎭 "Ausgehen: vorschlagen und überzeugen" (based on the
+  Kommunikation themes of Menschen A2 L13 and L19; sentences written by the agent).
+- Open: ✍️ Text prüfen flags "deutsche" in "wenn ich deutsche Lieder höre" as a noun that
+  needs a capital (false alarm). The sentence was reworded; the checker is unchanged.
 
 ### 2026-11-30 – Lektion 13–19: missing picture words, links, Woher? table (Menschen A2.2)
 - Checked the Lernwortschatz pages (Arbeitsbuch) and the Bildlexikon (Kursbuch) of

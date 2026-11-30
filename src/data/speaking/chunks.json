@@ -1414,5 +1414,187 @@
     ]
    }
   ]
+ },
+ {
+  "key": "sprachen-lernen",
+  "deck": "sprachen-lernen",
+  "icon": "🔤",
+  "title": "Über das Sprachenlernen sprechen",
+  "en": "Talking about learning languages",
+  "sentences": [
+   {
+    "de": "Als ich nach Deutschland gekommen bin, habe ich nur wenig verstanden.",
+    "en": "When I came to Germany, I understood only a little."
+   },
+   {
+    "de": "Ich lerne seit einem Jahr Deutsch.",
+    "en": "I have been learning German for a year."
+   },
+   {
+    "de": "Am wichtigsten ist für mich das Sprechen.",
+    "en": "The most important thing for me is speaking."
+   },
+   {
+    "de": "Neue Wörter schreibe ich immer auf.",
+    "en": "I always write new words down."
+   },
+   {
+    "de": "Ich wiederhole die Wörter jeden Abend.",
+    "en": "I repeat the words every evening."
+   },
+   {
+    "de": "So kann ich mir die Wörter gut merken.",
+    "en": "That way I can remember the words well."
+   },
+   {
+    "de": "Ich finde es wichtig, dass man viel spricht.",
+    "en": "I think it is important to speak a lot."
+   },
+   {
+    "de": "Mir hilft es, wenn ich Lieder auf Deutsch höre.",
+    "en": "It helps me when I listen to German songs."
+   },
+   {
+    "de": "Grammatikaufgaben finde ich manchmal schwer.",
+    "en": "I sometimes find grammar exercises hard."
+   },
+   {
+    "de": "Können Sie bitte meine Fehler korrigieren?",
+    "en": "Could you please correct my mistakes?"
+   },
+   {
+    "de": "Ich möchte so viel wie möglich üben.",
+    "en": "I want to practise as much as possible."
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Wie lernst du Deutsch?",
+    "en": "How do you learn German?",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Wie lange lernst du schon Deutsch?",
+      "en": "How long have you been learning German?"
+     },
+     {
+      "who": "B",
+      "de": "Seit einem Jahr. Als ich angekommen bin, konnte ich nur „Hallo“ sagen.",
+      "en": "For a year. When I arrived, I could only say “hello”."
+     },
+     {
+      "who": "A",
+      "de": "Und wie lernst du am liebsten?",
+      "en": "And how do you like to learn best?"
+     },
+     {
+      "who": "B",
+      "de": "Ich schaue Filme an und schreibe neue Wörter auf.",
+      "en": "I watch films and write new words down."
+     },
+     {
+      "who": "A",
+      "de": "Hast du noch einen Tipp für mich?",
+      "en": "Do you have another tip for me?"
+     },
+     {
+      "who": "B",
+      "de": "Sprich so oft wie möglich, auch wenn du Fehler machst.",
+      "en": "Speak as often as possible, even if you make mistakes."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "kultur",
+  "deck": "kultur",
+  "icon": "🎭",
+  "title": "Ausgehen: vorschlagen und überzeugen",
+  "en": "Going out: suggesting and persuading",
+  "sentences": [
+   {
+    "de": "Wollen wir am Samstag zusammen weggehen?",
+    "en": "Shall we go out together on Saturday?"
+   },
+   {
+    "de": "Ich habe da einen Vorschlag.",
+    "en": "I have a suggestion."
+   },
+   {
+    "de": "Im Club gibt es heute ein Konzert.",
+    "en": "There is a concert at the club today."
+   },
+   {
+    "de": "Das klingt nicht so spannend.",
+    "en": "That doesn't sound very exciting."
+   },
+   {
+    "de": "Also, ich weiß nicht.",
+    "en": "Well, I don't know."
+   },
+   {
+    "de": "Probier es doch einmal!",
+    "en": "Just give it a try!"
+   },
+   {
+    "de": "Das lohnt sich bestimmt.",
+    "en": "It's sure to be worth it."
+   },
+   {
+    "de": "Der Eintritt ist kostenlos.",
+    "en": "Admission is free."
+   },
+   {
+    "de": "Bist du gar nicht neugierig?",
+    "en": "Aren't you curious at all?"
+   },
+   {
+    "de": "Du hast recht, das ist mal etwas anderes.",
+    "en": "You're right, that is something different for a change."
+   },
+   {
+    "de": "Die Vorstellung dürfen wir nicht verpassen.",
+    "en": "We mustn't miss the performance."
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Kommst du mit?",
+    "en": "Are you coming along?",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Am Freitag gibt es einen Poetry Slam. Kommst du mit?",
+      "en": "There's a poetry slam on Friday. Are you coming?"
+     },
+     {
+      "who": "B",
+      "de": "Also, ich weiß nicht. Ist das nicht langweilig?",
+      "en": "Well, I don't know. Isn't that boring?"
+     },
+     {
+      "who": "A",
+      "de": "Nein, das Publikum stimmt am Ende ab. Das ist lustig.",
+      "en": "No, the audience votes at the end. It's fun."
+     },
+     {
+      "who": "B",
+      "de": "Und wie viel kostet der Eintritt?",
+      "en": "And how much is admission?"
+     },
+     {
+      "who": "A",
+      "de": "Nichts, er ist kostenlos. Probier es doch einmal!",
+      "en": "Nothing, it's free. Just give it a try!"
+     },
+     {
+      "who": "B",
+      "de": "Na gut, du hast mich überzeugt. Wann ist der Beginn?",
+      "en": "All right, you've convinced me. What time does it start?"
+     }
+    ]
+   }
+  ]
  }
 ]
