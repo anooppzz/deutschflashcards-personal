@@ -4158,6 +4158,8 @@
       },
       {
         "type": "table",
+        "id": "als",
+        "book": "Menschen A2 · Einheit 13 · S. 12",
         "title": {"de": "als: Nebensatz vor dem Hauptsatz", "en": "als: clause before the main clause"},
         "head": [{"de": "Nebensatz", "en": "Clause"}, {"de": "Hauptsatz", "en": "Main clause"}],
         "rows": [
@@ -4179,6 +4181,7 @@
       },
       {
         "type": "table",
+        "book": "Menschen A2 · Einheit 13 · S. 12",
         "title": {"de": "als: Hauptsatz vor dem Nebensatz", "en": "als: main clause before the clause"},
         "head": [{"de": "Hauptsatz", "en": "Main clause"}, {"de": "Nebensatz", "en": "Clause"}],
         "rows": [
@@ -5522,6 +5525,19 @@
             "de": "Kurzformen Wohin?: in + das = **ins**, an + das = **ans**, auf + das = **aufs**, zu + dem = **zum**, zu + der = **zur**. Wo?: in + dem = **im**, an + dem = **am**, bei + dem = **beim**.",
             "en": "Short forms for where to: in + das = **ins**, an + das = **ans**, auf + das = **aufs**, zu + dem = **zum**, zu + der = **zur**. For where: in + dem = **im**, an + dem = **am**, bei + dem = **beim**."
           }
+        ]
+      },
+      {
+        "type": "table",
+        "id": "woher",
+        "book": "Menschen A2 · Einheit 19 · S. 44",
+        "title": {"de": "Lokale Präpositionen: Woher? Wo? Wohin?", "en": "Local prepositions: where from? where? where to?"},
+        "head": [{"de": "Was?", "en": "What?"}, "Woher?", "Wo?", "Wohin?"],
+        "rows": [
+          [{"de": "Ort", "en": "place"}, {"t": "**aus dem** Kino", "en": "out of the cinema"}, {"t": "**im** Kino", "en": "at the cinema"}, {"t": "**ins** Kino", "en": "to the cinema"}],
+          [{"de": "Aktivität", "en": "activity"}, {"t": "**vom** Sport", "en": "from sport"}, {"t": "**beim** Sport", "en": "at sport"}, {"t": "**zum** Sport", "en": "to sport"}],
+          [{"de": "Person", "en": "person"}, {"t": "**vom** Arzt", "en": "from the doctor"}, {"t": "**beim** Arzt", "en": "at the doctor’s"}, {"t": "**zum** Arzt", "en": "to the doctor"}],
+          [{"de": "Name", "en": "name"}, {"t": "**von** Jana", "en": "from Jana’s"}, {"t": "**bei** Jana", "en": "at Jana’s"}, {"t": "**zu** Jana", "en": "to Jana’s"}]
         ]
       },
       {

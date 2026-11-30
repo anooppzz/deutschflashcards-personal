@@ -19,7 +19,7 @@ was done, newest first. Every change adds a log entry here in the same commit
   showed no page number except p. 97 (Kommunikation box). The `book` labels say only
   "Menschen A2 · Einheit 17" – add the pages if the learner tells us.
 
-- [ ] **📌 grammarTopics for older chapters:** Hotel 2 (2026-11-11) and Unterwegs (2026-11-17) have them. Add
+- [ ] **📌 grammarTopics for older chapters:** Einheit 13–19 have them (2026-11-30). Add
   them when the learner works on a chapter or sends its grammar page – from the book's
   boxes, not guessed. Add `id`/`book` to the sections they point at.
 
@@ -183,6 +183,29 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-11-30 – Lektion 13–19: missing picture words, links, Woher? table (Menschen A2.2)
+- Checked the Lernwortschatz pages (Arbeitsbuch) and the Bildlexikon (Kursbuch) of
+  Lektion 13–19 against the app.
+- 25 new cards (Bildlexikon words that were nowhere in the app).
+- 17 existing cards linked with `alsoCards`: Zeitschrift, Fehler, Lied, Film (Sprachen
+  lernen); denken, Post, Adresse, Briefumschlag, Postkarte (Post & Pakete); Schwimmbad, Bar,
+  Restaurant (Hotel 2); Wagen, Motorrad (Unterwegs); sprechen (Wetter & Klima); Konzert,
+  Vortrag (Kultur).
+- Grammar: new section `praep-ort#woher` (S. 44); 📌 `grammarTopics` for Sprachen lernen,
+  Post & Pakete, Medien, Kultur.
+- Example sentences and meanings of the new cards are written by the agent, not from the book.
+
+| 📍 Book | App |
+|---|---|
+| L13 Bildlexikon | 🔤 Sprachen lernen |
+| L14 Bildlexikon | 📦 Post & Pakete |
+| L15 Fernbedienung | Medien |
+| L16 Sauna | Hotel 2 |
+| L17 Schiff, Kfz-Werkstatt | Unterwegs |
+| L18 Hoch, Tief, Frost, Hagel | Wetter & Klima |
+| L19 Veranstaltungen | 🎭 Kultur |
+| L19 Woher? box | 📖 Grammatik → Woher? Wo? Wohin? |
 
 ### 2026-11-30 – alsoCards works for every deck; Kultur now links nennen, unternehmen, weggehen
 - The learner noticed `nennen`, `unternehmen`, `weggehen` (and others) were missing from 🎭 Kultur. I had

@@ -12754,7 +12754,81 @@
         "note": "der Abschnitt = section · der Absatz = paragraph",
         "level": "A2",
         "source": "KI-Eingang · 2026-10-21"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Vokabelkärtchen",
+        "sub": "Pl. -",
+        "english": "vocabulary card, flashcard",
+        "example": "Ich schreibe das neue Wort auf ein Vokabelkärtchen.",
+        "exampleEn": "I write the new word on a vocabulary card.",
+        "note": "Vokabelkärtchen schreiben = to make flashcards",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 13"
+      },
+      {
+        "type": "v",
+        "front": "mit·singen",
+        "sub": "hat mitgesungen",
+        "english": "to sing along",
+        "example": "Ich singe bei deutschen Liedern gern mit.",
+        "exampleEn": "I like singing along to German songs.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 13",
+        "forms": {
+          "praes": "singt mit",
+          "praet": "sang mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zeichnen",
+        "sub": "hat gezeichnet",
+        "english": "to draw",
+        "example": "Ich zeichne kleine Bilder zu neuen Wörtern.",
+        "exampleEn": "I draw little pictures for new words.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 13",
+        "forms": {
+          "praes": "zeichnet",
+          "praet": "zeichnete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·sprechen",
+        "sub": "hat nachgesprochen",
+        "english": "to repeat (say after someone)",
+        "example": "Bitte sprechen Sie den Satz nach.",
+        "exampleEn": "Please repeat the sentence.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 13",
+        "forms": {
+          "praes": "spricht nach",
+          "praet": "sprach nach"
+        }
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Grammatikaufgabe",
+        "sub": "Pl. -n",
+        "english": "grammar exercise",
+        "example": "Am Abend löse ich eine Grammatikaufgabe.",
+        "exampleEn": "In the evening I do a grammar exercise.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 13"
       }
+    ],
+    "alsoCards": [
+      "essen-mengen::die Zeitschrift",
+      "lebensmittel-einkaufen::der Fehler",
+      "ausbildung::das Lied",
+      "freizeit::der Film"
+    ],
+    "grammarTopics": [
+      "nebensatz#als"
     ]
   },
   {
@@ -13205,7 +13279,39 @@
           "praes": "legt",
           "praet": "legte"
         }
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Brief",
+        "sub": "Pl. -e",
+        "english": "letter",
+        "example": "Ich schreibe meiner Oma einen Brief.",
+        "exampleEn": "I am writing my grandma a letter.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 14"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Karton",
+        "sub": "Pl. -s",
+        "english": "cardboard box",
+        "example": "Die Geschenke liegen in einem Karton.",
+        "exampleEn": "The presents are in a cardboard box.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 14"
       }
+    ],
+    "alsoCards": [
+      "meintag::denken",
+      "gesundheit-fitness::die Post",
+      "dinge::die Adresse",
+      "firma-produkte::der Briefumschlag",
+      "tourismus2::die Postkarte"
+    ],
+    "grammarTopics": [
+      "passiv-praesens"
     ]
   },
   {
@@ -13744,7 +13850,21 @@
         "grammar": [
           "konnektoren-adverbien"
         ]
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Fernbedienung",
+        "sub": "Pl. -en",
+        "english": "remote control",
+        "example": "Wo ist die Fernbedienung?",
+        "exampleEn": "Where is the remote control?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 15"
       }
+    ],
+    "grammarTopics": [
+      "verben-dativ-akkusativ"
     ]
   },
   {
@@ -13759,7 +13879,10 @@
       "praep-ort#weg-beschreiben"
     ],
     "alsoCards": [
-      "persoenlich::angenehm"
+      "persoenlich::angenehm",
+      "stadt::das Schwimmbad",
+      "stadt::die Bar",
+      "stadt::das Restaurant"
     ],
     "cards": [
       {
@@ -14050,6 +14173,17 @@
         "exampleEn": "There's free Wi-Fi everywhere in the hotel.",
         "level": "A2",
         "source": "Menschen A2 · Einheit 16"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Sauna",
+        "sub": "Pl. Saunen",
+        "english": "sauna",
+        "example": "Die Sauna ist neben dem Schwimmbad.",
+        "exampleEn": "The sauna is next to the swimming pool.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 16"
       }
     ]
   },
@@ -14066,7 +14200,9 @@
     ],
     "alsoCards": [
       "tourismus2::wechseln",
-      "meintag::müde"
+      "meintag::müde",
+      "arbeitsleben::der Wagen",
+      "ausbildung::das Motorrad"
     ],
     "cards": [
       {
@@ -14435,6 +14571,29 @@
         "note": "der Reifen + die Panne",
         "level": "A2",
         "source": "KI-Eingang · 2026-11-25"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Schiff",
+        "sub": "Pl. -e",
+        "english": "ship",
+        "example": "Wir fahren mit dem Schiff auf die Insel.",
+        "exampleEn": "We are going to the island by ship.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 17"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Kfz-Werkstatt",
+        "sub": "Pl. ¨-en",
+        "english": "car repair shop, garage",
+        "example": "Mein Auto ist in der Kfz-Werkstatt.",
+        "exampleEn": "My car is at the garage.",
+        "note": "Kfz = Kraftfahrzeug (motor vehicle)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 17"
       }
     ]
   },
@@ -14461,7 +14620,8 @@
       "wetter::regnen",
       "wetter::schneien",
       "essen-mengen::durchschnittlich",
-      "persoenlich::sonst"
+      "persoenlich::sonst",
+      "irregular::sprechen"
     ],
     "cards": [
       {
@@ -14879,6 +15039,52 @@
         "exampleEn": "In the desert it's hot by day and cold at night.",
         "level": "A2",
         "source": "KI-Eingang · 2026-11-25"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Hoch",
+        "sub": "Pl. -s",
+        "english": "high-pressure area",
+        "example": "Das Hoch bringt uns viel Sonne.",
+        "exampleEn": "The high brings us lots of sunshine.",
+        "note": "↔ das Tief",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 18"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Tief",
+        "sub": "Pl. -s",
+        "english": "low-pressure area",
+        "example": "Das Tief bringt Wolken und Regen.",
+        "exampleEn": "The low brings clouds and rain.",
+        "note": "↔ das Hoch",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 18"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Frost",
+        "sub": "kein Plural",
+        "english": "frost",
+        "example": "In der Nacht gibt es Frost.",
+        "exampleEn": "There will be frost tonight.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 18"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Hagel",
+        "sub": "kein Plural",
+        "english": "hail",
+        "example": "Der Hagel hat unser Auto beschädigt.",
+        "exampleEn": "The hail damaged our car.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 18"
       }
     ]
   },
@@ -14892,7 +15098,9 @@
       "tourismus2::der Club",
       "irregular::weggehen",
       "irregular::unternehmen",
-      "irregular::nennen"
+      "irregular::nennen",
+      "stadt::das Konzert",
+      "veranstaltungen::der Vortrag"
     ],
     "cards": [
       {
@@ -15220,7 +15428,120 @@
         "note": "≈ Quatsch! (informal)",
         "level": "A2",
         "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Lesung",
+        "sub": "Pl. -en",
+        "english": "reading (author reads aloud)",
+        "example": "Heute Abend gibt es eine Lesung in der Bibliothek.",
+        "exampleEn": "There is a reading at the library tonight.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Vernissage",
+        "sub": "Pl. -n",
+        "english": "exhibition opening",
+        "example": "Wir sind zur Vernissage eingeladen.",
+        "exampleEn": "We are invited to the exhibition opening.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Poetry Slam",
+        "sub": "Pl. -s",
+        "english": "poetry slam",
+        "example": "Beim Poetry Slam stimmt das Publikum ab.",
+        "exampleEn": "At the poetry slam the audience votes.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Puppentheater",
+        "sub": "Pl. -",
+        "english": "puppet theatre",
+        "example": "Die Kinder lieben das Puppentheater.",
+        "exampleEn": "The children love the puppet theatre.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Ballett",
+        "sub": "Pl. -e",
+        "english": "ballet",
+        "example": "Meine Tochter möchte das Ballett sehen.",
+        "exampleEn": "My daughter would like to see the ballet.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Oper",
+        "sub": "Pl. -n",
+        "english": "opera; opera house",
+        "example": "Am Samstag gehen wir in die Oper.",
+        "exampleEn": "On Saturday we are going to the opera.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Musical",
+        "sub": "Pl. -s",
+        "english": "musical",
+        "example": "Das Musical war ausgezeichnet.",
+        "exampleEn": "The musical was excellent.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Zirkus",
+        "sub": "Pl. -se",
+        "english": "circus",
+        "example": "Im Zirkus gibt es Clowns und Artisten.",
+        "exampleEn": "At the circus there are clowns and acrobats.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Stadtspaziergang",
+        "sub": "Pl. ¨-e",
+        "english": "city walking tour",
+        "example": "Der Stadtspaziergang beginnt um 14 Uhr.",
+        "exampleEn": "The city walk starts at 2 pm.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Fotoworkshop",
+        "sub": "Pl. -s",
+        "english": "photography workshop",
+        "example": "Ich habe mich für den Fotoworkshop angemeldet.",
+        "exampleEn": "I have signed up for the photography workshop.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
       }
+    ],
+    "grammarTopics": [
+      "praep-ort#woher"
     ]
   },
   {
