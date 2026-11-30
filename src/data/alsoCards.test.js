@@ -7,7 +7,7 @@ describe("alsoCards", () => {
 
   it("name only chapter cards that exist (renamed a card? update its id here too)", () => {
     const missing = withAlso.flatMap((t) => t.alsoCards
-      .filter((id) => !alsoCardsOf(t.key).some(({ deck, raw }) => `${deck}::${raw.front}` === id))
+      .filter((id) => !alsoCardsOf(t.key).some(({ deck, raw }) => `${deck}::${raw.front || raw.infinitiv}` === id))
       .map((id) => `${t.key}: ${id}`));
     expect(missing).toEqual([]);
   });
@@ -16,8 +16,8 @@ describe("alsoCards", () => {
     const bad = withAlso.flatMap((t) => {
       const own = new Set(t.cards.map((c) => c.front));
       return alsoCardsOf(t.key)
-        .filter(({ deck, raw }) => deck === t.key || own.has(raw.front))
-        .map(({ raw }) => `${t.key}: ${raw.front}`)
+        .filter(({ deck, raw }) => deck === t.key || own.has(raw.front || raw.infinitiv))
+        .map(({ raw }) => `${t.key}: ${raw.front || raw.infinitiv}`)
         .concat(new Set(t.alsoCards).size === t.alsoCards.length ? [] : [`${t.key}: repeated id`]);
     });
     expect(bad).toEqual([]);

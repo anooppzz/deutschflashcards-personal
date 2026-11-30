@@ -66,10 +66,15 @@ npm run ids:update  # after adding/renaming/removing cards (see rule 6b)
    result is the check then.)
 5. **Update `docs/ACTIVITY_LOG.md` in the same commit:** add a log entry, and add or
    close items under "Pending".
-6. **Never duplicate cards.** Search all decks for a word before adding it; if the
-   chapter's page lists it, link it with `alsoCards` (see below) instead of a copy. Words may
-   exist in another chapter; adding the same word to a new chapter is fine only when
-   the learner asks for it (progress is tracked per chapter).
+6. **Never duplicate cards – and never silently leave a word out.** Search ALL decks for
+   every word of a textbook page before adding anything, **including 🎵 Irregular and the
+   inseparable/haushalt/verkehr/kleidung decks (those use `infinitiv`, not `front`)**. A word
+   that already exists is **linked into the new chapter with `alsoCards`** (`"irregular::nennen"`,
+   `"tourismus2::der Club"` – any deck works), so it shows in the chapter, with the same progress.
+   Do not skip it, do not copy it. In the reply and the log, list every linked word
+   ("already in the app → linked"). Adding a copy to a new chapter is only for when the
+   learner asks; `src/data/crossChapterDupes.test.js` fails on a new copy (its KNOWN list is
+   the old ones).
 6b. **Never lose the learner's progress.** Progress is stored per card id
    (`deck::front`). Changing a `front` (even a typo), moving a card to another chapter
    or deleting it: add `"old-id": "new-id"` (or `"old-id": null` for a deletion) to

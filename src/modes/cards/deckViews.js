@@ -35,6 +35,20 @@ const typedView = (key, icon, label, rawCards, banner) => {
   };
 };
 
+// a card shown from another deck: chapter cards as they are; irregular / inseparable
+// verbs are stored differently, so give them the shape their own deck view uses
+const alsoShape = ({ deck, raw }) => {
+  if (deck === "irregular") {
+    return { type: "v", front: raw.infinitiv, sub: `${raw.präteritum} · ${raw.hilfsverb} ${raw.partizip}`, english: raw.english,
+      example: raw.example, exampleEn: raw.exampleEn, note: raw.note, level: raw.level, source: raw.source, group: raw.group, deck };
+  }
+  if (deck === "inseparable") {
+    return { type: "v", front: raw.infinitiv, sub: `hat ${raw.partizip}`, english: raw.english,
+      example: raw.example, exampleEn: raw.exampleEn, level: raw.level, source: raw.source, tip: raw.tip, deck };
+  }
+  return { ...raw, deck };
+};
+
 const GROUP_KEYS = Object.keys(GROUP_COLORS);
 
 export const buildDeckViews = () => {
@@ -71,7 +85,7 @@ export const buildDeckViews = () => {
     ...EXTRA_TOPICS.map((t) => {
       // the chapter's own cards, then the ones it shows from other chapters
       // (they keep their deck, so their id and progress)
-      const cards = [...t.cards, ...alsoCardsOf(t.key).map(({ deck, raw }) => ({ ...raw, deck }))];
+      const cards = [...t.cards, ...alsoCardsOf(t.key).map(alsoShape)];
       return typedView(t.key, t.icon, t.label, cards,
         t.note ? { text: `${t.icon} ${t.note} · ${cards.length} Karten`, bg: "#16202a", color: "#8fb8d8" } : undefined);
     }),

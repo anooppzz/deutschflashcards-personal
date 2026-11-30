@@ -56,7 +56,12 @@ export const EXTRA_BY_KEY = Object.fromEntries(EXTRA_TOPICS.map((t) => [t.key, t
 // ("alsoCards": ["deck::front", …]) - the same card, never a copy: it keeps
 // its own id, so its progress is shared. For a textbook page that lists a
 // word the app already has elsewhere.
-const EXTRA_CARD_BY_ID = new Map(EXTRA_TOPICS.flatMap((t) => t.cards.map((c) => [`${t.key}::${c.front}`, { deck: t.key, raw: c }])));
+// Any deck works: a chapter, or 🎵 Irregular / inseparable / haushalt / verkehr / kleidung
+// (`raw` is the card as stored there, e.g. an irregular verb has `infinitiv`).
+const EXTRA_CARD_BY_ID = new Map([
+  ...EXTRA_TOPICS.flatMap((t) => t.cards.map((c) => [`${t.key}::${c.front}`, { deck: t.key, raw: c }])),
+  ...Object.entries(DECK_SOURCE).flatMap(([deck, cards]) => cards.map((c) => [`${deck}::${c.front || c.infinitiv}`, { deck, raw: c }])),
+]);
 export const alsoCardsOf = (key) => (EXTRA_BY_KEY[key]?.alsoCards || []).map((id) => EXTRA_CARD_BY_ID.get(id)).filter(Boolean);
 
 // 📋 Word lists from other books (data/lists/lists.json): each row names

@@ -570,7 +570,7 @@ function App() {
       else {
         const t = EXTRA_BY_KEY[onlyTab];
         const own = (deck) => (c) => ({ deck, front: c.front, type: c.type, gender: c.gender, english: c.english, example: c.example, exampleEn: c.exampleEn, level: c.level, source: c.source });
-        base = t ? [...t.cards.map(own(onlyTab)), ...alsoCardsOf(onlyTab).map(({ deck, raw }) => own(deck)(raw))] : [];
+        base = t ? [...t.cards.map(own(onlyTab)), ...alsoCardsOf(onlyTab).map(({ deck, raw }) => (deck in EXTRA_BY_KEY ? own(deck)(raw) : normalizeCard(deck, raw)))] : [];
       }
     }
     return base

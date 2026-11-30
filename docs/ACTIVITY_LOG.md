@@ -184,6 +184,16 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Log
 
+### 2026-11-30 – alsoCards works for every deck; Kultur now links nennen, unternehmen, weggehen
+- The learner noticed `nennen`, `unternehmen`, `weggehen` (and others) were missing from 🎭 Kultur. I had
+  left them out because `alsoCards` only knew chapter cards. Now `alsoCardsOf` (data/index.js) resolves ids
+  from every deck (🎵 Irregular, inseparable, haushalt, verkehr, kleidung too); Karten mode
+  (modes/cards/deckViews.js `alsoShape`) and the other modes (App.jsx) show them with the 🔗 badge.
+- Kultur `alsoCards`: der Club, weggehen, unternehmen, nennen (the only words of the page that exist
+  elsewhere – I searched irregular/inseparable by `infinitiv` too). No copies; progress is shared.
+- CLAUDE.md rule 6 rewritten: search all decks, link instead of skipping or copying, report every link.
+  New test `crossChapterDupes.test.js` fails on a new cross-deck duplicate (31 old ones are in KNOWN).
+
 ### 2026-11-30 – Einheit 19 Lernwortschatz (Menschen A2, S. 157)
 - **New chapter `kultur`** "Kultur" 🎭 (`added` 2026-11-30 → 🆕 banner), 27 cards: der Beginn, das Publikum,
   der Spaziergang, die Vorstellung, die Liebe; eröffnen, verlängern, verpassen, überzeugen, lohnen (sich),

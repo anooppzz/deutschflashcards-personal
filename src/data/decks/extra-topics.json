@@ -14889,7 +14889,10 @@
     "added": "2026-11-30",
     "note": "Konzert, Theater, Club · Meinung sagen · positiv / negativ",
     "alsoCards": [
-      "tourismus2::der Club"
+      "tourismus2::der Club",
+      "irregular::weggehen",
+      "irregular::unternehmen",
+      "irregular::nennen"
     ],
     "cards": [
       {
