@@ -6,9 +6,6 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Pending
 
-- [ ] **✍️ Text prüfen false alarm (2026-11-30):** "Mir hilft es, wenn ich deutsche Lieder
-  höre." gives `nomen-gross: deutsche` (`engine/textCheck.js`).
-
 - [ ] **📊 Alle Formen – learner review (asked 2026-10-22):** show the learner where the
   buttons are (card back, 🔁 Formen after an answer, 📋 Wortlisten row) and adjust.
   (`um·ziehen`: done 2026-10-22, the learner chose "ist umgezogen".)
@@ -186,6 +183,13 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-11-30 – ✍️ Text prüfen: "deutsche Lieder" no longer flagged
+- Cause: the card *der/die Deutsche* made every lowercase "deutsche" a noun unless an
+  article stood before it.
+- Fix (`engine/textCheck.js`): a noun made from an adjective (der/die …e) directly before a
+  capitalised word is read as the adjective. Test added.
+- Limit: "viele deutsche Suppe lieben" (the person, then an object) is now not flagged.
 
 ### 2026-11-30 – 🧱 Sätze for Sprachen lernen and Kultur
 - Two new sets in `speaking/chunks.json`, each 11 sentences + one dialogue: 🔤 "Über das

@@ -20,6 +20,12 @@ describe("Fehler-Check", () => {
     expect(fixes("Wir essen um acht. Ich liebe dich.", "nomen-gross")).toEqual([]);
   });
 
+  it("1 Nomen groß: „deutsche Lieder“ is an adjective, „viele deutsche“ alone is the noun", () => {
+    expect(fixes("Wenn ich deutsche Lieder höre, lerne ich. Er hat deutsche Freunde.", "nomen-gross")).toEqual([]);
+    expect(fixes("Hier wohnen viele nette deutsche.", "nomen-gross")).toEqual(["Deutsche"]);
+    expect(fixes("Ich kenne eine deutsche.", "nomen-gross")).toEqual(["Deutsche"]);
+  });
+
   it("2 Verben konjugiert: the form fits the pronoun", () => {
     expect(fixes("Ich gehen nach Hause.", "verb-konjugiert")).toEqual(["Ich gehe"]);
     expect(fixes("Morgen fahren ich nach Berlin.", "verb-konjugiert")).toEqual(["fahre ich"]);

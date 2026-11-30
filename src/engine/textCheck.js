@@ -128,11 +128,11 @@ export const inflect = (base, end) => {
 // present / sameTense: a form → the six forms (to suggest the right one) ·
 // participle: "gefällt" → "gefallen" · lemma: "fuhr" → "fahren" ·
 // dativeForms: every form of helfen, gefallen … · notNouns: words that are
-// never nouns
+// never nouns · nominalised: nouns made from an adjective (der/die Deutsche)
 const emptyLexicon = () => ({
   nouns: new Map(), nounInfo: new Map(), plurals: new Map(), adjectives: new Map(), notNouns: new Set(FUNCTION_WORDS),
   persons: new Map(), present: new Map(), sameTense: new Map(), participle: new Map(), participles: new Set(),
-  lemma: new Map(), dativeForms: new Set(),
+  lemma: new Map(), dativeForms: new Set(), nominalised: new Set(),
 });
 // a copy to add to (Wiktionary words for one text)
 const copyLexicon = (lex) => Object.fromEntries(Object.entries(lex).map(([k, v]) => [k, v instanceof Map ? new Map(v) : new Set(v)]));
@@ -209,6 +209,7 @@ export const buildLexicon = (cards, verbForms, opts = {}) => {
     if (c.type === "n") {
       const m = c.front.match(/^(?:der\/die|der|die|das)\s+([\p{Lu}][\p{L}-]*)$/u);
       if (m) addNoun(lex, m[1], c.gender, pluralOf(c), /^nur Plural/.test(c.sub || "")); // die Eltern, die Möbel: plural only
+      if (m && c.gender === "der/die" && m[1].endsWith("e")) lex.nominalised.add(m[1].toLowerCase());
     } else {
       if (c.type === "adj") addAdjective(lex, c.front);
       for (const w of c.front.replace(/·/g, "").match(WORD) || []) if (!/^\p{Lu}/u.test(w)) lex.notNouns.add(w.toLowerCase());
@@ -280,6 +281,8 @@ const nounCaps = (words, lex) => words.flatMap((w, i) => {
   if (!/^\p{Ll}/u.test(w.t) || lex.notNouns.has(w.lo) || lex.adjectives.has(w.lo)) return [];
   // „eine junge Frau“, „das deutsche Alphabet“: an adjective before a noun
   if (words[i + 1] && /^\p{Lu}/u.test(words[i + 1].t) && words[i - 1] && isDeterminer(words[i - 1].lo)) return [];
+  // „deutsche Lieder“: before a noun it is the adjective, even without an article
+  if (lex.nominalised.has(w.lo) && words[i + 1] && /^\p{Lu}/u.test(words[i + 1].t)) return [];
   const noun = lex.nouns.get(w.lo);
   return noun ? [mark(words, i, i, "error", `${w.t} → ${noun}`, "A noun: capital letter.", noun)] : [];
 });
