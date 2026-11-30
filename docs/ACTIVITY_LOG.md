@@ -184,6 +184,12 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Log
 
+### 2026-11-30 – Ignore the local textbook PDFs
+- `.gitignore`: added `Menschen/` (textbook PDFs on the learner's computer; the repo is
+  public, so they must never be committed). No app change.
+- Local checks not run: Node.js isn't installed on that computer; the Actions run
+  (tests + build) covers it.
+
 ### 2026-11-30 – Einheit 19 Lernwortschatz (Menschen A2, S. 157)
 - **New chapter `kultur`** "Kultur" 🎭 (`added` 2026-11-30 → 🆕 banner), 27 cards: der Beginn, das Publikum,
   der Spaziergang, die Vorstellung, die Liebe; eröffnen, verlängern, verpassen, überzeugen, lohnen (sich),
