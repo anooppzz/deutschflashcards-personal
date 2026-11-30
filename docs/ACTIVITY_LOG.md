@@ -184,6 +184,24 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Log
 
+### 2026-11-30 – Einheit 19 Lernwortschatz (Menschen A2, S. 157)
+- **New chapter `kultur`** "Kultur" 🎭 (`added` 2026-11-30 → 🆕 banner), 27 cards: der Beginn, das Publikum,
+  der Spaziergang, die Vorstellung, die Liebe; eröffnen, verlängern, verpassen, überzeugen, lohnen (sich),
+  probieren, recht haben, versuchen, ab·stimmen, neugierig sein, wahr sein; ausgezeichnet, beliebt,
+  klassisch, kostenlos (A: gratis), kulturell, negativ, positiv; Na ja., Schon gut., Unsinn!
+- Already in the app: der Club (Tourismus 2) → `alsoCards`; weggehen, unternehmen, nennen are in 🎵 Irregular
+  (not linkable as `alsoCards`, same as in Einheit 18). The book's dictionary box (ausgezeichnet, Syn.: klasse,
+  prima, toll) is in that card's note. Picture captions were not made into cards.
+- Unsure: `abstimmen` has no forms on the page – I used "hat abgestimmt" (separable). `Beginn`/`Liebe` shown
+  with "kein Plural" (the page gives none). No grammar photo yet, so no `grammarTopics`.
+- 📰 Lesen "Ein Abend im Club".
+
+| Book box | In the app |
+|---|---|
+| Lernwortschatz Einheit 19 | 🃏 Lernen → 📚 Themen → 🎭 Kultur |
+| weggehen / unternehmen / nennen | 🎵 Irregular (already there) |
+| Lesetext | ☰ Mehr → 📰 Lesen → Ein Abend im Club |
+
 ### 2026-11-25 – KI-Eingang 2026-11-25: 16 new cards
 - 18 searched words → 16 new cards (Geschichte ×2 and Gasanschlüsse/anschlüsse merged; plötzlich was
   already there). Into chapters: die Reifenpanne (Unterwegs), die Wüste (Wetter & Klima), das Pferd

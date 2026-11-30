@@ -14883,6 +14883,344 @@
     ]
   },
   {
+    "key": "kultur",
+    "icon": "🎭",
+    "label": "Kultur",
+    "added": "2026-11-30",
+    "note": "Konzert, Theater, Club · Meinung sagen · positiv / negativ",
+    "alsoCards": [
+      "tourismus2::der Club"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Beginn",
+        "sub": "kein Plural",
+        "english": "beginning, start",
+        "example": "Der Beginn des Konzerts ist um 20 Uhr.",
+        "exampleEn": "The concert starts at 8 pm.",
+        "note": "der Beginn = beginnen (to begin)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Publikum",
+        "sub": "kein Plural",
+        "english": "audience, the public",
+        "example": "Das Publikum klatscht laut.",
+        "exampleEn": "The audience claps loudly.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Spaziergang",
+        "sub": "Pl. ¨-e",
+        "english": "walk, stroll",
+        "example": "Am Sonntag machen wir einen Spaziergang im Park.",
+        "exampleEn": "On Sunday we're going for a walk in the park.",
+        "note": "einen Spaziergang machen = to go for a walk",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Vorstellung",
+        "sub": "Pl. -en",
+        "english": "performance, show; introduction",
+        "example": "Die Vorstellung im Theater beginnt um acht.",
+        "exampleEn": "The performance at the theatre starts at eight.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Liebe",
+        "sub": "kein Plural",
+        "english": "love",
+        "example": "Der Film erzählt eine Geschichte über die Liebe.",
+        "exampleEn": "The film tells a story about love.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "v",
+        "front": "eröffnen",
+        "sub": "hat eröffnet",
+        "english": "to open (officially)",
+        "example": "Der Bürgermeister eröffnet das neue Theater.",
+        "exampleEn": "The mayor opens the new theatre.",
+        "note": "eröffnen = opening an event/shop; öffnen = just open a door",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "eröffnet",
+          "praet": "eröffnete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verlängern",
+        "sub": "hat verlängert",
+        "english": "to extend, to prolong",
+        "example": "Der Club verlängert die Öffnungszeiten.",
+        "exampleEn": "The club extends its opening hours.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "verlängert",
+          "praet": "verlängerte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verpassen",
+        "sub": "hat verpasst",
+        "english": "to miss (a train, an event)",
+        "example": "Ich habe den Bus leider verpasst.",
+        "exampleEn": "Unfortunately I missed the bus.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "verpasst",
+          "praet": "verpasste"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überzeugen",
+        "sub": "hat überzeugt",
+        "english": "to convince",
+        "example": "Der Film hat mich nicht überzeugt.",
+        "exampleEn": "The film didn't convince me.",
+        "note": "jemanden überzeugen (Akk.) · nicht trennbar",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "überzeugt",
+          "praet": "überzeugte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "lohnen (sich)",
+        "sub": "hat sich gelohnt",
+        "english": "to be worth it",
+        "example": "Der Ausflug lohnt sich.",
+        "exampleEn": "The trip is worth it.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "lohnt sich",
+          "praet": "lohnte sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "probieren",
+        "sub": "hat probiert",
+        "english": "to try, to taste",
+        "example": "Möchten Sie den Kuchen probieren?",
+        "exampleEn": "Would you like to try the cake?",
+        "note": "etwas probieren (Akk.)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "probiert",
+          "praet": "probierte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "recht haben",
+        "sub": "hat recht gehabt",
+        "english": "to be right",
+        "example": "Du hast recht, das ist eine gute Idee.",
+        "exampleEn": "You're right, that is a good idea.",
+        "note": "↔ unrecht haben (to be wrong)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "hat recht",
+          "praet": "hatte recht"
+        }
+      },
+      {
+        "type": "v",
+        "front": "versuchen",
+        "sub": "hat versucht",
+        "english": "to try, to attempt",
+        "example": "Ich versuche, früher aufzustehen.",
+        "exampleEn": "I'm trying to get up earlier.",
+        "note": "etwas versuchen (Akk.) · versuchen + zu + Inf.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "versucht",
+          "praet": "versuchte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·stimmen",
+        "sub": "hat abgestimmt",
+        "english": "to vote",
+        "example": "Wir stimmen heute über den Plan ab.",
+        "exampleEn": "We're voting on the plan today.",
+        "note": "trennbar · abstimmen über + Akk. (also: to coordinate)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "stimmt ab",
+          "praet": "stimmte ab"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "ausgezeichnet",
+        "sub": "↔ schlecht",
+        "english": "excellent, outstanding",
+        "example": "Das Essen im Restaurant war ausgezeichnet.",
+        "exampleEn": "The food at the restaurant was excellent.",
+        "note": "Syn.: sehr gut, klasse, prima, toll",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "beliebt",
+        "sub": "↔ unbeliebt",
+        "english": "popular, well-liked",
+        "example": "Dieses Café ist bei jungen Leuten sehr beliebt.",
+        "exampleEn": "This café is very popular with young people.",
+        "note": "bei + Dat. beliebt sein",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "klassisch",
+        "sub": "",
+        "english": "classical; classic",
+        "example": "Ich höre gern klassische Musik.",
+        "exampleEn": "I like listening to classical music.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "kostenlos",
+        "sub": "A: auch: gratis",
+        "english": "free (of charge)",
+        "example": "Der Eintritt für Kinder ist kostenlos.",
+        "exampleEn": "Admission is free for children.",
+        "note": "kostenlos = ohne Kosten",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "kulturell",
+        "sub": "",
+        "english": "cultural",
+        "example": "Die Stadt hat ein großes kulturelles Angebot.",
+        "exampleEn": "The city has a wide cultural offering.",
+        "note": "die Kultur → kulturell",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "negativ",
+        "sub": "↔ positiv",
+        "english": "negative",
+        "example": "Er hat eine negative Meinung über den Film.",
+        "exampleEn": "He has a negative opinion of the film.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "adj",
+        "front": "positiv",
+        "sub": "↔ negativ",
+        "english": "positive",
+        "example": "Das Publikum war sehr positiv.",
+        "exampleEn": "The audience was very positive.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "v",
+        "front": "neugierig sein",
+        "sub": "ist neugierig gewesen",
+        "english": "to be curious",
+        "example": "Ich bin sehr neugierig: Wie war das Konzert?",
+        "exampleEn": "I'm very curious: how was the concert?",
+        "note": "neugierig sein (auf + Akk.)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "ist neugierig",
+          "praet": "war neugierig"
+        }
+      },
+      {
+        "type": "v",
+        "front": "wahr sein",
+        "sub": "ist wahr gewesen",
+        "english": "to be true",
+        "example": "Ist das wirklich wahr?",
+        "exampleEn": "Is that really true?",
+        "note": "↔ falsch sein · die Wahrheit = the truth",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19",
+        "forms": {
+          "praes": "ist wahr",
+          "praet": "war wahr"
+        }
+      },
+      {
+        "type": "sonst",
+        "front": "Na ja.",
+        "sub": "",
+        "english": "Well … (not so convinced)",
+        "example": "Gefällt dir der Film? – Na ja.",
+        "exampleEn": "Do you like the film? – Well …",
+        "note": "Zeigt: nicht ganz überzeugt, so lala",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "sonst",
+        "front": "Schon gut.",
+        "sub": "",
+        "english": "It's OK. / Never mind.",
+        "example": "Entschuldigung! – Schon gut.",
+        "exampleEn": "Sorry! – It's fine.",
+        "note": "Antwort auf eine Entschuldigung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      },
+      {
+        "type": "sonst",
+        "front": "Unsinn!",
+        "sub": "",
+        "english": "Nonsense!",
+        "example": "Das stimmt nicht, das ist Unsinn!",
+        "exampleEn": "That's not true, that's nonsense!",
+        "note": "≈ Quatsch! (informal)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 19"
+      }
+    ]
+  },
+  {
     "key": "ki-eingang",
     "icon": "📥",
     "label": "Aus dem KI-Eingang",

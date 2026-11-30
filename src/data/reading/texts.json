@@ -1404,5 +1404,43 @@
     "answer": "von Schnee"
    }
   ]
+ },
+ {
+  "key": "kultur",
+  "level": "A2",
+  "deck": "kultur",
+  "title": "Ein Abend im Club",
+  "paragraphs": [
+   "Lena und Tom wollen am Samstag etwas [[unternehmen]]. Tom ist [[neugierig|neugierig sein]]: Im neuen Club gibt es heute eine [[Vorstellung|die Vorstellung]]. Der [[Beginn|der Beginn]] ist um 20 Uhr, und der Eintritt ist [[kostenlos]].",
+   "Das [[Publikum|das Publikum]] ist jung und die Musik ist [[klassisch]]. Lena findet den Abend [[ausgezeichnet]] und sagt: „Das ist [[kulturell]] sehr interessant. Es hat sich wirklich [[gelohnt|lohnen (sich)]]!“",
+   "Tom ist nicht so [[positiv]]. „[[Na ja.]] Die Musik war schön, aber ich habe den Anfang [[verpasst|verpassen]]“, sagt er. – „[[Schon gut.]] Das Konzert wird [[verlängert|verlängern]], dann gehen wir nächste Woche wieder hin.“"
+  ],
+  "en": [
+   "Lena and Tom want to do something on Saturday. Tom is curious: there's a show at the new club today. The start is at 8 pm, and admission is free.",
+   "The audience is young and the music is classical. Lena finds the evening excellent and says: “That's very interesting culturally. It was really worth it!”",
+   "Tom isn't so positive. “Well … The music was nice, but I missed the beginning,” he says. – “Never mind. The concert is being extended, so we'll go again next week.”"
+  ],
+  "questions": [
+   {
+    "q": "Der Eintritt im Club kostet 20 Euro.",
+    "en": "Admission at the club costs 20 euros.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Wer hat den Anfang verpasst?",
+    "en": "Who missed the beginning?",
+    "options": [
+     "Tom",
+     "Lena",
+     "Beide"
+    ],
+    "answer": "Tom"
+   },
+   {
+    "q": "Das Konzert wird verlängert.",
+    "en": "The concert is being extended.",
+    "answer": "richtig"
+   }
+  ]
  }
 ]
