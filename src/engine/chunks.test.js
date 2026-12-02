@@ -52,6 +52,13 @@ describe("real sets (src/data/speaking/chunks.json)", () => {
     }
   });
 
+  it("a pronunciation set says what to listen for, in German and English", () => {
+    for (const s of CHUNK_SETS.filter((x) => x.kind === "aussprache")) {
+      expect(s.rules.length, s.key).toBeGreaterThan(0);
+      for (const r of s.rules) expect(text(r.de) && text(r.en), `${s.key}: ${r.de}`).toBe(true);
+    }
+  });
+
   it("linesOf gives every line an id", () => {
     for (const s of CHUNK_SETS) {
       const lines = linesOf(s);

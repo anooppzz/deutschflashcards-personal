@@ -411,6 +411,8 @@ selection:
 `{ "key", "deck", "icon", "title", "en", "sentences": [{ "de", "en" }],
 "dialogues": [{ "title", "en", "lines": [{ "who": "A" | "B", "de", "en" }] }] }`
 
+- 👄 Pronunciation drills are sets with `"kind": "aussprache"`, `"rules": [{de, en}]` (what to
+  listen for), words and short sentences as `sentences`, and `"dialogues": []`.
 - ~10–12 sentences (≥ 6) and one dialogue (≥ 4 lines); B is the learner. Natural,
   correct A2 German the learner can really use; use the chapter's words.
 - A recording is stored per line under an id built from the German text

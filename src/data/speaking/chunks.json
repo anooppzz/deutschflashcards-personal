@@ -1596,5 +1596,90 @@
     ]
    }
   ]
+ },
+ {
+  "key": "aussprache-13",
+  "deck": "sprachen-lernen",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: -ig und -lich",
+  "en": "Pronunciation: -ig and -lich",
+  "rules": [
+   {
+    "de": "Am Wortende klingt -ig wie „ich“: wichtig.",
+    "en": "At the end of a word, -ig sounds like “ich”: wichtig."
+   },
+   {
+    "de": "Mit Endung hörst du das g: wichtige.",
+    "en": "With an ending after it, you hear the g: wichtige."
+   },
+   {
+    "de": "-lich klingt immer wie „lich“: möglich.",
+    "en": "-lich always sounds like “lich”: möglich."
+   },
+   {
+    "de": "In Süddeutschland und Österreich hörst du auch „-ik“.",
+    "en": "In southern Germany and Austria you also hear “-ik”."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Richtig – die richtige Antwort.",
+    "en": "right – the right answer"
+   },
+   {
+    "de": "Wichtig – wichtige Wörter.",
+    "en": "important – important words"
+   },
+   {
+    "de": "Fertig – das fertige Essen.",
+    "en": "ready – the finished meal"
+   },
+   {
+    "de": "Häufig – häufige Fehler.",
+    "en": "frequent – frequent mistakes"
+   },
+   {
+    "de": "Möglich. Natürlich. Freundlich. Höflich.",
+    "en": "possible, of course, friendly, polite"
+   },
+   {
+    "de": "Das ist richtig.",
+    "en": "That is right."
+   },
+   {
+    "de": "Das ist die richtige Antwort.",
+    "en": "That is the right answer."
+   },
+   {
+    "de": "Dieses Wort ist wichtig.",
+    "en": "This word is important."
+   },
+   {
+    "de": "Ich bin noch nicht fertig.",
+    "en": "I am not finished yet."
+   },
+   {
+    "de": "Die Aufgabe ist schwierig.",
+    "en": "The exercise is difficult."
+   },
+   {
+    "de": "Natürlich ist das möglich.",
+    "en": "Of course that is possible."
+   },
+   {
+    "de": "Die Lehrerin ist sehr freundlich.",
+    "en": "The teacher is very friendly."
+   },
+   {
+    "de": "Ich übe so häufig wie möglich.",
+    "en": "I practise as often as possible."
+   },
+   {
+    "de": "Wir lernen wirklich wichtige Wörter.",
+    "en": "We are learning really important words."
+   }
+  ],
+  "dialogues": []
  }
 ]

@@ -101,6 +101,21 @@ function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPl
   );
 }
 
+// 👄 a pronunciation set (kind "aussprache"): what to listen for, then the
+// same listen / record / compare rows as any other set
+function Rules({ rules }) {
+  return (
+    <ul style={{ background: "#16202a", border: "1px solid #35506a", borderRadius: 12, padding: "10px 12px 10px 28px", margin: "0 0 12px", fontSize: 14, lineHeight: 1.5, color: "#f2f5f8" }}>
+      {rules.map((r) => (
+        <li key={r.de} lang="de" style={{ marginBottom: 4 }}>
+          {r.de}
+          <span lang="en" style={{ display: "block", fontSize: 12, color: "#9ab0c2" }}>{r.en}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function SetView({ set, onBack }) {
   const hasDialog = set.dialogues.length > 0;
   const [tab, setTab] = useState("saetze");
@@ -172,6 +187,7 @@ function SetView({ set, onBack }) {
       <div style={{ fontSize: 12, color: "#8fb8d8" }}>{meta ? `${meta.icon} ${meta.label}` : "🗣 Für jeden Tag"} · A2</div>
       <h2 style={{ margin: "4px 0 2px", fontSize: 20, color: "#f2f5f8" }}>{set.title}</h2>
       <div style={{ fontSize: 13, color: "#7d8d9c", marginBottom: 12 }}>{set.en}</div>
+      {set.rules && <Rules rules={set.rules} />}
       <HowTo />
 
       {hasDialog && (
@@ -247,7 +263,7 @@ function ChunkView({ sets, allSets, openKey, onOpen }) {
         <span style={{ flex: 1, minWidth: 0 }}>
           <span style={{ display: "block", fontSize: 15, fontWeight: 700 }}>{s.title}</span>
           <span style={{ display: "block", fontSize: 12, color: "#9ab0c2", marginTop: 2 }}>
-            {s.sentences.length} Sätze{s.dialogues.length ? " · Dialog" : ""}{meta ? ` · ${meta.label}` : ""}
+            {s.sentences.length} {s.kind === "aussprache" ? "Übungen" : "Sätze"}{s.dialogues.length ? " · Dialog" : ""}{meta ? ` · ${meta.label}` : ""}
           </span>
         </span>
         {recorded > 0 && <span style={{ flexShrink: 0, fontSize: 12, color: GREEN }}>🎙 {recorded}/{ids.length}</span>}
@@ -284,6 +300,8 @@ const setShape = PropTypes.shape({
   en: PropTypes.string,
   sentences: PropTypes.arrayOf(lineShape).isRequired,
   dialogues: PropTypes.arrayOf(PropTypes.shape({ title: PropTypes.string, en: PropTypes.string, lines: PropTypes.arrayOf(lineShape) })).isRequired,
+  kind: PropTypes.string,
+  rules: PropTypes.arrayOf(lineShape),
 });
 
 LineRow.propTypes = {
@@ -293,6 +311,7 @@ LineRow.propTypes = {
   onRecord: PropTypes.func.isRequired, onPlayMine: PropTypes.func.isRequired, onCompare: PropTypes.func.isRequired,
   onDelete: PropTypes.func.isRequired, canRecord: PropTypes.bool,
 };
+Rules.propTypes = { rules: PropTypes.arrayOf(lineShape).isRequired };
 SetView.propTypes = { set: setShape.isRequired, onBack: PropTypes.func.isRequired };
 ChunkView.propTypes = {
   sets: PropTypes.arrayOf(setShape).isRequired,

@@ -6,6 +6,11 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Pending
 
+- [ ] **👄 Pronunciation – wait for the learner (2026-11-30):** try `aussprache-13` on the
+  phone. If the voice makes the difference clear, add L14 passive sentence stress, L15
+  letter words, L16 consonant clusters, L17 final b/d/g, L18 h, L19 stress in borrowed words.
+
+
 - [ ] **📊 Alle Formen – learner review (asked 2026-10-22):** show the learner where the
   buttons are (card back, 🔁 Formen after an answer, 📋 Wortlisten row) and adjust.
   (`um·ziehen`: done 2026-10-22, the learner chose "ist umgezogen".)
@@ -183,6 +188,12 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-11-30 – 👄 Pronunciation drill, first chapter (-ig / -lich, Lektion 13)
+- New set `aussprache-13` in 🧱 Sätze (Sprachen lernen): rule box, 14 words/sentences,
+  listen / slow / record / compare as in other sets. `kind: "aussprache"` + `rules` are new
+  (ChunkView, chunks.test, CLAUDE.md). Words and sentences written by the agent.
+- Checked at 360px. Not checked: how the phone's German voice pronounces -ig.
 
 ### 2026-11-30 – ✍️ Text prüfen: "deutsche Lieder" no longer flagged
 - Cause: the card *der/die Deutsche* made every lowercase "deutsche" a noun unless an
