@@ -6,10 +6,8 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Pending
 
-- [ ] **👄 Pronunciation – wait for the learner (2026-11-30):** try `aussprache-13` on the
-  phone. If the voice makes the difference clear, add L14 passive sentence stress, L15
-  letter words, L16 consonant clusters, L17 final b/d/g, L18 h, L19 stress in borrowed words.
-
+- [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
+  phone that the stress in L14, L15 and L19 sounds right in the phone voice.
 
 - [ ] **📊 Alle Formen – learner review (asked 2026-10-22):** show the learner where the
   buttons are (card back, 🔁 Formen after an answer, 📋 Wortlisten row) and adjust.
@@ -188,6 +186,12 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-02 – 👄 Pronunciation drills for Lektion 14–19
+
+The learner tried the L13 drill and asked for the rest. New 🧱 Sätze sets
+`aussprache-14` … `aussprache-19` (own sentences): passive sentence stress, letter words,
+consonant clusters, final b/d/g, h, stress in borrowed words.
 
 ### 2026-12-02 – 📚 Themen shows the textbook Lektion
 

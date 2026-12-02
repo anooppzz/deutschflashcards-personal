@@ -1681,5 +1681,387 @@
    }
   ],
   "dialogues": []
+ },
+ {
+  "key": "aussprache-14",
+  "deck": "post-pakete",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Satzakzent im Passiv",
+  "en": "Pronunciation: sentence stress in the passive",
+  "rules": [
+   {
+    "de": "Das neue, wichtige Wort wird betont: das Nomen oder das Partizip.",
+    "en": "Stress the important new word: the noun or the participle."
+   },
+   {
+    "de": "„wird“ und „werden“ sind meistens schwach.",
+    "en": "„wird“ and „werden“ are usually weak."
+   },
+   {
+    "de": "Beispiel: Das paKET wird ABgeholt. (große Buchstaben = betont)",
+    "en": "Example: capitals show the stressed syllables."
+   },
+   {
+    "de": "Bei trennbaren Verben ist die Vorsilbe betont: ABgeholt, AUFgemacht.",
+    "en": "In separable verbs the prefix is stressed."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Das Paket wird abgeholt.",
+    "en": "The parcel is being collected."
+   },
+   {
+    "de": "Der Brief wird geschrieben.",
+    "en": "The letter is being written."
+   },
+   {
+    "de": "Die Adresse wird kontrolliert.",
+    "en": "The address is being checked."
+   },
+   {
+    "de": "Der Karton wird aufgemacht.",
+    "en": "The box is being opened."
+   },
+   {
+    "de": "Die Briefmarke wird aufgeklebt.",
+    "en": "The stamp is being stuck on."
+   },
+   {
+    "de": "Das Päckchen wird heute verschickt.",
+    "en": "The small parcel is being sent today."
+   },
+   {
+    "de": "Die Pakete werden schnell geliefert.",
+    "en": "The parcels are delivered quickly."
+   },
+   {
+    "de": "Das Formular wird ausgefüllt.",
+    "en": "The form is being filled in."
+   },
+   {
+    "de": "Zuerst wird das Gerät eingeschaltet.",
+    "en": "First the device is switched on."
+   },
+   {
+    "de": "Dann werden die Tasten gedrückt.",
+    "en": "Then the buttons are pressed."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-15",
+  "deck": "medien",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Buchstabenwörter",
+  "en": "Pronunciation: stress in letter words",
+  "rules": [
+   {
+    "de": "Man spricht jeden Buchstaben einzeln.",
+    "en": "Say every letter separately."
+   },
+   {
+    "de": "Der letzte Buchstabe ist betont: de-fau-DE, ZDF = zett-de-EFF.",
+    "en": "The last letter is stressed."
+   },
+   {
+    "de": "In zusammengesetzten Wörtern ist oft der erste Teil betont: CD-Player.",
+    "en": "In compounds the first part is often stressed."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die DVD ist neu.",
+    "en": "The DVD is new."
+   },
+   {
+    "de": "Die CD ist kaputt.",
+    "en": "The CD is broken."
+   },
+   {
+    "de": "Die ARD zeigt die Nachrichten.",
+    "en": "ARD shows the news."
+   },
+   {
+    "de": "Das ZDF bringt heute einen Krimi.",
+    "en": "ZDF is showing a crime film today."
+   },
+   {
+    "de": "Ich schreibe dir eine SMS.",
+    "en": "I'll send you a text."
+   },
+   {
+    "de": "Wo ist mein MP3-Player?",
+    "en": "Where is my MP3 player?"
+   },
+   {
+    "de": "Der CD-Player steht im Regal.",
+    "en": "The CD player is on the shelf."
+   },
+   {
+    "de": "Er arbeitet am PC.",
+    "en": "He works on the PC."
+   },
+   {
+    "de": "Im TV läuft ein Film.",
+    "en": "There's a film on TV."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-16",
+  "deck": "hotel2",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Viele Konsonanten",
+  "en": "Pronunciation: consonant clusters",
+  "rules": [
+   {
+    "de": "Sprich jeden Konsonanten, ohne ein „e“ dazwischen.",
+    "en": "Say every consonant, with no extra „e“ in between."
+   },
+   {
+    "de": "Übe in Teilen: Empfangs – halle.",
+    "en": "Practise in parts."
+   },
+   {
+    "de": "„pf“ und „z“ (= ts) sind je ein schneller Doppellaut.",
+    "en": "„pf“ and „z“ (= ts) are quick double sounds."
+   },
+   {
+    "de": "Erst langsam, dann schneller.",
+    "en": "Slowly first, then faster."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Der Parkplatz.",
+    "en": "The car park."
+   },
+   {
+    "de": "Der Konferenzraum.",
+    "en": "The conference room."
+   },
+   {
+    "de": "Die Empfangshalle.",
+    "en": "The reception hall."
+   },
+   {
+    "de": "Die Öffnungszeiten.",
+    "en": "The opening hours."
+   },
+   {
+    "de": "Das Frühstücksbüfett.",
+    "en": "The breakfast buffet."
+   },
+   {
+    "de": "Der Parkplatz ist rechts.",
+    "en": "The car park is on the right."
+   },
+   {
+    "de": "Wir treffen uns in der Empfangshalle.",
+    "en": "We'll meet in the reception hall."
+   },
+   {
+    "de": "Wie sind die Öffnungszeiten?",
+    "en": "What are the opening hours?"
+   },
+   {
+    "de": "Der Konferenzraum ist im ersten Stock.",
+    "en": "The conference room is on the first floor."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-17",
+  "deck": "unterwegs",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: b, d, g am Ende",
+  "en": "Pronunciation: final b, d, g",
+  "rules": [
+   {
+    "de": "Am Wortende klingt b wie p, d wie t, g wie k.",
+    "en": "At the end of a word b sounds like p, d like t, g like k."
+   },
+   {
+    "de": "Mit einer Endung hört man wieder b, d, g: der Weg – die Wege.",
+    "en": "With an ending you hear b, d, g again."
+   },
+   {
+    "de": "Auch am Silbenende: du gibst, abfahren.",
+    "en": "Also at the end of a syllable."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Der Weg – die Wege.",
+    "en": "The way – the ways."
+   },
+   {
+    "de": "Der Strand – die Strände.",
+    "en": "The beach – the beaches."
+   },
+   {
+    "de": "Das Land – die Länder.",
+    "en": "The country – the countries."
+   },
+   {
+    "de": "Der Berg – die Berge.",
+    "en": "The mountain – the mountains."
+   },
+   {
+    "de": "Der Zug – die Züge.",
+    "en": "The train – the trains."
+   },
+   {
+    "de": "Das Rad – die Räder.",
+    "en": "The wheel – the wheels."
+   },
+   {
+    "de": "Der Urlaub ist bald vorbei.",
+    "en": "The holiday is nearly over."
+   },
+   {
+    "de": "Am Abend sind wir am Strand.",
+    "en": "In the evening we're on the beach."
+   },
+   {
+    "de": "Das Schild steht am Weg.",
+    "en": "The sign is by the path."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-18",
+  "deck": "wetter-klima",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Das h",
+  "en": "Pronunciation: the letter h",
+  "rules": [
+   {
+    "de": "Am Anfang von einem Wort oder einer Silbe hört man h: heiß, Heimat.",
+    "en": "At the start of a word or syllable you hear h."
+   },
+   {
+    "de": "Nach einem Vokal hört man h nicht, der Vokal ist lang: kühl, sehr.",
+    "en": "After a vowel h is silent and the vowel is long."
+   },
+   {
+    "de": "Beginnt ein Wort mit Vokal, spricht man kein h: Eis – heiß.",
+    "en": "Don't add an h to words that start with a vowel."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Eis – heiß.",
+    "en": "Ice – hot."
+   },
+   {
+    "de": "Aus – Haus.",
+    "en": "Out – house."
+   },
+   {
+    "de": "Der Himmel ist hell.",
+    "en": "The sky is bright."
+   },
+   {
+    "de": "Heute ist es heiß.",
+    "en": "Today it's hot."
+   },
+   {
+    "de": "Im Herbst ist es oft kühl.",
+    "en": "In autumn it's often cool."
+   },
+   {
+    "de": "Der Frühling ist sehr schön.",
+    "en": "Spring is very nice."
+   },
+   {
+    "de": "Die Sonne scheint ohne Pause.",
+    "en": "The sun shines without a break."
+   },
+   {
+    "de": "Hier hagelt es.",
+    "en": "It's hailing here."
+   },
+   {
+    "de": "Wie hoch ist die Temperatur?",
+    "en": "How high is the temperature?"
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-19",
+  "deck": "kultur",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Wörter aus anderen Sprachen",
+  "en": "Pronunciation: stress in borrowed words",
+  "rules": [
+   {
+    "de": "Diese Wörter sind oft anders betont als im Englischen.",
+    "en": "The stress often differs from English."
+   },
+   {
+    "de": "Große Buchstaben = betont: TheAter, Oper → O-per, BalLETT.",
+    "en": "Capitals show the stressed syllable."
+   },
+   {
+    "de": "KonZERT, MUsical, Restau-RANT (am Ende nasal, ohne t).",
+    "en": "In „Restaurant“ the end is nasal, with no t."
+   },
+   {
+    "de": "FestiVAL oder FEStival – beides hört man.",
+    "en": "You hear both stresses for „Festival“."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Das Theater.",
+    "en": "The theatre."
+   },
+   {
+    "de": "Die Oper.",
+    "en": "The opera."
+   },
+   {
+    "de": "Das Ballett.",
+    "en": "The ballet."
+   },
+   {
+    "de": "Das Konzert.",
+    "en": "The concert."
+   },
+   {
+    "de": "Das Musical.",
+    "en": "The musical."
+   },
+   {
+    "de": "Das Restaurant.",
+    "en": "The restaurant."
+   },
+   {
+    "de": "Wir gehen ins Theater.",
+    "en": "We're going to the theatre."
+   },
+   {
+    "de": "Das Konzert war toll.",
+    "en": "The concert was great."
+   },
+   {
+    "de": "Nach der Oper essen wir im Restaurant.",
+    "en": "After the opera we eat at a restaurant."
+   }
+  ],
+  "dialogues": []
  }
 ]
