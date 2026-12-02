@@ -4,6 +4,38 @@ The handoff between chat sessions. **Pending** is what's open; the **log** below
 was done, newest first. Every change adds a log entry here in the same commit
 (see `CLAUDE.md`, rule 5).
 
+## Handover (2026-12-02)
+
+**State:** everything from the last session is committed, pushed and deployed (last app
+change `6715def`). Nothing is half-built.
+
+**Done in that session:** Lektion 13–19 gap check against the books and the gaps closed;
+🧱 Sätze for Sprachen lernen and Kultur; 👄 pronunciation drills L13–19; "L13 · …" numbers in
+📚 Themen; a Text prüfen false alarm fixed.
+
+**On the learner's PC only (not in git):**
+- `Menschen/` – textbook PDFs (A2.2 Kursbuch + Arbeitsbuch, Lektion 13–24, and an A1.2
+  glossary). Git-ignored; **never commit them or copy book texts, exercises or pictures**
+  (public repo). Write our own sentences.
+- `docs/menschen-a2-gap-report.md` – the full gap report, deliberately left untracked.
+  Don't `git add -A`.
+
+**Open from the report (not requested yet – let the learner choose):** module review quiz
+(after L13–15, 16–18, 19–21) · "Das kann ich" checklist per chapter · picture mode · short
+writing tasks per chapter · learning tips. Not checked: Lektion 20–24; Lektion 1–12 (no
+A2.1 books); articles/plurals/meanings of older cards were not proofread.
+
+**Working on the learner's Windows PC:** no Node/npm and no `gh`; use Bun:
+`bun run --bun test` · `lint` · `build` · `ids:update` (install: `bun install --no-save`,
+and don't commit `bun.lock`). No Playwright: for the 360/390px check serve `dist` with
+`python -m http.server` through a temporary `.claude/launch.json` and the built-in browser,
+then delete it. Check the Actions run with
+`curl https://api.github.com/repos/anooppzz/deutschflashcards-personal/actions/runs?head_sha=<sha>`.
+`git fetch` before editing – other sessions push too.
+
+**How the learner works:** asks in short messages, often from the phone; for app changes,
+verify locally, ask "push it live?", then report the commit shown at the bottom of the app.
+
 ## Pending
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
@@ -186,6 +218,11 @@ was done, newest first. Every change adds a log entry here in the same commit
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-02 – Handover notes for the next session
+
+Added the "Handover" section above (state, local-only files, open ideas, Bun setup).
+Docs only.
 
 ### 2026-12-02 – 👄 Pronunciation drills for Lektion 14–19
 

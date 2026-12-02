@@ -51,6 +51,9 @@ npm run dev     # local dev server
 npm run ids:update  # after adding/renaming/removing cards (see rule 6b)
 ```
 
+No Node on the machine (the learner's Windows PC)? Use `bun run --bun <script>` – see
+"Handover" in `docs/ACTIVITY_LOG.md`.
+
 ## Rules for agents
 
 1. **Start** by reading `docs/ACTIVITY_LOG.md`. Check `git status` and `git log -5`.
