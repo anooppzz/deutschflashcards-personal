@@ -231,7 +231,8 @@ src/engine/pwa.js, public/ installable app: manifest, icons, sw.js (offline cach
 ```
 
 Chapters in `extra-topics.json` appear automatically as topic buttons; nothing else
-needs registering. A chapter can also **show cards from other chapters** without copying
+needs registering. Cards with `"source": "Menschen A2 · Einheit N"` give their chapter the "L N"
+label and its place in the picker's Lektion group. A chapter can also **show cards from other chapters** without copying
 them: `"alsoCards": ["stadt::das Fernsehen"]` (card ids) – same card, same progress, with
 a 🔗 badge naming its home chapter (`data/index.js alsoCardsOf`). Use it when a textbook
 page lists a word the app already has; `src/data/alsoCards.test.js` checks the ids

@@ -189,6 +189,14 @@ was done, newest first. Every change adds a log entry here in the same commit
 
 ## Log
 
+### 2026-12-02 – 📚 Themen shows the textbook Lektion
+
+The learner couldn't tell which topic was Lektion 13. The picker now has a
+"📗 MENSCHEN A2 · LEKTION 3–19" group, sorted by Lektion, with "L13 · …" on each chapter,
+then "WEITERE THEMEN". A single selected chapter shows its number in the summary row too.
+The number comes from the cards' "Menschen A2 · Einheit N" source (`LESSON_BY_KEY`).
+The older chapters have no source, so they get no number.
+
 ### 2026-11-30 – 👄 Pronunciation drill, first chapter (-ig / -lich, Lektion 13)
 - New set `aussprache-13` in 🧱 Sätze (Sprachen lernen): rule box, 14 words/sentences,
   listen / slow / record / compare as in other sets. `kind: "aussprache"` + `rules` are new

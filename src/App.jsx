@@ -36,7 +36,7 @@ import {
 import {
   IRREGULAR_VERBS, INSEPARABLE_VERBS, HAUSHALT, VERKEHR, KLEIDUNG,
   EXTRA_TOPICS, DECK_META, GRAMMAR_TOPICS,
-  DECK_SOURCE, EXTRA_BY_KEY, ALL_CARDS, WORD_LISTS, VERB_FORMS, LIST_BY_KEY, sourcesOf, alsoCardsOf, GRAMMAR_EXERCISES, READING_TEXTS, DTZ_SETS, DTZ_WRITING, DTZ_SPEAKING, CHUNK_SETS,
+  DECK_SOURCE, EXTRA_BY_KEY, LESSON_BY_KEY, ALL_CARDS, WORD_LISTS, VERB_FORMS, LIST_BY_KEY, sourcesOf, alsoCardsOf, GRAMMAR_EXERCISES, READING_TEXTS, DTZ_SETS, DTZ_WRITING, DTZ_SPEAKING, CHUNK_SETS,
 } from "./data";
 import {
   storage,
@@ -1283,6 +1283,13 @@ function App() {
   // 📋 the word lists, picked like topics (their own row in 📚 Themen)
   const LIST_TABS = WORD_LISTS.map((l) => [l.key, `${l.icon} ${l.label}`]);
   const labelOf = (k) => ([...TABS, ...LIST_TABS].find(([key]) => key === k) || [k, k])[1];
+  // textbook chapters are named by their Lektion too ("L13 · 🔤 Sprachen lernen")
+  const withLesson = (k, lbl) => (k in LESSON_BY_KEY ? `L${LESSON_BY_KEY[k]} · ${lbl}` : lbl);
+  const LESSON_TABS = TABS.filter(([k]) => k in LESSON_BY_KEY).sort((a, b) => LESSON_BY_KEY[a[0]] - LESSON_BY_KEY[b[0]]);
+  const OTHER_TABS = TABS.filter(([k]) => !(k in LESSON_BY_KEY));
+  const pickerHeading = (text) => (
+    <div style={{ margin: "4px 0 6px", fontSize: 11, fontWeight: 800, letterSpacing: 0.5, color: "#7d8d9c", textAlign: "center" }}>{text}</div>
+  );
   // one topic (or list) in the 📚 Themen picker: toggles it, never leaving
   // the selection empty
   const topicChip = (key, lbl) => {
@@ -1307,7 +1314,7 @@ function App() {
   // the selected topics in a few words ("👕 Kleidung", "3 Themen · 👕 🚦 🧹")
   const topicsSummary = (() => {
     if (TABS.every(([k]) => tabs.includes(k))) return `Alle · ${TABS.length} Themen`;
-    if (tabs.length === 1) return labelOf(tabs[0]);
+    if (tabs.length === 1) return withLesson(tabs[0], labelOf(tabs[0]));
     return `${tabs.length} Themen · ${tabs.map((k) => labelOf(k).split(" ")[0]).join(" ")}`;
   })();
 
@@ -1604,7 +1611,7 @@ function App() {
         {(() => {
           const allOn = TABS.every(([k]) => tabs.includes(k));
           const summary = allOn ? `Alle · ${TABS.length} Themen`
-            : tabs.length === 1 ? labelOf(tabs[0])
+            : tabs.length === 1 ? withLesson(tabs[0], labelOf(tabs[0]))
             : `${tabs.length} Themen · ${tabs.map((k) => labelOf(k).split(" ")[0]).join(" ")}`;
           return (
             <div style={{ display: "flex", gap: 8, marginBottom: topicsOpen ? 10 : 12 }}>
@@ -1647,7 +1654,14 @@ function App() {
               >{allOn ? "✓ " : ""}Alle</button>
             );
           })()}
-          {TABS.map(([key, lbl]) => topicChip(key, lbl))}
+        </div>
+        {pickerHeading(`📗 MENSCHEN A2 · LEKTION ${LESSON_BY_KEY[LESSON_TABS[0][0]]}–${LESSON_BY_KEY[LESSON_TABS.at(-1)[0]]}`)}
+        <div style={{ display: "flex", gap: 6, justifyContent: "center", marginBottom: 10, flexWrap: "wrap" }}>
+          {LESSON_TABS.map(([key, lbl]) => topicChip(key, withLesson(key, lbl)))}
+        </div>
+        {pickerHeading("WEITERE THEMEN")}
+        <div style={{ display: "flex", gap: 6, justifyContent: "center", marginBottom: 10, flexWrap: "wrap" }}>
+          {OTHER_TABS.map(([key, lbl]) => topicChip(key, lbl))}
         </div>
         {/* 📋 word lists from other books: the words stay in their chapters */}
         <div style={{ margin: "4px 0 6px", fontSize: 11, fontWeight: 800, letterSpacing: 0.5, color: "#7d8d9c", textAlign: "center" }}>

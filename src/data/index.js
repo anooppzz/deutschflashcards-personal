@@ -51,6 +51,12 @@ export const DECK_SOURCE = {
 
 export const EXTRA_KEYS = EXTRA_TOPICS.map((t) => t.key);
 export const EXTRA_BY_KEY = Object.fromEntries(EXTRA_TOPICS.map((t) => [t.key, t]));
+// the textbook Lektion of a chapter, read from its cards' "Menschen A2 · Einheit N"
+// source; chapters without one have no entry
+export const LESSON_BY_KEY = Object.fromEntries(EXTRA_TOPICS.flatMap((t) => {
+  const hit = t.cards.map((c) => /^Menschen A2 · Einheit (\d+)$/.exec(c.source || "")).find(Boolean);
+  return hit ? [[t.key, Number(hit[1])]] : [];
+}));
 
 // A chapter can also show cards that live in another chapter
 // ("alsoCards": ["deck::front", …]) - the same card, never a copy: it keeps
