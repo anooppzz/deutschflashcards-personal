@@ -1442,5 +1442,195 @@
     "answer": "richtig"
    }
   ]
+ },
+ {
+  "key": "buecher-presse",
+  "level": "A2",
+  "deck": "buecher-presse",
+  "title": "Mia liest",
+  "paragraphs": [
+   "Mia liest sehr gern. Als Kind hatte sie viele [[Bilderbücher|das Bilderbuch]] und [[Comics|der Comic]]. Ihre Mutter hat ihr jeden Abend ein [[Märchen|das Märchen]] [[vorgelesen|vor·lesen]]. Später konnte sie allein lesen, oft noch spät in der Nacht unter der [[Decke|die Decke]].",
+   "Heute liest Mia im [[Alltag|der Alltag]] vor allem [[Romane|der Roman]] und [[Krimis|der Krimi]]. Im Zug hört sie oft ein [[Hörbuch|das Hörbuch]]. [[Sachbücher|das Sachbuch]] findet sie [[ehrlich]] gesagt langweilig. Aber aus einem [[Ratgeber|der Ratgeber]] hat sie viel über gesundes Kochen [[erfahren]].",
+   "Ihr Bruder Ben liest [[überhaupt]] keine Bücher, nur die [[Zeitung|die Zeitung]]. „Interessierst du dich nicht für [[Literatur|die Literatur]]?“, fragt Mia. – „[[Sicher|sicher]]! Aber ich habe keine Zeit.“ Mia lacht: „Dann [[beeil dich|beeilen (sich)]]: Morgen kommt das neue Buch von meiner liebsten [[Autorin|die Autorin]]!“"
+  ],
+  "en": [
+   "Mia loves reading. As a child she had lots of picture books and comics. Her mother read her a fairy tale every evening. Later she could read on her own, often late at night under the blanket.",
+   "Today in everyday life Mia mostly reads novels and crime stories. On the train she often listens to an audiobook. To be honest, she finds non-fiction books boring. But she learned a lot about healthy cooking from an advice book.",
+   "Her brother Ben doesn't read books at all, only the newspaper. “Aren't you interested in literature?” Mia asks. – “Sure! But I don't have time.” Mia laughs: “Then hurry up: my favourite author's new book comes out tomorrow!”"
+  ],
+  "questions": [
+   {
+    "q": "Mias Mutter hat ihr Märchen vorgelesen.",
+    "en": "Mia's mother read fairy tales to her.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was liest Ben?",
+    "en": "What does Ben read?",
+    "options": [
+     "die Zeitung",
+     "Romane",
+     "Krimis"
+    ],
+    "answer": "die Zeitung"
+   },
+   {
+    "q": "Mia findet Sachbücher spannend.",
+    "en": "Mia finds non-fiction books exciting.",
+    "answer": "falsch"
+   }
+  ]
+ },
+ {
+  "key": "staat-verwaltung",
+  "level": "A2",
+  "deck": "staat-verwaltung",
+  "title": "Ein Einbruch",
+  "paragraphs": [
+   "Am Montagabend kommt Herr Kaya nach Hause. Die Tür ist offen, das [[Schloss|das Schloss]] ist kaputt. Hat er die Tür nicht [[abgeschlossen|abschließen]]? Doch! Es war ein Einbruch. Herr Kaya ist [[ängstlich]] und ruft sofort die Polizei.",
+   "Eine [[Polizistin|die Polizistin]] und ein [[Polizist|der Polizist]] kommen. „Bitte nichts [[anfassen|an·fassen]]! Wir müssen die Spuren [[sichern]]. Was hat der [[Täter|der Täter]] [[gestohlen|stehlen]]?“ Herr Kaya schreibt eine [[Liste|die Liste]]: seinen [[Ausweis|der Ausweis]], die [[EC-Karte|die EC-Karte]] und 200 Euro [[Bargeld|das Bargeld]].",
+   "„Gibt es einen [[Zeugen|der Zeuge]]?“ – „Ja, meine Nachbarin hat einen Mann gesehen. Er war groß und [[schmal]].“ Dann ruft Herr Kaya seine [[Versicherung|die Versicherung]] an und [[lässt|lassen]] die Karte sperren. Morgen [[lässt|lassen]] er ein neues Schloss einbauen."
+  ],
+  "en": [
+   "On Monday evening Mr Kaya comes home. The door is open, the lock is broken. Didn't he lock the door? He did! It was a burglary. Mr Kaya is frightened and calls the police at once.",
+   "A policewoman and a policeman come. “Please don't touch anything! We have to secure the evidence. What did the burglar steal?” Mr Kaya writes a list: his ID card, his debit card and 200 euros in cash.",
+   "“Is there a witness?” – “Yes, my neighbour saw a man. He was tall and slim.” Then Mr Kaya calls his insurance company and has the card blocked. Tomorrow he's having a new lock fitted."
+  ],
+  "questions": [
+   {
+    "q": "Herr Kaya hat die Tür nicht abgeschlossen.",
+    "en": "Mr Kaya didn't lock the door.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Wen ruft Herr Kaya zuerst an?",
+    "en": "Who does Mr Kaya call first?",
+    "options": [
+     "die Polizei",
+     "die Versicherung",
+     "die Feuerwehr"
+    ],
+    "answer": "die Polizei"
+   },
+   {
+    "q": "Die Nachbarin hat einen Mann gesehen.",
+    "en": "The neighbour saw a man.",
+    "answer": "richtig"
+   }
+  ]
+ },
+ {
+  "key": "mobilitaet",
+  "level": "A2",
+  "deck": "mobilitaet",
+  "title": "Ohne eigenes Auto",
+  "paragraphs": [
+   "Seit Lisa ihr Auto verkauft hat, ist sie mit dem Fahrrad [[unterwegs]]. Das ist [[umweltfreundlich]], und sie zahlt keine [[Steuer|die Steuer]] mehr für das Auto. Zur Arbeit braucht sie [[höchstens]] zwanzig Minuten.",
+   "Für längere Fahrten ist sie [[Mitglied|das Mitglied]] bei einer Carsharing-[[Organisation|die Organisation]]. Die [[Anmeldung|die Anmeldung]] war einfach: Sie hat online ein Formular [[ausgefüllt|aus·füllen]], den [[Vertrag|der Vertrag]] [[bestätigt|bestätigen]] und ein [[Passwort|das Passwort]] [[gewählt|wählen]]. Jetzt hat sie eine [[Chipkarte|die Chipkarte]], damit kann sie die Autos öffnen.",
+   "Am Wochenende besucht Lisa ihre Eltern. Sie wohnen [[außerhalb]] der Stadt, und es gibt keine gute [[Verbindung|die Verbindung]] mit dem Bus. Also [[mietet|mieten]] sie ein Auto. Am Sonntag [[fährt sie zurück|zurückfahren]] und muss das Auto um 20 Uhr [[zurückbringen|zurück·bringen]]. Schafft sie das? „[[Na klar!]]“"
+  ],
+  "en": [
+   "Since Lisa sold her car, she gets around by bike. That's environmentally friendly, and she no longer pays tax on the car. It takes her twenty minutes at most to get to work.",
+   "For longer trips she's a member of a car-sharing organisation. Signing up was easy: she filled in a form online, confirmed the contract and chose a password. Now she has a chip card that she can open the cars with.",
+   "At the weekend Lisa visits her parents. They live outside the town, and there's no good bus connection. So she rents a car. On Sunday she drives back and has to return the car at 8 pm. Will she make it? “Of course!”"
+  ],
+  "questions": [
+   {
+    "q": "Lisa fährt mit dem Fahrrad zur Arbeit.",
+    "en": "Lisa cycles to work.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was hat Lisa bei der Anmeldung gemacht?",
+    "en": "What did Lisa do when she signed up?",
+    "options": [
+     "ein Formular ausgefüllt",
+     "ein Auto gekauft",
+     "eine Steuer bezahlt"
+    ],
+    "answer": "ein Formular ausgefüllt"
+   },
+   {
+    "q": "Lisas Eltern wohnen im Zentrum.",
+    "en": "Lisa's parents live in the town centre.",
+    "answer": "falsch"
+   }
+  ]
+ },
+ {
+  "key": "schule-beruf",
+  "level": "A2",
+  "deck": "schule-beruf",
+  "title": "Jonas sucht seinen Weg",
+  "paragraphs": [
+   "Jonas ist 20. Nach der [[Realschule|die Realschule]] hat er eine [[Lehre|die Lehre]] als [[Elektroinstallateur|der Elektroinstallateur]] gemacht. Zwei Tage pro Woche war er in der [[Berufsschule|die Berufsschule]]. Seine [[Noten|die Note]] waren gut, und sein [[Zeugnis|das Zeugnis]] auch.",
+   "Aber [[eigentlich]] möchte Jonas studieren. Er will das [[Abitur|das Abitur]] nachmachen und dann an eine [[Fachhochschule|die Fachhochschule]] gehen. Im Moment ist er [[Praktikant|der Praktikant]] in einem Büro. Er muss viel [[kopieren]], und das [[stört|stören]] ihn. Oft hat er schlechte [[Laune|die Laune]].",
+   "[[Neulich|neulich]] hat seine Chefin gefragt: „Was [[haben Sie vor|vor·haben]]?“ Jonas hat ehrlich geantwortet. [[Vorgestern|vorgestern]] hat er seine [[Bewerbung|die Bewerbung]] geschrieben, mit [[Lebenslauf|der Lebenslauf]]. Die [[mündliche|mündlich]] Prüfung ist im Mai. Seinen Job hat er aber noch nicht [[gekündigt|kündigen]]."
+  ],
+  "en": [
+   "Jonas is 20. After secondary school he did an apprenticeship as an electrician. Two days a week he was at vocational school. His marks were good, and so was his report.",
+   "But actually Jonas wants to study. He wants to catch up on his A-levels and then go to a university of applied sciences. At the moment he's an intern in an office. He has to do a lot of copying, and that bothers him. He's often in a bad mood.",
+   "Recently his boss asked: “What are you planning to do?” Jonas answered honestly. The day before yesterday he wrote his application, with a CV. The oral exam is in May. But he hasn't quit his job yet."
+  ],
+  "questions": [
+   {
+    "q": "Jonas hat eine Lehre gemacht.",
+    "en": "Jonas did an apprenticeship.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was muss Jonas im Büro viel machen?",
+    "en": "What does Jonas have to do a lot of in the office?",
+    "options": [
+     "kopieren",
+     "telefonieren",
+     "reparieren"
+    ],
+    "answer": "kopieren"
+   },
+   {
+    "q": "Jonas hat seinen Job schon gekündigt.",
+    "en": "Jonas has already quit his job.",
+    "answer": "falsch"
+   }
+  ]
+ },
+ {
+  "key": "ausland",
+  "level": "A2",
+  "deck": "ausland",
+  "title": "Zwei Jahre in Kanada",
+  "paragraphs": [
+   "Vor drei Jahren hatte Sara eine Idee: Sie wollte im Ausland arbeiten. Zuerst [[beantragte|beantragen]] sie beim [[Konsulat|das Konsulat]] ein [[Visum|das Visum]]. Ihr [[Pass|der Pass]] war nicht mehr [[gültig]], also musste sie ihn [[verlängern]]. Sie brauchte auch eine [[Impfung|die Impfung]].",
+   "Der [[Abflug|der Abflug]] war um sechs Uhr morgens, aber Sara war schon um drei Uhr [[wach]]. In London hatte das Flugzeug [[Verspätung|die Verspätung]], und sie bekam ihren [[Anschluss|der Anschluss]] nur knapp. Am [[Zoll|der Zoll]] in Toronto gab es eine lange [[Kontrolle|die Kontrolle]].",
+   "In Toronto [[leitete|leiten]] Sara ein kleines Team in einem Hotel. Sie wohnte in einem [[Apartment|das Apartment]] im Zentrum. Das Leben war [[ähnlich]] wie zu Hause, nur teurer. Nach zwei Jahren kam sie zurück. „Ich habe viele schöne [[Erinnerungen|die Erinnerung]]“, sagt sie. „Aber jetzt ist Berlin wieder mein [[Zuhause|das Zuhause]].“"
+  ],
+  "en": [
+   "Three years ago Sara had an idea: she wanted to work abroad. First she applied for a visa at the consulate. Her passport was no longer valid, so she had to renew it. She also needed a vaccination.",
+   "The flight left at six in the morning, but Sara was already awake at three. In London the plane was delayed, and she only just made her connection. At customs in Toronto there was a long check.",
+   "In Toronto Sara led a small team in a hotel. She lived in an apartment in the centre. Life was similar to home, only more expensive. After two years she came back. “I have lots of lovely memories,” she says. “But now Berlin is my home again.”"
+  ],
+  "questions": [
+   {
+    "q": "Sara brauchte ein Visum.",
+    "en": "Sara needed a visa.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was ist in London passiert?",
+    "en": "What happened in London?",
+    "options": [
+     "Das Flugzeug hatte Verspätung.",
+     "Sara hat ihren Pass verloren.",
+     "Das Hotel war voll."
+    ],
+    "answer": "Das Flugzeug hatte Verspätung."
+   },
+   {
+    "q": "Sara wohnt jetzt in Toronto.",
+    "en": "Sara lives in Toronto now.",
+    "answer": "falsch"
+   }
+  ]
  }
 ]

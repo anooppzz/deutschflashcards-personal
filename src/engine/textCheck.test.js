@@ -46,6 +46,11 @@ describe("Fehler-Check", () => {
     expect(fixes("Ich komme nicht, weil ich keine Zeit habe. Ich hoffe, dass es dir gefällt.", "verb-ende")).toEqual([]);
   });
 
+  it("4 Verb am Ende: „als Kind“ (as a child) is no clause, „als der Zug kam“ is", () => {
+    expect(fixes("Als Kind habe ich viele Comics gelesen.", "verb-ende")).toEqual([]);
+    expect(fixes("Als ich war klein, hatte ich einen Hund.", "verb-ende")).toEqual(["Als ich klein war"]);
+  });
+
   it("5 Artikel: only a hint to check", () => {
     expect(kinds("Ich habe Stuhl gekauft.", "artikel")).toEqual(["check"]);
     expect(kinds("Ich habe einen neuen Stuhl gekauft.", "artikel")).toEqual([]);

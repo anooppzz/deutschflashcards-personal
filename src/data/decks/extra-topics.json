@@ -2725,7 +2725,8 @@
         "english": "sure / of course",
         "example": "Klar, das mache ich gern!",
         "exampleEn": "Sure, I'll gladly do that!",
-        "level": "A1"
+        "level": "A1",
+        "note": "Na klar! = Of course!"
       },
       {
         "type": "sonst",
@@ -3137,7 +3138,7 @@
         "gender": "das",
         "front": "das Schloss",
         "sub": "Pl. ¨-er",
-        "english": "castle / palace",
+        "english": "castle, palace; lock",
         "example": "Das Schloss ist sehr alt.",
         "exampleEn": "The castle is very old.",
         "level": "A2"
@@ -6901,10 +6902,11 @@
         "type": "v",
         "front": "abschließen",
         "sub": "hat abgeschlossen",
-        "english": "to complete / finish",
+        "english": "to complete, to finish; to lock",
         "example": "Ich schließe die Ausbildung nächstes Jahr ab.",
         "exampleEn": "I'm finishing my training next year.",
-        "level": "A2"
+        "level": "A2",
+        "note": "Er schließt die Tür ab. = He locks the door."
       },
       {
         "type": "v",
@@ -12057,7 +12059,7 @@
         "english": "enough",
         "example": "Wir haben genug Brot für alle.",
         "exampleEn": "We have enough bread for everyone.",
-        "note": "genug steht vor dem Nomen: genug Zeit",
+        "note": "genug steht vor dem Nomen: genug Zeit · genug haben = to have had enough",
         "level": "A2",
         "source": "Menschen A2 · Einheit 12"
       },
@@ -15187,7 +15189,8 @@
         "forms": {
           "praes": "verlängert",
           "praet": "verlängerte"
-        }
+        },
+        "note": "einen Pass verlängern = to renew a passport"
       },
       {
         "type": "v",
@@ -15542,6 +15545,1732 @@
     ],
     "grammarTopics": [
       "praep-ort#woher"
+    ]
+  },
+  {
+    "key": "buecher-presse",
+    "icon": "📙",
+    "label": "Bücher & Presse",
+    "added": "2026-12-02",
+    "note": "Roman, Krimi, Comic · Interesse zeigen · Modalverben im Präteritum",
+    "grammarTopics": [
+      "praeteritum#modalverben-praeteritum"
+    ],
+    "alsoCards": [
+      "ki-eingang::die Geschichte",
+      "medien::der Krimi",
+      "essen-mengen::die Zeitschrift",
+      "meintag::die Zeitung",
+      "feste-glueckwuensche::der/die Verwandte",
+      "ki-eingang::weinen",
+      "natur-tourismus::überhaupt nicht",
+      "hotel::sicher"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Autor",
+        "sub": "Pl. -en",
+        "english": "author",
+        "example": "Der Autor liest heute Abend aus seinem neuen Buch.",
+        "exampleEn": "The author is reading from his new book this evening.",
+        "note": "die Autorin = female author",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Autorin",
+        "sub": "Pl. -nen",
+        "english": "(female) author",
+        "example": "Die Autorin schreibt Krimis und Kinderbücher.",
+        "exampleEn": "The author writes crime novels and children's books.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Bilderbuch",
+        "sub": "Pl. ¨-er",
+        "english": "picture book",
+        "example": "Mein Sohn schaut sich gern Bilderbücher an.",
+        "exampleEn": "My son likes looking at picture books.",
+        "note": "das Bild + das Buch",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Comic",
+        "sub": "Pl. -s · A: das Comic, -s",
+        "english": "comic (book)",
+        "example": "Als Kind habe ich viele Comics gelesen.",
+        "exampleEn": "As a child I read lots of comics.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Gedicht",
+        "sub": "Pl. -e",
+        "english": "poem",
+        "example": "Wir lernen im Kurs ein kurzes Gedicht.",
+        "exampleEn": "We're learning a short poem in the course.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Hörbuch",
+        "sub": "Pl. ¨-er",
+        "english": "audiobook",
+        "example": "Im Auto höre ich gern ein Hörbuch.",
+        "exampleEn": "I like listening to an audiobook in the car.",
+        "note": "hören + das Buch",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Kinderbuch",
+        "sub": "Pl. ¨-er",
+        "english": "children's book",
+        "example": "Dieses Kinderbuch ist auch für Erwachsene lustig.",
+        "exampleEn": "This children's book is funny for adults too.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Literatur",
+        "sub": "kein Plural",
+        "english": "literature",
+        "example": "Sie interessiert sich sehr für deutsche Literatur.",
+        "exampleEn": "She's very interested in German literature.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Märchen",
+        "sub": "Pl. -",
+        "english": "fairy tale",
+        "example": "Meine Oma hat mir jeden Abend ein Märchen erzählt.",
+        "exampleEn": "My grandma told me a fairy tale every evening.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Ratgeber",
+        "sub": "Pl. -",
+        "english": "advice book, guide",
+        "example": "Ich habe einen Ratgeber über gesundes Kochen gekauft.",
+        "exampleEn": "I bought a guide to healthy cooking.",
+        "note": "raten = to advise",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Roman",
+        "sub": "Pl. -e",
+        "english": "novel",
+        "example": "Der Roman ist so spannend, ich kann nicht aufhören.",
+        "exampleEn": "The novel is so exciting, I can't stop.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Sachbuch",
+        "sub": "Pl. ¨-er",
+        "english": "non-fiction book",
+        "example": "Ich lese lieber Sachbücher als Romane.",
+        "exampleEn": "I prefer reading non-fiction to novels.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "v",
+        "front": "erfahren",
+        "sub": "hat erfahren",
+        "english": "to find out, to learn (about)",
+        "example": "In dem Buch erfahren wir viel über die Stadt.",
+        "exampleEn": "In the book we learn a lot about the city.",
+        "note": "etwas erfahren (Akk.) · du erfährst, er erfährt",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20",
+        "forms": {
+          "praes": "erfährt",
+          "praet": "erfuhr"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·lesen",
+        "sub": "hat vorgelesen",
+        "english": "to read aloud (to sb)",
+        "example": "Kannst du mir die Geschichte vorlesen?",
+        "exampleEn": "Can you read the story out to me?",
+        "note": "jemandem (Dat.) etwas vorlesen · du liest vor, er liest vor",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20",
+        "forms": {
+          "praes": "liest vor",
+          "praet": "las vor"
+        }
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Alltag",
+        "sub": "kein Plural",
+        "english": "everyday life",
+        "example": "Im Alltag spreche ich viel Deutsch.",
+        "exampleEn": "In everyday life I speak a lot of German.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Decke",
+        "sub": "Pl. -n",
+        "english": "blanket; ceiling",
+        "example": "Mir ist kalt, ich brauche noch eine Decke.",
+        "exampleEn": "I'm cold, I need another blanket.",
+        "note": "die Bettdecke = duvet · A: die Tuchent, -en",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Interesse",
+        "sub": "Pl. -n",
+        "english": "interest",
+        "example": "Hast du Interesse an Büchern?",
+        "exampleEn": "Are you interested in books?",
+        "note": "Interesse an + Dat. haben · sich interessieren für",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Profi",
+        "sub": "Pl. -s",
+        "english": "professional, pro",
+        "example": "Mein Bruder fotografiert wie ein Profi.",
+        "exampleEn": "My brother takes photos like a pro.",
+        "note": "↔ der Anfänger",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "v",
+        "front": "beeilen (sich)",
+        "sub": "hat sich beeilt",
+        "english": "to hurry",
+        "example": "Wir müssen uns beeilen, der Zug fährt gleich.",
+        "exampleEn": "We have to hurry, the train is about to leave.",
+        "note": "Beeil dich! = Hurry up!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20",
+        "forms": {
+          "praes": "beeilt sich",
+          "praet": "beeilte sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "kriegen",
+        "sub": "hat gekriegt",
+        "english": "to get",
+        "example": "Zum Geburtstag habe ich ein Hörbuch gekriegt.",
+        "exampleEn": "I got an audiobook for my birthday.",
+        "note": "umgangssprachlich = bekommen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20",
+        "forms": {
+          "praes": "kriegt",
+          "praet": "kriegte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "ehrlich",
+        "sub": "↔ unehrlich",
+        "english": "honest",
+        "example": "Ehrlich gesagt finde ich den Roman langweilig.",
+        "exampleEn": "To be honest, I find the novel boring.",
+        "note": "ehrlich gesagt = to be honest",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "adj",
+        "front": "furchtbar",
+        "sub": "↔ wunderbar",
+        "english": "terrible, awful",
+        "example": "Den Film finde ich furchtbar.",
+        "exampleEn": "I think the film is awful.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "sonst",
+        "front": "überhaupt",
+        "sub": "",
+        "english": "at all",
+        "example": "Hast du überhaupt Zeit zum Lesen?",
+        "exampleEn": "Do you have time to read at all?",
+        "note": "überhaupt nicht = not at all · überhaupt kein = no … at all",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "sonst",
+        "front": "Und wie!",
+        "sub": "",
+        "english": "And how! / You bet!",
+        "example": "Liest du gern Krimis? – Und wie!",
+        "exampleEn": "Do you like reading crime novels? – You bet!",
+        "note": "ein starkes Ja: großes Interesse",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 20"
+      }
+    ]
+  },
+  {
+    "key": "staat-verwaltung",
+    "icon": "🏛️",
+    "label": "Staat & Verwaltung",
+    "added": "2026-12-02",
+    "note": "Ausweis, Karten, Einbruch · welcher? – dieser · etwas machen lassen",
+    "grammarTopics": [
+      "welcher-dieser#welcher-dieser",
+      "lassen#verb-lassen"
+    ],
+    "alsoCards": [
+      "ausbildung::der Führerschein",
+      "ausbildung::die Kreditkarte",
+      "stadt::das Schloss",
+      "ausbildung::abschließen",
+      "irregular::stehlen",
+      "irregular::brennen",
+      "irregular::lassen",
+      "irregular::schneiden",
+      "irregular::waschen"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Ausweis",
+        "sub": "Pl. -e",
+        "english": "ID card",
+        "example": "Bitte zeigen Sie mir Ihren Ausweis.",
+        "exampleEn": "Please show me your ID.",
+        "note": "der Personalausweis = German identity card",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Bargeld",
+        "sub": "kein Plural",
+        "english": "cash",
+        "example": "Hast du Bargeld dabei?",
+        "exampleEn": "Do you have cash on you?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "sonst",
+        "front": "bar",
+        "sub": "",
+        "english": "in cash",
+        "example": "Kann ich auch bar bezahlen?",
+        "exampleEn": "Can I pay in cash too?",
+        "note": "bar bezahlen ↔ mit Karte bezahlen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die EC-Karte",
+        "sub": "Pl. -n · A: die Bankomatkarte, -n",
+        "english": "bank card, debit card",
+        "example": "Kann ich mit EC-Karte zahlen?",
+        "exampleEn": "Can I pay by debit card?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Telefonkarte",
+        "sub": "Pl. -n · A: die Telefonwertkarte, -n",
+        "english": "phone card",
+        "example": "Für das Telefon im Hotel brauchen Sie eine Telefonkarte.",
+        "exampleEn": "You need a phone card for the phone in the hotel.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Gesundheitskarte",
+        "sub": "Pl. -n · A: die E-Card, -s · CH: die Krankenkassenkarte, -n",
+        "english": "health insurance card",
+        "example": "Beim Arzt brauchen Sie Ihre Gesundheitskarte.",
+        "exampleEn": "You need your health insurance card at the doctor's.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Kundenkarte",
+        "sub": "Pl. -n",
+        "english": "loyalty card, store card",
+        "example": "Haben Sie eine Kundenkarte?",
+        "exampleEn": "Do you have a loyalty card?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Feuerwehr",
+        "sub": "Pl. -en",
+        "english": "fire brigade",
+        "example": "Ruf schnell die Feuerwehr, es brennt!",
+        "exampleEn": "Quick, call the fire brigade, there's a fire!",
+        "note": "Notruf 112",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Polizist",
+        "sub": "Pl. -en",
+        "english": "police officer",
+        "example": "Der Polizist schreibt alles auf.",
+        "exampleEn": "The police officer writes everything down.",
+        "note": "n-Deklination: den / dem Polizisten",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Polizistin",
+        "sub": "Pl. -nen",
+        "english": "(female) police officer",
+        "example": "Die Polizistin fragt nach meinem Ausweis.",
+        "exampleEn": "The police officer asks for my ID.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Täter",
+        "sub": "Pl. -",
+        "english": "offender, culprit",
+        "example": "Die Polizei sucht den Täter noch.",
+        "exampleEn": "The police are still looking for the offender.",
+        "note": "die Tat = the deed",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Versicherung",
+        "sub": "Pl. -en",
+        "english": "insurance (company)",
+        "example": "Nach dem Unfall rufe ich meine Versicherung an.",
+        "exampleEn": "After the accident I'll call my insurance company.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Zeuge",
+        "sub": "Pl. -n",
+        "english": "witness",
+        "example": "Gibt es einen Zeugen?",
+        "exampleEn": "Is there a witness?",
+        "note": "n-Deklination: den / dem Zeugen · die Zeugin",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "v",
+        "front": "ab·sperren",
+        "sub": "hat abgesperrt",
+        "english": "to lock",
+        "example": "Hast du die Haustür abgesperrt?",
+        "exampleEn": "Did you lock the front door?",
+        "note": "vor allem in Süddeutschland und A · = abschließen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "forms": {
+          "praes": "sperrt ab",
+          "praet": "sperrte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·fassen",
+        "sub": "hat angefasst",
+        "english": "to touch",
+        "example": "Bitte nichts anfassen, die Polizei kommt gleich!",
+        "exampleEn": "Please don't touch anything, the police are coming!",
+        "note": "A: auch an·greifen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "forms": {
+          "praes": "fasst an",
+          "praet": "fasste an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "sichern",
+        "sub": "hat gesichert",
+        "english": "to secure; to save (data)",
+        "example": "Du musst deine Daten regelmäßig sichern.",
+        "exampleEn": "You have to back up your data regularly.",
+        "note": "die Sicherheit = safety",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "forms": {
+          "praes": "sichert",
+          "praet": "sicherte"
+        }
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Glühbirne",
+        "sub": "Pl. -n",
+        "english": "light bulb",
+        "example": "Die Glühbirne in der Küche ist kaputt.",
+        "exampleEn": "The light bulb in the kitchen is broken.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Hammer",
+        "sub": "Pl. ¨-",
+        "english": "hammer",
+        "example": "Ich brauche einen Hammer und einen Nagel.",
+        "exampleEn": "I need a hammer and a nail.",
+        "note": "Pl. die Hämmer",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Liste",
+        "sub": "Pl. -n",
+        "english": "list",
+        "example": "Ich schreibe eine Liste für den Einkauf.",
+        "exampleEn": "I'm writing a shopping list.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Strom",
+        "sub": "kein Plural",
+        "english": "electricity",
+        "example": "Ohne Strom funktioniert hier nichts.",
+        "exampleEn": "Nothing works here without electricity.",
+        "note": "auch: der Strom = big river",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Titel",
+        "sub": "Pl. -",
+        "english": "title",
+        "example": "Wie ist der Titel von dem Buch?",
+        "exampleEn": "What's the title of the book?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "v",
+        "front": "ändern",
+        "sub": "hat geändert",
+        "english": "to change",
+        "example": "Ich möchte meine Adresse ändern.",
+        "exampleEn": "I'd like to change my address.",
+        "note": "sich ändern = to change (by itself)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "forms": {
+          "praes": "ändert",
+          "praet": "änderte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nähen",
+        "sub": "hat genäht",
+        "english": "to sew",
+        "example": "Meine Oma näht ihre Kleider selbst.",
+        "exampleEn": "My grandma sews her own clothes.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "forms": {
+          "praes": "näht",
+          "praet": "nähte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "reinigen",
+        "sub": "hat gereinigt",
+        "english": "to clean",
+        "example": "Ich lasse meinen Anzug reinigen.",
+        "exampleEn": "I'm having my suit cleaned.",
+        "note": "die Reinigung = dry cleaner's",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "grammar": [
+          "lassen"
+        ],
+        "forms": {
+          "praes": "reinigt",
+          "praet": "reinigte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "ängstlich",
+        "sub": "↔ mutig",
+        "english": "anxious, fearful",
+        "example": "Nach dem Einbruch ist sie sehr ängstlich.",
+        "exampleEn": "Since the burglary she has been very anxious.",
+        "note": "die Angst → ängstlich",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "adj",
+        "front": "schmal",
+        "sub": "↔ breit",
+        "english": "narrow, slim",
+        "example": "Die Straße ist sehr schmal.",
+        "exampleEn": "The street is very narrow.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21"
+      },
+      {
+        "type": "sonst",
+        "front": "welcher – dieser/der",
+        "sub": "",
+        "english": "which one? – this one / that one",
+        "example": "Welcher Schlüssel gehört Ihnen? – Dieser hier.",
+        "exampleEn": "Which key is yours? – This one here.",
+        "note": "Endungen wie der, die, das: welchen? – diesen / den da",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 21",
+        "grammar": [
+          "welcher-dieser"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "mobilitaet",
+    "icon": "🚲",
+    "label": "Mobilität & Online",
+    "added": "2026-12-02",
+    "note": "Fahrrad, Carsharing · online anmelden · bis, seit(dem)",
+    "grammarTopics": [
+      "nebensatz#bis-seit"
+    ],
+    "alsoCards": [
+      "ausbildung::anmelden",
+      "hotel::die Verbindung",
+      "weg::zurückfahren",
+      "freizeit::klar",
+      "persoenlich::vor·stellen (sich)"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Anmeldung",
+        "sub": "Pl. -en",
+        "english": "registration, sign-up",
+        "example": "Die Anmeldung geht ganz einfach online.",
+        "exampleEn": "Signing up is very easy online.",
+        "note": "sich anmelden → die Anmeldung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Buchstabe",
+        "sub": "Pl. -n",
+        "english": "letter (of the alphabet)",
+        "example": "Das Passwort braucht große und kleine Buchstaben.",
+        "exampleEn": "The password needs capital and small letters.",
+        "note": "n-Deklination: den / dem Buchstaben · der Brief = letter (mail)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Chipkarte",
+        "sub": "Pl. -n",
+        "english": "chip card, smart card",
+        "example": "Mit der Chipkarte kann man das Auto öffnen.",
+        "exampleEn": "You can open the car with the chip card.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Daten",
+        "sub": "nur Plural",
+        "english": "data; details",
+        "example": "Bitte geben Sie Ihre Daten ein.",
+        "exampleEn": "Please enter your details.",
+        "note": "das Datum = date · die Daten = data",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Zugangsdaten",
+        "sub": "nur Plural",
+        "english": "login details",
+        "example": "Ich habe meine Zugangsdaten vergessen.",
+        "exampleEn": "I've forgotten my login details.",
+        "note": "der Zugang = access",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Passwort",
+        "sub": "Pl. ¨-er",
+        "english": "password",
+        "example": "Dein Passwort ist zu kurz.",
+        "exampleEn": "Your password is too short.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Vertrag",
+        "sub": "Pl. ¨-e",
+        "english": "contract",
+        "example": "Ich habe den Vertrag schon unterschrieben.",
+        "exampleEn": "I've already signed the contract.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Zahl",
+        "sub": "Pl. -en",
+        "english": "number",
+        "example": "Das Passwort muss mindestens eine Zahl haben.",
+        "exampleEn": "The password must contain at least one number.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Sonderzeichen",
+        "sub": "Pl. -",
+        "english": "special character",
+        "example": "Ein gutes Passwort hat auch Sonderzeichen wie # oder @.",
+        "exampleEn": "A good password also has special characters like # or @.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Benutzername",
+        "sub": "Pl. -n",
+        "english": "username",
+        "example": "Geben Sie Ihren Benutzernamen ein.",
+        "exampleEn": "Enter your username.",
+        "note": "n-Deklination: den / dem Benutzernamen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "v",
+        "front": "an·klicken",
+        "sub": "hat angeklickt",
+        "english": "to click (on)",
+        "example": "Sie müssen nur das Feld „Login“ anklicken.",
+        "exampleEn": "You just have to click the “Login” box.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "klickt an",
+          "praet": "klickte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·füllen",
+        "sub": "hat ausgefüllt",
+        "english": "to fill in (a form)",
+        "example": "Ich muss noch das Formular ausfüllen.",
+        "exampleEn": "I still have to fill in the form.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "füllt aus",
+          "praet": "füllte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bestätigen",
+        "sub": "hat bestätigt",
+        "english": "to confirm",
+        "example": "Bitte bestätigen Sie Ihre E-Mail-Adresse.",
+        "exampleEn": "Please confirm your email address.",
+        "note": "die Bestätigung = confirmation",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "bestätigt",
+          "praet": "bestätigte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "wählen",
+        "sub": "hat gewählt",
+        "english": "to choose; to dial; to vote",
+        "example": "Wählen Sie ein sicheres Passwort.",
+        "exampleEn": "Choose a secure password.",
+        "note": "eine Nummer wählen = dial a number",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "wählt",
+          "praet": "wählte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·loggen (sich)",
+        "sub": "hat sich eingeloggt",
+        "english": "to log in",
+        "example": "Ich kann mich nicht einloggen.",
+        "exampleEn": "I can't log in.",
+        "note": "↔ sich ausloggen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "loggt sich ein",
+          "praet": "loggte sich ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·drucken",
+        "sub": "hat ausgedruckt",
+        "english": "to print out",
+        "example": "Kannst du mir das Ticket ausdrucken?",
+        "exampleEn": "Can you print out the ticket for me?",
+        "note": "der Drucker = printer",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "druckt aus",
+          "praet": "druckte aus"
+        }
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Fahrkarte",
+        "sub": "Pl. -n · CH: das Billett, -e",
+        "english": "ticket (bus, train)",
+        "example": "Ich kaufe die Fahrkarte am Automaten.",
+        "exampleEn": "I'm buying the ticket at the machine.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Mitglied",
+        "sub": "Pl. -er",
+        "english": "member",
+        "example": "Ich bin Mitglied im Sportverein.",
+        "exampleEn": "I'm a member of the sports club.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Organisation",
+        "sub": "Pl. -en",
+        "english": "organisation",
+        "example": "Sie arbeitet für eine Organisation für Umweltschutz.",
+        "exampleEn": "She works for an environmental organisation.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Steuer",
+        "sub": "Pl. -n",
+        "english": "tax",
+        "example": "Für das Auto muss man Steuern zahlen.",
+        "exampleEn": "You have to pay tax on a car.",
+        "note": "die Steuer (tax) ≠ das Steuer (steering wheel)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Umwelt",
+        "sub": "kein Plural",
+        "english": "environment",
+        "example": "Wir wollen die Umwelt schützen.",
+        "exampleEn": "We want to protect the environment.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "adj",
+        "front": "umweltfreundlich",
+        "sub": "↔ umweltschädlich",
+        "english": "environmentally friendly",
+        "example": "Das Fahrrad ist sehr umweltfreundlich.",
+        "exampleEn": "The bicycle is very environmentally friendly.",
+        "note": "die Umwelt + freundlich",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Ziel",
+        "sub": "Pl. -e",
+        "english": "destination; goal",
+        "example": "Mit dem Rad ist man oft schneller am Ziel.",
+        "exampleEn": "By bike you often get to your destination faster.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "v",
+        "front": "besitzen",
+        "sub": "hat besessen",
+        "english": "to own",
+        "example": "Ich besitze kein Auto mehr.",
+        "exampleEn": "I don't own a car any more.",
+        "note": "der Besitzer = owner",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "besitzt",
+          "praet": "besaß"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erreichen",
+        "sub": "hat erreicht",
+        "english": "to reach; to catch (a train)",
+        "example": "Ich habe den Zug gerade noch erreicht.",
+        "exampleEn": "I only just caught the train.",
+        "note": "jemanden erreichen = to reach sb (by phone)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "erreicht",
+          "praet": "erreichte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mieten",
+        "sub": "hat gemietet",
+        "english": "to rent",
+        "example": "Im Urlaub mieten wir ein Auto.",
+        "exampleEn": "We rent a car on holiday.",
+        "note": "mieten ↔ vermieten (to rent out) · die Miete",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "mietet",
+          "praet": "mietete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "teilen",
+        "sub": "hat geteilt",
+        "english": "to share; to divide",
+        "example": "Wir teilen uns ein Auto.",
+        "exampleEn": "We share a car.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "teilt",
+          "praet": "teilte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·bringen",
+        "sub": "hat zurückgebracht",
+        "english": "to bring back, to return",
+        "example": "Ich muss das Auto bis 18 Uhr zurückbringen.",
+        "exampleEn": "I have to return the car by 6 pm.",
+        "note": "zurück- = back: zurückfahren, zurückkommen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22",
+        "forms": {
+          "praes": "bringt zurück",
+          "praet": "brachte zurück"
+        }
+      },
+      {
+        "type": "sonst",
+        "front": "außerhalb",
+        "sub": "↔ innerhalb",
+        "english": "outside (of)",
+        "example": "Wir wohnen außerhalb der Stadt.",
+        "exampleEn": "We live outside the town.",
+        "note": "außerhalb + Genitiv",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "sonst",
+        "front": "höchstens",
+        "sub": "↔ mindestens",
+        "english": "at most",
+        "example": "Ich fahre höchstens zehn Minuten zur Arbeit.",
+        "exampleEn": "It takes me ten minutes at most to get to work.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "sonst",
+        "front": "Na klar!",
+        "sub": "A: auch: Na sicher!",
+        "english": "Of course! Sure!",
+        "example": "Kommst du mit? – Na klar!",
+        "exampleEn": "Are you coming along? – Of course!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      },
+      {
+        "type": "sonst",
+        "front": "unterwegs",
+        "sub": "",
+        "english": "on the way, out and about",
+        "example": "Ich bin viel mit dem Fahrrad unterwegs.",
+        "exampleEn": "I get around a lot by bike.",
+        "note": "unterwegs sein = to be on the road",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 22"
+      }
+    ]
+  },
+  {
+    "key": "schule-beruf",
+    "icon": "🏫",
+    "label": "Schule & Beruf",
+    "added": "2026-12-02",
+    "note": "Schulsystem, Ausbildung, Bewerbung · Relativsätze: der Beruf, der zu mir passt",
+    "grammarTopics": [
+      "relativsatz#relativpronomen"
+    ],
+    "alsoCards": [
+      "arbeit::die Schule",
+      "ausbildung::die Prüfung",
+      "arbeit::die Ausbildung",
+      "sprachen-lernen::das Semester",
+      "irregular::bewerben",
+      "wetter::die Laune",
+      "essen-mengen::genug"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Abitur",
+        "sub": "kein Plural · A: die Matura · CH: die Matur",
+        "english": "school-leaving exam (for university)",
+        "example": "Nach dem Abitur möchte sie studieren.",
+        "exampleEn": "After her final exams she wants to go to university.",
+        "note": "das Abitur machen",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Berufsschule",
+        "sub": "Pl. -n",
+        "english": "vocational school",
+        "example": "Während der Lehre geht er zwei Tage pro Woche in die Berufsschule.",
+        "exampleEn": "During his apprenticeship he goes to vocational school two days a week.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Fachhochschule",
+        "sub": "Pl. -n",
+        "english": "university of applied sciences",
+        "example": "Sie studiert Informatik an einer Fachhochschule.",
+        "exampleEn": "She studies computer science at a university of applied sciences.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Gesamtschule",
+        "sub": "Pl. -n",
+        "english": "comprehensive school",
+        "example": "An der Gesamtschule kann man verschiedene Abschlüsse machen.",
+        "exampleEn": "At a comprehensive school you can get different qualifications.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Grundschule",
+        "sub": "Pl. -n · A: die Volksschule, -n · CH: die Primarschule, -n",
+        "english": "primary school",
+        "example": "Die Kinder gehen vier Jahre in die Grundschule.",
+        "exampleEn": "Children go to primary school for four years.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Gymnasium",
+        "sub": "Pl. Gymnasien · CH: auch die Kantonsschule, -n",
+        "english": "grammar school (academic secondary school)",
+        "example": "Nach dem Gymnasium kann man an die Universität gehen.",
+        "exampleEn": "After grammar school you can go to university.",
+        "note": "≠ gym (= das Fitnessstudio)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Hauptschule",
+        "sub": "Pl. -n",
+        "english": "secondary school (basic level)",
+        "example": "Er hat die Hauptschule abgeschlossen und eine Lehre gemacht.",
+        "exampleEn": "He finished secondary school and did an apprenticeship.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Lehre",
+        "sub": "Pl. -n",
+        "english": "apprenticeship",
+        "example": "Sie macht eine Lehre als Köchin.",
+        "exampleEn": "She's doing an apprenticeship as a cook.",
+        "note": "≈ die Ausbildung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Note",
+        "sub": "Pl. -n",
+        "english": "mark, grade",
+        "example": "In Deutsch hatte ich immer gute Noten.",
+        "exampleEn": "I always had good marks in German.",
+        "note": "in Deutschland: 1 = sehr gut … 6 = ungenügend",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Realschule",
+        "sub": "Pl. -n",
+        "english": "secondary school (intermediate level)",
+        "example": "Nach der Realschule hat er eine Ausbildung gemacht.",
+        "exampleEn": "After secondary school he did vocational training.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Zeugnis",
+        "sub": "Pl. -se",
+        "english": "school report; certificate",
+        "example": "Am Ende des Schuljahres bekommen die Kinder ein Zeugnis.",
+        "exampleEn": "At the end of the school year the children get a report.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "adj",
+        "front": "mündlich",
+        "sub": "↔ schriftlich",
+        "english": "oral, spoken",
+        "example": "Morgen habe ich die mündliche Prüfung.",
+        "exampleEn": "Tomorrow I have the oral exam.",
+        "note": "der Mund → mündlich",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "adj",
+        "front": "schriftlich",
+        "sub": "↔ mündlich",
+        "english": "written",
+        "example": "Die schriftliche Prüfung dauert zwei Stunden.",
+        "exampleEn": "The written exam takes two hours.",
+        "note": "schreiben → schriftlich",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Bewerbung",
+        "sub": "Pl. -en",
+        "english": "(job) application",
+        "example": "Ich schreibe eine Bewerbung für die Stelle.",
+        "exampleEn": "I'm writing an application for the job.",
+        "note": "sich bewerben → die Bewerbung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Einkommen",
+        "sub": "Pl. -",
+        "english": "income",
+        "example": "Mit meinem Einkommen bin ich zufrieden.",
+        "exampleEn": "I'm happy with my income.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Kündigung",
+        "sub": "Pl. -en",
+        "english": "notice (of termination)",
+        "example": "Er hat gestern seine Kündigung bekommen.",
+        "exampleEn": "He got his notice yesterday.",
+        "note": "kündigen → die Kündigung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Praktikant",
+        "sub": "Pl. -en",
+        "english": "intern",
+        "example": "Der Praktikant hilft im Büro.",
+        "exampleEn": "The intern helps in the office.",
+        "note": "n-Deklination: den / dem Praktikanten · die Praktikantin",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Tätigkeit",
+        "sub": "Pl. -en",
+        "english": "activity; job, task",
+        "example": "Welche Tätigkeiten gehören zu Ihrem Beruf?",
+        "exampleEn": "Which tasks are part of your job?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "v",
+        "front": "kündigen",
+        "sub": "hat gekündigt",
+        "english": "to quit, to give notice",
+        "example": "Ich habe meinen Job gekündigt.",
+        "exampleEn": "I've quit my job.",
+        "note": "jemandem kündigen (Dat.) = to dismiss sb",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23",
+        "forms": {
+          "praes": "kündigt",
+          "praet": "kündigte"
+        }
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Elektroinstallateur",
+        "sub": "Pl. -e · CH: auch der Elektromonteur, -e",
+        "english": "electrician",
+        "example": "Der Elektroinstallateur repariert das Licht.",
+        "exampleEn": "The electrician is repairing the light.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Thema",
+        "sub": "Pl. Themen",
+        "english": "topic, subject",
+        "example": "Das Thema interessiert mich sehr.",
+        "exampleEn": "The topic interests me a lot.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "v",
+        "front": "kopieren",
+        "sub": "hat kopiert",
+        "english": "to copy",
+        "example": "Kannst du mir die Seite kopieren?",
+        "exampleEn": "Can you copy the page for me?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23",
+        "forms": {
+          "praes": "kopiert",
+          "praet": "kopierte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "stören",
+        "sub": "hat gestört",
+        "english": "to disturb, to bother",
+        "example": "Entschuldigung, darf ich kurz stören?",
+        "exampleEn": "Sorry, may I disturb you for a moment?",
+        "note": "Das stört mich. = That bothers me.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23",
+        "forms": {
+          "praes": "stört",
+          "praet": "störte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·haben",
+        "sub": "hat vorgehabt",
+        "english": "to plan, to intend",
+        "example": "Ich weiß noch nicht, was wir am Wochenende vorhaben.",
+        "exampleEn": "I don't know yet what we're planning for the weekend.",
+        "note": "Das habe ich vor. = That's my plan. · Was hast du vor?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23",
+        "forms": {
+          "praes": "hat vor",
+          "praet": "hatte vor"
+        }
+      },
+      {
+        "type": "sonst",
+        "front": "eigentlich",
+        "sub": "",
+        "english": "actually; really",
+        "example": "Eigentlich wollte ich Lehrerin werden.",
+        "exampleEn": "Actually I wanted to become a teacher.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "adj",
+        "front": "freiwillig",
+        "sub": "",
+        "english": "voluntary",
+        "example": "Die Arbeit im Verein ist freiwillig.",
+        "exampleEn": "The work in the club is voluntary.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "sonst",
+        "front": "neulich",
+        "sub": "",
+        "english": "recently, the other day",
+        "example": "Neulich habe ich meine alte Lehrerin getroffen.",
+        "exampleEn": "The other day I met my old teacher.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "sonst",
+        "front": "vorgestern",
+        "sub": "↔ übermorgen",
+        "english": "the day before yesterday",
+        "example": "Vorgestern hatte ich eine Prüfung.",
+        "exampleEn": "I had an exam the day before yesterday.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Universität",
+        "sub": "Pl. -en",
+        "english": "university",
+        "example": "Sie studiert Medizin an der Universität.",
+        "exampleEn": "She studies medicine at university.",
+        "note": "kurz: die Uni",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Studium",
+        "sub": "Pl. Studien",
+        "english": "(university) studies",
+        "example": "Nach dem Studium möchte ich im Ausland arbeiten.",
+        "exampleEn": "After my studies I'd like to work abroad.",
+        "note": "studieren → das Studium",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Lebenslauf",
+        "sub": "Pl. ¨-e",
+        "english": "CV, résumé",
+        "example": "Zur Bewerbung gehört ein Lebenslauf.",
+        "exampleEn": "A CV is part of the application.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Schulabschluss",
+        "sub": "Pl. ¨-e",
+        "english": "school-leaving qualification",
+        "example": "Ohne Schulabschluss ist es schwer, eine Lehre zu finden.",
+        "exampleEn": "Without a school-leaving qualification it's hard to find an apprenticeship.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 23"
+      }
+    ]
+  },
+  {
+    "key": "ausland",
+    "icon": "✈️",
+    "label": "Arbeiten im Ausland",
+    "added": "2026-12-02",
+    "note": "Pass, Visum, Flug · Präteritum: kam, gab, fand, sah",
+    "grammarTopics": [
+      "praeteritum#alle-verben"
+    ],
+    "alsoCards": [
+      "unterwegs::die Grenze",
+      "unterwegs::die Ankunft",
+      "ki-eingang::der Anschluss",
+      "kultur::verlängern",
+      "veranstaltungen::verabreden (sich)"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Abflug",
+        "sub": "Pl. ¨-e",
+        "english": "departure (of a flight)",
+        "example": "Der Abflug ist um halb acht.",
+        "exampleEn": "The flight leaves at half past seven.",
+        "note": "↔ die Ankunft",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Impfung",
+        "sub": "Pl. -en",
+        "english": "vaccination",
+        "example": "Für die Reise brauche ich eine Impfung.",
+        "exampleEn": "I need a vaccination for the trip.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Konsulat",
+        "sub": "Pl. -e",
+        "english": "consulate",
+        "example": "Das Visum bekommt man beim Konsulat.",
+        "exampleEn": "You get the visa at the consulate.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Kontrolle",
+        "sub": "Pl. -n",
+        "english": "check, inspection",
+        "example": "An der Grenze gibt es eine Kontrolle.",
+        "exampleEn": "There's a check at the border.",
+        "note": "kontrollieren → die Kontrolle",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Pass",
+        "sub": "Pl. ¨-e",
+        "english": "passport",
+        "example": "Mein Pass ist nicht mehr gültig.",
+        "exampleEn": "My passport is no longer valid.",
+        "note": "auch: der Reisepass",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Verspätung",
+        "sub": "Pl. -en",
+        "english": "delay",
+        "example": "Der Zug hat zwanzig Minuten Verspätung.",
+        "exampleEn": "The train is twenty minutes late.",
+        "note": "spät → die Verspätung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Visum",
+        "sub": "Pl. Visa",
+        "english": "visa",
+        "example": "Für die Reise brauche ich ein Visum.",
+        "exampleEn": "I need a visa for the trip.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Zoll",
+        "sub": "Pl. ¨-e",
+        "english": "customs",
+        "example": "Am Zoll muss man den Koffer öffnen.",
+        "exampleEn": "At customs you have to open your suitcase.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "v",
+        "front": "beantragen",
+        "sub": "hat beantragt",
+        "english": "to apply for (officially)",
+        "example": "Ich muss ein Visum beantragen.",
+        "exampleEn": "I have to apply for a visa.",
+        "note": "ein Visum / einen Pass beantragen · für einen Job: sich bewerben",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24",
+        "forms": {
+          "praes": "beantragt",
+          "praet": "beantragte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "gültig",
+        "sub": "↔ ungültig",
+        "english": "valid",
+        "example": "Ist Ihr Ausweis noch gültig?",
+        "exampleEn": "Is your ID still valid?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Apartment",
+        "sub": "Pl. -s · A/CH: die Wohnung, -en",
+        "english": "apartment (small flat)",
+        "example": "Wir haben ein kleines Apartment in der Stadt gemietet.",
+        "exampleEn": "We've rented a small apartment in town.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Erinnerung",
+        "sub": "Pl. -en",
+        "english": "memory",
+        "example": "Ich habe viele schöne Erinnerungen an Spanien.",
+        "exampleEn": "I have lots of lovely memories of Spain.",
+        "note": "sich erinnern an → die Erinnerung",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Geburt",
+        "sub": "Pl. -en",
+        "english": "birth",
+        "example": "Nach der Geburt von unserer Tochter sind wir umgezogen.",
+        "exampleEn": "After our daughter was born we moved.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Kenntnis",
+        "sub": "Pl. -se",
+        "english": "knowledge",
+        "example": "Für den Job brauchen Sie gute Kenntnisse in Englisch.",
+        "exampleEn": "For the job you need a good knowledge of English.",
+        "note": "meist Plural: Kenntnisse · die Deutschkenntnisse",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Zuhause",
+        "sub": "kein Plural",
+        "english": "home",
+        "example": "Berlin ist jetzt mein Zuhause.",
+        "exampleEn": "Berlin is my home now.",
+        "note": "zu Hause / nach Hause · das Zuhause (Nomen)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Zukunft",
+        "sub": "kein Plural",
+        "english": "future",
+        "example": "In Zukunft möchte ich im Ausland arbeiten.",
+        "exampleEn": "In future I'd like to work abroad.",
+        "note": "↔ die Vergangenheit",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "v",
+        "front": "leiten",
+        "sub": "hat geleitet",
+        "english": "to lead, to run, to manage",
+        "example": "Sie leitet ein kleines Hotel in Wien.",
+        "exampleEn": "She runs a small hotel in Vienna.",
+        "note": "der Leiter / die Leiterin = manager",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24",
+        "forms": {
+          "praes": "leitet",
+          "praet": "leitete"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "ähnlich",
+        "sub": "",
+        "english": "similar",
+        "example": "Das Wetter ist ähnlich wie in Deutschland.",
+        "exampleEn": "The weather is similar to Germany.",
+        "note": "ähnlich wie … · jemandem ähnlich sein",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "adj",
+        "front": "sinnvoll",
+        "sub": "↔ sinnlos",
+        "english": "sensible, useful",
+        "example": "Ein Sprachkurs vor der Reise ist sinnvoll.",
+        "exampleEn": "A language course before the trip makes sense.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      },
+      {
+        "type": "adj",
+        "front": "wach",
+        "sub": "↔ müde",
+        "english": "awake",
+        "example": "Ich bin schon um fünf Uhr wach.",
+        "exampleEn": "I'm already awake at five o'clock.",
+        "note": "auf·wachen = to wake up",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 24"
+      }
     ]
   },
   {

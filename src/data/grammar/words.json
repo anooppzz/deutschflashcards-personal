@@ -315,6 +315,11 @@
         "en": "for / since (from the past up to now)",
         "ex": "Ich lerne seit einem Jahr Deutsch.",
         "exEn": "I've been learning German for a year."
+      },
+      {
+        "en": "since (connector, like seitdem: the verb goes to the end)",
+        "ex": "Seit ich hier wohne, fahre ich Rad.",
+        "exEn": "Since I've lived here, I've cycled."
       }
     ]
   },
@@ -351,6 +356,11 @@
         "en": "to / as far as (place, often bis zum / zur)",
         "ex": "Gehen Sie bis zur Ampel.",
         "exEn": "Go as far as the traffic lights."
+      },
+      {
+        "en": "until (connector: the verb goes to the end)",
+        "ex": "Ich warte, bis du kommst.",
+        "exEn": "I'll wait until you come."
       }
     ]
   },
@@ -711,6 +721,18 @@
         "en": "although (the verb goes to the end)",
         "ex": "Ich gehe spazieren, obwohl es regnet.",
         "exEn": "I'm going for a walk although it's raining."
+      }
+    ]
+  },
+  {
+    "w": "seitdem",
+    "group": "Konnektor",
+    "topic": "nebensatz",
+    "meanings": [
+      {
+        "en": "since (connector: the verb goes to the end)",
+        "ex": "Seitdem ich Rad fahre, bin ich fitter.",
+        "exEn": "Since I've been cycling, I've been fitter."
       }
     ]
   },

@@ -226,7 +226,7 @@ describe("German sentences in bullets stay visible", () => {
       .filter((it) => { const en = words(it.en); return ![...words(it.de)].some((w) => en.has(w)); })
       .map((it) => `${t.key}: ${it.de}`)));
   // topics already converted: no hidden German at all
-  const DONE = ["praep-ort", "indirekte-fragen"];
+  const DONE = ["praep-ort", "indirekte-fragen", "welcher-dieser", "lassen", "relativsatz"];
 
   it("converted topics show every German sentence", () => {
     expect(hidden.filter((h) => DONE.some((k) => h.startsWith(`${k}: `)))).toEqual([]);

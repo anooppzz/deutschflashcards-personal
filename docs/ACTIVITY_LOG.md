@@ -22,7 +22,8 @@ change `6715def`). Nothing is half-built.
 
 **Open from the report (not requested yet – let the learner choose):** module review quiz
 (after L13–15, 16–18, 19–21) · "Das kann ich" checklist per chapter · picture mode · short
-writing tasks per chapter · learning tips. Not checked: Lektion 20–24; Lektion 1–12 (no
+writing tasks per chapter · learning tips. Lektion 20–24 were added on 2026-12-02 (see the
+log). Not checked: Lektion 1–12 (no
 A2.1 books); articles/plurals/meanings of older cards were not proofread.
 
 **Working on the learner's Windows PC:** no Node/npm and no `gh`; use Bun:
@@ -37,6 +38,10 @@ then delete it. Check the Actions run with
 verify locally, ask "push it live?", then report the commit shown at the bottom of the app.
 
 ## Pending
+
+- [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
+  in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (the drills exist for L13–19),
+  if the learner wants them.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
@@ -218,6 +223,58 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-02 – Lektion 20–24: five new chapters, grammar, Lesen texts
+
+The learner asked to add Lektion 20 to the end of the book. Source: the Lernwortschatz
+pages in the Arbeitsbuch (pp. 65, 71, 83, 89, 95), the Bildlexikon strips and the
+Grammatik boxes in the Kursbuch (pp. 48, 52, 60, 64, 68). All example sentences and texts
+were written by the agent.
+
+- **Chapters** (`added` 2026-12-02, source "Menschen A2 · Einheit N"): 📙 Bücher & Presse
+  (L20, 24 cards), 🏛️ Staat & Verwaltung (L21, 27), 🚲 Mobilität & Online (L22, 32),
+  🏫 Schule & Beruf (L23, 32), ✈️ Arbeiten im Ausland (L24, 20) = 135 new cards, with picture
+  words that aren't in the word list (Kundenkarte, einloggen, Benutzername, Sonderzeichen,
+  ausdrucken, Universität, Studium, Lebenslauf, Schulabschluss).
+- **Already in the app → linked (`alsoCards`):** L20 die Geschichte, der Krimi, die
+  Zeitschrift, die Zeitung, der/die Verwandte, weinen, überhaupt nicht, sicher (Sicher!) ·
+  L21 der Führerschein, die Kreditkarte, das Schloss, abschließen, stehlen, brennen, lassen,
+  schneiden, waschen · L22 anmelden, die Verbindung, zurückfahren, klar, vor·stellen (sich) ·
+  L23 die Schule, die Prüfung, die Ausbildung, das Semester, bewerben, die Laune, genug ·
+  L24 die Grenze, die Ankunft, der Anschluss, verlängern, verabreden (sich).
+- **Book sub-phrases** went into the head card's note, not their own card: ehrlich gesagt,
+  Das stört mich., Das habe ich vor., genug haben, unterwegs sein, einen Pass verlängern.
+- **Existing cards given the book's second meaning** (ids unchanged): abschließen + "to
+  lock", das Schloss + "lock", lassen (Irregular) + "to have sth done" and the new topic.
+- **Grammar:** new topics `welcher-dieser` (Welcher? – Dieser. / Der da., L21),
+  `lassen` (etwas machen lassen, L21) and `relativsatz` (Relativpronomen und Relativsatz,
+  L23), each with ✏️ 10 questions. New sections: Präteritum → `modalverben-praeteritum`
+  (L20) and `alle-verben` (sagen, kommen, geben, finden, sehen, L24); Nebensätze →
+  `bis-seit` (L22). 📌 grammarTopics set for all five chapters. words.json: seitdem (new),
+  seit and bis as connectors. The new topics are in the ratchet test's DONE list.
+- **📰 Lesen:** one text per chapter (Mia liest, Ein Einbruch, Ohne eigenes Auto, Jonas
+  sucht seinen Weg, Zwei Jahre in Kanada).
+- **✍️ Text prüfen fix:** "Als Kind …" was read as an *als*-clause with the verb missing at
+  the end. Now *als* + a noun without an article is not treated as a clause (test added).
+- Unsure reading: L21 "Hammer der, -" – the scan shows no umlaut mark; the card uses the
+  correct plural *Hämmer* (Pl. ¨-).
+- Checked: tests, lint, build; all 38 grammar topics at 360 and 390px, the Ein Einbruch
+  text at 360px. Not done: 🧱 Sätze sets and 👄 pronunciation drills for L20–24.
+
+| Book | App place |
+|---|---|
+| L20 Lernwortschatz (AB p. 65) | 🃏 Lernen → 📚 Themen → 📙 Bücher & Presse |
+| L20 Modalverben: Präteritum (KB p. 48) | 📖 Grammatik → Präteritum → "Modalverben: Präteritum" |
+| L21 Lernwortschatz (AB p. 71) | 📚 Themen → 🏛️ Staat & Verwaltung |
+| L21 Frageartikel welch- / dieser, der (KB p. 52) | 📖 Grammatik → "Welcher? – Dieser. / Der da." |
+| L21 Verb lassen (KB p. 52) | 📖 Grammatik → "Verb lassen: etwas machen lassen" |
+| L22 Lernwortschatz (AB p. 83) | 📚 Themen → 🚲 Mobilität & Online |
+| L22 Konjunktionen bis, seit(dem) (KB p. 60) | 📖 Grammatik → Nebensätze → "Konjunktionen bis, seit(dem)" |
+| L23 Lernwortschatz (AB p. 89) | 📚 Themen → 🏫 Schule & Beruf |
+| L23 Relativpronomen und Relativsatz (KB p. 64) | 📖 Grammatik → "Relativsätze" |
+| L24 Lernwortschatz (AB p. 95) | 📚 Themen → ✈️ Arbeiten im Ausland |
+| L24 Präteritum (KB p. 68) | 📖 Grammatik → Präteritum → "Präteritum: regelmäßige und unregelmäßige Verben" |
+| Texts for each chapter | ☰ Mehr → 📰 Lesen |
 
 ### 2026-12-02 – Handover notes for the next session
 

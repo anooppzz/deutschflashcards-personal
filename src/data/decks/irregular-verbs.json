@@ -35,11 +35,12 @@
     "präteritum": "ließ",
     "hilfsverb": "hat",
     "partizip": "gelassen",
-    "english": "to let / leave",
+    "english": "to let, to leave; to have (sth done)",
     "example": "Ich habe das Fahrrad zu Hause gelassen.",
     "level": "A1",
     "grammar": [
-      "imperativ"
+      "imperativ",
+      "lassen"
     ]
   },
   {

@@ -930,6 +930,188 @@
     ]
   },
   {
+    "key": "welcher-dieser",
+    "level": "A2",
+    "group": {"de": "Nomen & Artikel", "en": "Nouns & Articles"},
+    "title": {"de": "Welcher? – Dieser. / Der da.", "en": "Which one? – This one. / That one."},
+    "intro": {
+      "what": {
+        "de": "Mit **welch-** fragst du nach einer Sache aus einer Gruppe. Mit **dieser** oder **der da** zeigst du auf sie.",
+        "en": "With **welch-** (which) you ask about one thing out of a group. With **dieser** (this one) or **der da** (that one) you point to it."
+      },
+      "when": {
+        "de": "Im Geschäft, auf dem Amt, bei der Polizei: Welchen Ausweis meinen Sie? – Den da.",
+        "en": "In a shop, at an office, with the police: Welchen Ausweis meinen Sie? (Which ID do you mean?) – Den da. (That one.)"
+      },
+      "english": {
+        "de": "**welcher** = which, **dieser** = this one, **der da** = that one. Im Englischen bleiben die Wörter gleich, im Deutschen ändert sich die Endung wie bei der, die, das.",
+        "en": "**welcher** = which, **dieser** = this one, **der da** = that one. English words never change; in German the ending changes like der, die, das."
+      },
+      "remember": {"de": "Welche Tasche gehört Ihnen? – Diese hier.", "en": "Which bag is yours? – This one here."}
+    },
+    "summary": {
+      "de": "**welch-** und **dies-** bekommen die Endung vom Artikel: d**er** → welch**er**, dies**er**; d**en** → welch**en**, dies**en**. Ohne Nomen geht auch **der / den / dem** + da.",
+      "en": "**welch-** and **dies-** take the article's ending: d**er** → welch**er**, dies**er**; d**en** → welch**en**, dies**en**. Without a noun you can also say **der / den / dem** + da (that one)."
+    },
+    "sections": [
+      {
+        "type": "table",
+        "id": "welcher-dieser",
+        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "title": {
+          "de": "Frageartikel welch- – Demonstrativpronomen dieser, der",
+          "en": "Question word welch- – demonstrative pronoun dieser, der"
+        },
+        "head": ["", {"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
+        "rows": [
+          [
+            "der",
+            {"t": "Welch**er**?", "en": "Which one?"},
+            {"t": "Dies**er**. / **Der** da.", "en": "This one. / That one."}
+          ],
+          [
+            "das",
+            {"t": "Welch**es**?", "en": "Which one?"},
+            {"t": "Dies**es**. / **Das** hier.", "en": "This one. / This one here."}
+          ],
+          [
+            "die",
+            {"t": "Welch**e**?", "en": "Which one?"},
+            {"t": "Dies**e**. / **Die** da.", "en": "This one. / That one."}
+          ],
+          [
+            "die (Pl.)",
+            {"t": "Welch**e**?", "en": "Which ones?"},
+            {"t": "Dies**e**. / **Die** dort.", "en": "These. / Those over there."}
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "title": {"de": "Akkusativ", "en": "Accusative"},
+        "head": ["", {"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
+        "rows": [
+          [
+            "den",
+            {"t": "Welch**en**?", "en": "Which one?"},
+            {"t": "Dies**en**. / **Den** da.", "en": "This one. / That one."}
+          ],
+          [
+            "das",
+            {"t": "Welch**es**?", "en": "Which one?"},
+            {"t": "Dies**es**. / **Das** hier.", "en": "This one. / This one here."}
+          ],
+          [
+            "die",
+            {"t": "Welch**e**?", "en": "Which one?"},
+            {"t": "Dies**e**. / **Die** da.", "en": "This one. / That one."}
+          ],
+          [
+            "die (Pl.)",
+            {"t": "Welch**e**?", "en": "Which ones?"},
+            {"t": "Dies**e**. / **Die** dort.", "en": "These. / Those over there."}
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "title": {"de": "Dativ", "en": "Dative"},
+        "head": ["", {"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
+        "rows": [
+          [
+            "dem (der)",
+            {"t": "Welch**em**?", "en": "Which one?"},
+            {"t": "Dies**em**. / **Dem** da.", "en": "This one. / That one."}
+          ],
+          [
+            "dem (das)",
+            {"t": "Welch**em**?", "en": "Which one?"},
+            {"t": "Dies**em**. / **Dem** hier.", "en": "This one. / This one here."}
+          ],
+          [
+            "der (die)",
+            {"t": "Welch**er**?", "en": "Which one?"},
+            {"t": "Dies**er**. / **Der** da.", "en": "This one. / That one."}
+          ],
+          [
+            "den (Pl.)",
+            {"t": "Welch**en**?", "en": "Which ones?"},
+            {"t": "Dies**en**. / **Denen** dort.", "en": "These. / Those over there."}
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "title": {"de": "Mit Nomen: welcher Ausweis? – dieser Ausweis", "en": "With a noun: which ID? – this ID"},
+        "head": [{"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
+        "rows": [
+          [
+            {"t": "Welch**er** Ausweis ist das?", "en": "Which ID is that?"},
+            {"t": "Dies**er** Ausweis ist von mir.", "en": "This ID is mine."}
+          ],
+          [
+            {"t": "Welch**en** Schlüssel suchen Sie?", "en": "Which key are you looking for?"},
+            {"t": "Dies**en** Schlüssel hier.", "en": "This key here."}
+          ],
+          [
+            {"t": "Mit welch**em** Bus fahren Sie?", "en": "Which bus are you taking?"},
+            {"t": "Mit dies**em** Bus.", "en": "This bus."}
+          ],
+          [
+            {"t": "Welch**e** Karten haben Sie?", "en": "Which cards do you have?"},
+            {"t": "Dies**e** Karten hier.", "en": "These cards here."}
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "So merkst du es dir", "en": "How to remember"},
+        "items": [
+          {
+            "de": "**welch-** und **dies-** = Endung vom Artikel: d**er** → welch**er**, dies**er**; d**em** → welch**em**, dies**em**.",
+            "en": "**welch-** and **dies-** = the article's ending: d**er** → welch**er**, dies**er**; d**em** → welch**em**, dies**em**."
+          },
+          {
+            "de": "Ohne Nomen zeigt **der / die / das** + **da / hier / dort** auf eine Sache: **Den da** meine ich.",
+            "en": "Without a noun, **der / die / das** + **da / hier / dort** points at a thing: **Den da** meine ich (I mean that one)."
+          },
+          {
+            "de": "Nur der Dativ Plural ist anders: **denen** (nicht den): Mit **denen** dort.",
+            "en": "Only the dative plural is different: **denen** (not den): Mit **denen** dort (with those over there)."
+          },
+          {
+            "t": "Meinen Sie diesen Schlüssel? – Ja, genau, **den** meine ich.",
+            "en": "Do you mean this key? – Yes, exactly, that's the one I mean."
+          }
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "❌ Welcher Tasche gehört dir? ✅ **Welche** Tasche gehört dir? – die Tasche → welch**e** (wie die).",
+          "en": "❌ Welcher Tasche gehört dir? ✅ **Welche** Tasche gehört dir? (Which bag is yours?) – die Tasche → welch**e** (like die)."
+        }
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "**Der da** über eine Person klingt unhöflich. Höflicher: **dieser Herr**, **die Frau dort**.",
+          "en": "**Der da** (that one) about a person sounds rude. More polite: **dieser Herr** (this gentleman), **die Frau dort** (the woman over there)."
+        }
+      }
+    ],
+    "examples": [
+      {"de": "Welchen Pullover nimmst du? – Diesen hier.", "en": "Which jumper are you taking? – This one here."},
+      {
+        "de": "Welche Karte brauchen Sie? – Die da, die Gesundheitskarte.",
+        "en": "Which card do you need? – That one, the health insurance card."
+      },
+      {"de": "Dieses Buch kenne ich schon.", "en": "I already know this book."}
+    ]
+  },
+  {
     "key": "praesens-regelmaessig",
     "level": "A1",
     "group": {"de": "Verben", "en": "Verbs"},
@@ -1431,6 +1613,35 @@
         ]
       },
       {
+        "type": "table",
+        "id": "modalverben-praeteritum",
+        "book": "Menschen A2 · Einheit 20 · S. 48",
+        "title": {"de": "Modalverben: Präteritum", "en": "Modal verbs: simple past"},
+        "head": ["", "können", "müssen", "dürfen"],
+        "rows": [
+          ["ich", "konn**te**", "muss**te**", "durf**te**"],
+          ["du", "konn**test**", "muss**test**", "durf**test**"],
+          ["er/es/sie", "konn**te**", "muss**te**", "durf**te**"],
+          ["wir", "konn**ten**", "muss**ten**", "durf**ten**"],
+          ["ihr", "konn**tet**", "muss**tet**", "durf**tet**"],
+          ["sie/Sie", "konn**ten**", "muss**ten**", "durf**ten**"]
+        ]
+      },
+      {
+        "type": "table",
+        "book": "Menschen A2 · Einheit 20 · S. 48",
+        "title": {"de": "wollen, sollen, mögen", "en": "wollen, sollen, mögen"},
+        "head": ["", "wollen", "sollen", "mögen"],
+        "rows": [
+          ["ich", "woll**te**", "soll**te**", "moch**te**"],
+          ["du", "woll**test**", "soll**test**", "moch**test**"],
+          ["er/es/sie", "woll**te**", "soll**te**", "moch**te**"],
+          ["wir", "woll**ten**", "soll**ten**", "moch**ten**"],
+          ["ihr", "woll**tet**", "soll**tet**", "moch**tet**"],
+          ["sie/Sie", "woll**ten**", "soll**ten**", "moch**ten**"]
+        ]
+      },
+      {
         "type": "points",
         "title": {"de": "So merkst du es dir", "en": "How to remember"},
         "items": [
@@ -1467,6 +1678,57 @@
           {
             "de": "Unregelmäßig: neuer Stamm, kein -te: gehen → **ging**, fahren → **fuhr**, kommen → **kam** – siehe Deck „Irregular“.",
             "en": "Irregular: a new stem, no -te: gehen → **ging**, fahren → **fuhr**, kommen → **kam** – see the \"Irregular\" deck."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "id": "alle-verben",
+        "book": "Menschen A2 · Einheit 24 · S. 68",
+        "title": {
+          "de": "Präteritum: regelmäßige und unregelmäßige Verben",
+          "en": "Simple past: regular and irregular verbs"
+        },
+        "head": ["", "sagen", "kommen", "geben"],
+        "rows": [
+          ["ich", "sag**te**", "kam", "gab"],
+          ["du", "sag**test**", "kam**st**", "gab**st**"],
+          ["er/sie/es", "sag**te**", "kam", "gab"],
+          ["wir", "sag**ten**", "kam**en**", "gab**en**"],
+          ["ihr", "sag**tet**", "kam**t**", "gab**t**"],
+          ["sie/Sie", "sag**ten**", "kam**en**", "gab**en**"]
+        ]
+      },
+      {
+        "type": "table",
+        "book": "Menschen A2 · Einheit 24 · S. 68",
+        "title": {"de": "finden, sehen", "en": "finden (find), sehen (see)"},
+        "head": ["", "finden", "sehen"],
+        "rows": [
+          ["ich", "fand", "sah"],
+          ["du", "fand**est**", "sah**st**"],
+          ["er/sie/es", "fand", "sah"],
+          ["wir", "fand**en**", "sah**en**"],
+          ["ihr", "fand**et**", "sah**t**"],
+          ["sie/Sie", "fand**en**", "sah**en**"]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "Erzählen im Präteritum", "en": "Telling a story in the Präteritum"},
+        "items": [
+          {
+            "de": "Regelmäßig: Stamm + **-te**: ich sag**te**, wir sag**ten**. Unregelmäßig: neuer Stamm, bei ich und er/sie/es **ohne** Endung: ich **kam**, sie **fand**.",
+            "en": "Regular: stem + **-te**: ich sag**te**, wir sag**ten**. Irregular: a new stem, and ich and er/sie/es have **no** ending: ich **kam**, sie **fand**."
+          },
+          {
+            "de": "Den Stamm lernst du mit dem Verb: kommen – **kam** – gekommen, sehen – **sah** – gesehen (Deck „Irregular“).",
+            "en": "Learn the stem with the verb: kommen – **kam** – gekommen, sehen – **sah** – gesehen (\"Irregular\" deck)."
+          },
+          {"t": "Wie **sah** dein Alltag im Ausland **aus**?", "en": "What was your everyday life like abroad?"},
+          {
+            "t": "Wir **fanden** schnell eine Wohnung und **gaben** eine Party.",
+            "en": "We quickly found a flat and threw a party."
           }
         ]
       },
@@ -1621,6 +1883,108 @@
       {"de": "Du musst das Formular ausfüllen.", "en": "You have to fill out the form."},
       {"de": "Darf ich hier parken?", "en": "May I park here?"},
       {"de": "Gestern konnte ich nicht kommen – ich musste arbeiten.", "en": "Yesterday I couldn't come – I had to work."}
+    ]
+  },
+  {
+    "key": "lassen",
+    "level": "A2",
+    "group": {"de": "Verben", "en": "Verbs"},
+    "title": {"de": "Verb lassen: etwas machen lassen", "en": "lassen: having something done"},
+    "intro": {
+      "what": {
+        "de": "**lassen** + Infinitiv: Jemand anderes macht etwas für dich. Ich **lasse** mein Auto **reparieren**.",
+        "en": "**lassen** + infinitive: someone else does something for you. Ich **lasse** mein Auto **reparieren** (I'm having my car repaired)."
+      },
+      "when": {
+        "de": "Bei Dienstleistungen: Haare schneiden lassen, die Jacke reinigen lassen, das Schloss wechseln lassen.",
+        "en": "With services: Haare schneiden lassen (have your hair cut), die Jacke reinigen lassen (have the jacket cleaned), das Schloss wechseln lassen (have the lock changed)."
+      },
+      "english": {
+        "de": "Englisch sagt **have something done**: I have my car repaired. Deutsch: Ich **lasse** mein Auto **reparieren** – mit Infinitiv am Ende, kein Partizip.",
+        "en": "English says **have something done**: I have my car repaired. German: Ich **lasse** mein Auto **reparieren** – with the infinitive at the end, no participle."
+      },
+      "remember": {"de": "Ich lasse meine Jacke reinigen.", "en": "I'm having my jacket cleaned."}
+    },
+    "summary": {
+      "de": "**lassen** steht auf Position 2, der Infinitiv **am Ende** – wie bei den Modalverben: Ich **lasse** das Fahrrad **reparieren**.",
+      "en": "**lassen** goes in position 2, the infinitive **at the end** – like with modal verbs: Ich **lasse** das Fahrrad **reparieren** (I'm having the bike repaired)."
+    },
+    "sections": [
+      {
+        "type": "table",
+        "id": "verb-lassen",
+        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "title": {"de": "Verb lassen", "en": "The verb lassen"},
+        "head": ["", {"de": "Präsens", "en": "Present"}, {"de": "Präteritum", "en": "Simple past"}],
+        "rows": [
+          ["ich", "lasse", "ließ"],
+          ["du", "l**ä**sst", "ließ**t**"],
+          ["er/es/sie", "l**ä**sst", "ließ"],
+          ["wir", "lassen", "ließ**en**"],
+          ["ihr", "lasst", "ließ**t**"],
+          ["sie/Sie", "lassen", "ließ**en**"]
+        ]
+      },
+      {
+        "type": "table",
+        "title": {"de": "Satzbau", "en": "Word order"},
+        "head": [
+          {"de": "Position 1", "en": "Position 1"},
+          {"de": "Position 2", "en": "Position 2"},
+          {"de": "Ende: Infinitiv", "en": "End: infinitive"}
+        ],
+        "rows": [
+          ["Ich", "**lasse**", {"t": "meine Haare **schneiden**.", "en": "I'm having my hair cut."}],
+          ["Wir", "**lassen**", {"t": "das Schloss **wechseln**.", "en": "We're having the lock changed."}],
+          [
+            "Morgen",
+            "**lässt**",
+            {"t": "er seinen Anzug **reinigen**.", "en": "Tomorrow he's having his suit cleaned."}
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "Was bedeutet lassen?", "en": "What does lassen mean?"},
+        "items": [
+          {
+            "t": "Ich **lasse** meine Hose **kürzen**.",
+            "en": "I'm having my trousers shortened. (someone else does it)"
+          },
+          {"t": "**Lass** mich das **machen**!", "en": "Let me do that! (= allow)"},
+          {
+            "t": "Ich **lasse** das Handy heute zu Hause.",
+            "en": "I'm leaving my phone at home today. (= leave, no infinitive)"
+          },
+          {
+            "de": "Perfekt mit Infinitiv: Ich **habe** mein Auto reparieren **lassen** (nicht gelassen).",
+            "en": "The Perfekt uses the infinitive: Ich **habe** mein Auto reparieren **lassen** (not gelassen) – I've had my car repaired."
+          },
+          {
+            "de": "Für dich selbst mit **mir**: Ich lasse **mir** die Haare schneiden.",
+            "en": "For yourself, add **mir**: Ich lasse **mir** die Haare schneiden (I'm having my hair cut)."
+          }
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "du und er/sie/es mit **ä**: du **lässt**, er **lässt**. ❌ er lasst ✅ er **lässt**",
+          "en": "du and er/sie/es take an **ä**: du **lässt**, er **lässt** (he has … done). ❌ er lasst ✅ er **lässt**"
+        }
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "❌ Ich lasse mein Auto repariert. ✅ Ich lasse mein Auto **reparieren**. – Nach lassen kommt immer der **Infinitiv**.",
+          "en": "❌ Ich lasse mein Auto repariert. ✅ Ich lasse mein Auto **reparieren** (I'm having my car repaired). – After lassen always use the **infinitive**."
+        }
+      }
+    ],
+    "examples": [
+      {"de": "Wo lässt du deine Haare schneiden?", "en": "Where do you get your hair cut?"},
+      {"de": "Wir müssen die Heizung reparieren lassen.", "en": "We need to get the heating repaired."},
+      {"de": "Ich lasse dich nicht allein.", "en": "I won't leave you alone."}
     ]
   },
   {
@@ -3781,6 +4145,128 @@
     ]
   },
   {
+    "key": "relativsatz",
+    "level": "A2",
+    "group": {"de": "Satz & Fragen", "en": "Sentences & Questions"},
+    "title": {"de": "Relativsätze: der Beruf, der zu mir passt", "en": "Relative Clauses: the job that suits me"},
+    "intro": {
+      "what": {
+        "de": "Ein Relativsatz erklärt ein Nomen genauer: der Beruf, **der** zu mir **passt**. Er ist ein Nebensatz – das Verb steht am Ende.",
+        "en": "A relative clause tells you more about a noun: der Beruf, **der** zu mir **passt** (the job that suits me). It's a subordinate clause – the verb goes to the end."
+      },
+      "when": {
+        "de": "Wenn du sagst, was du suchst oder meinst: eine Arbeit, **die** Spaß macht; ein Buch, **das** ich empfehle.",
+        "en": "When you say what you're looking for or mean: eine Arbeit, **die** Spaß macht (a job that is fun); ein Buch, **das** ich empfehle (a book that I recommend)."
+      },
+      "english": {
+        "de": "Englisch: **who, which, that** – und oft fällt es weg (the book I read). Deutsch braucht immer **der / die / das** und ein Komma: das Buch, **das** ich lese.",
+        "en": "English uses **who, which, that** – and often drops it (the book I read). German always needs **der / die / das** and a comma: das Buch, **das** ich lese."
+      },
+      "remember": {"de": "Ich suche eine Arbeit, die mir Spaß macht.", "en": "I'm looking for a job that I enjoy."}
+    },
+    "summary": {
+      "de": "Relativpronomen = **der, die, das** (wie der Artikel). Das Genus kommt vom **Nomen**, der Kasus vom **Relativsatz**. Das Verb steht **am Ende**.",
+      "en": "Relative pronoun = **der, die, das** (like the article). Gender comes from the **noun**, case from the **relative clause**. The verb goes **to the end**."
+    },
+    "sections": [
+      {
+        "type": "table",
+        "id": "relativpronomen",
+        "book": "Menschen A2 · Einheit 23 · S. 64",
+        "title": {"de": "Relativpronomen und Relativsatz", "en": "Relative pronouns and relative clauses"},
+        "head": [
+          {"de": "Nomen", "en": "Noun"},
+          {"de": "Nominativ", "en": "Nominative"},
+          {"de": "Akkusativ", "en": "Accusative"}
+        ],
+        "rows": [
+          ["der Beruf", "**der**", "**den**"],
+          ["das Buch", "**das**", "**das**"],
+          ["die Arbeit", "**die**", "**die**"],
+          ["die Jobs (Pl.)", "**die**", "**die**"]
+        ]
+      },
+      {
+        "type": "table",
+        "title": {"de": "Nominativ oder Akkusativ?", "en": "Nominative or accusative?"},
+        "head": [
+          {"de": "Nominativ (Subjekt)", "en": "Nominative (subject)"},
+          {"de": "Akkusativ (Objekt)", "en": "Accusative (object)"}
+        ],
+        "rows": [
+          [
+            {"t": "Ich suche einen Job, **der** Spaß **macht**.", "en": "I'm looking for a job that is fun."},
+            {"t": "Das ist der Job, **den** ich gern **mache**.", "en": "That's the job that I like doing."}
+          ],
+          [
+            {"t": "Das ist ein Zeugnis, **das** mir **hilft**.", "en": "That's a certificate that helps me."},
+            {"t": "Das ist das Zeugnis, **das** ich **brauche**.", "en": "That's the certificate that I need."}
+          ],
+          [
+            {
+              "t": "Ich suche eine Schule, **die** in der Nähe **ist**.",
+              "en": "I'm looking for a school that is nearby."
+            },
+            {"t": "Das ist die Schule, **die** ich **besucht habe**.", "en": "That's the school that I went to."}
+          ],
+          [
+            {"t": "Das sind die Kollegen, **die** mir **helfen**.", "en": "Those are the colleagues who help me."},
+            {"t": "Das sind die Kollegen, **die** ich **mag**.", "en": "Those are the colleagues I like."}
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "So findest du das Pronomen", "en": "How to find the pronoun"},
+        "items": [
+          {
+            "de": "1. **Genus**: Welches Nomen? der Beruf → **der / den**, die Arbeit → **die**, das Buch → **das**.",
+            "en": "1. **Gender**: which noun? der Beruf → **der / den**, die Arbeit → **die**, das Buch → **das**."
+          },
+          {
+            "de": "2. **Kasus**: Was macht das Pronomen im Relativsatz? Subjekt → Nominativ (**der**), Objekt → Akkusativ (**den**).",
+            "en": "2. **Case**: what does the pronoun do in the relative clause? Subjekt (subject) → Nominativ (**der**), Objekt (object) → Akkusativ (**den**)."
+          },
+          {
+            "de": "Nur **der → den** ändert sich im Akkusativ. die, das und Plural **die** bleiben gleich.",
+            "en": "Only **der → den** changes in the accusative. die, das and plural **die** stay the same."
+          },
+          {
+            "de": "Komma vor dem Relativsatz, Verb am Ende. Mitten im Satz: auch ein Komma danach: Der Beruf, **der** zu mir **passt**, ist Koch.",
+            "en": "A comma before the relative clause, the verb at the end. In the middle of a sentence, a comma after it too: Der Beruf, **der** zu mir **passt**, ist Koch (the job that suits me is cook)."
+          },
+          {
+            "de": "Dativ (B1): **dem, der, dem, denen**: der Kollege, **dem** ich helfe.",
+            "en": "Dative (B1): **dem, der, dem, denen**: der Kollege, **dem** ich helfe (the colleague I help)."
+          }
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "❌ Das ist der Beruf, der passt zu mir. ✅ Das ist der Beruf, der zu mir **passt**. – Verb ans Ende!",
+          "en": "❌ Das ist der Beruf, der passt zu mir. ✅ Das ist der Beruf, der zu mir **passt** (that's the job that suits me). – Verb to the end!"
+        }
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "Englisch lässt **that** oft weg, Deutsch nie: ❌ das Buch ich lese ✅ das Buch, **das** ich lese.",
+          "en": "English often drops **that**, German never does: ❌ das Buch ich lese ✅ das Buch, **das** ich lese (the book I'm reading)."
+        }
+      }
+    ],
+    "examples": [
+      {"de": "Ich suche eine Arbeit, die gut bezahlt ist.", "en": "I'm looking for a job that pays well."},
+      {"de": "Der Kurs, den ich besuche, ist sehr gut.", "en": "The course I'm attending is very good."},
+      {"de": "Kennst du den Mann, der dort steht?", "en": "Do you know the man who is standing there?"},
+      {
+        "de": "Das Buch, das du mir empfohlen hast, ist spannend.",
+        "en": "The book you recommended to me is exciting."
+      }
+    ]
+  },
+  {
     "key": "konnektoren-ueberblick",
     "level": "A2",
     "group": {"de": "Konnektoren", "en": "Connectors"},
@@ -4208,6 +4694,64 @@
           {"de": "Frage nach der Zeit → **wann**: Wann bist du gekommen? · Ich weiß nicht, **wann** der Kurs beginnt.", "en": "Asking about time → **wann**: Wann bist du gekommen? (When did you come?) · Ich weiß nicht, **wann** der Kurs beginnt (I don't know when the course starts)."},
           {"de": "Nicht verwechseln: Komparativ + **als** = „than“: Er ist größer **als** ich. – kein Nebensatz.", "en": "Don't mix up: comparative + **als** = “than”: Er ist größer **als** ich. – not a clause."}
         ]
+      },
+      {
+        "type": "table",
+        "id": "bis-seit",
+        "book": "Menschen A2 · Einheit 22 · S. 60",
+        "title": {"de": "Konjunktionen bis, seit(dem)", "en": "Conjunctions bis (until), seit(dem) (since)"},
+        "head": [{"de": "Nebensatz", "en": "Clause"}, {"de": "Hauptsatz", "en": "Main clause"}],
+        "rows": [
+          [
+            {"t": "**Seit(dem)** ich in Berlin **wohne**,", "en": "Since I've been living in Berlin,"},
+            {"t": "**fahre** ich nur noch Fahrrad.", "en": "I only cycle now."}
+          ],
+          [
+            {"t": "**Bis** der Bus **kommt**,", "en": "Until the bus comes,"},
+            {"t": "**warte** ich im Café.", "en": "I'll wait in the café."}
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "book": "Menschen A2 · Einheit 22 · S. 60",
+        "title": {"de": "bis, seit(dem): Hauptsatz zuerst", "en": "bis, seit(dem): main clause first"},
+        "head": [{"de": "Hauptsatz", "en": "Main clause"}, {"de": "Nebensatz", "en": "Clause"}],
+        "rows": [
+          [
+            {"t": "Ich hatte lange ein Auto,", "en": "I had a car for a long time"},
+            {"t": "**bis** ich es **verkauft habe**.", "en": "until I sold it."}
+          ],
+          [
+            {"t": "Ich bin viel entspannter,", "en": "I'm much more relaxed"},
+            {"t": "**seit** ich mit dem Rad **fahre**.", "en": "since I've been cycling."}
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "seit oder bis?", "en": "seit or bis?"},
+        "items": [
+          {
+            "de": "**seit(dem)** = von einem Punkt in der Vergangenheit bis jetzt. Meist mit **Präsens**: Seit ich hier wohne, fahre ich Rad.",
+            "en": "**seit(dem)** = from a point in the past up to now. Usually with the **present tense**: Seit ich hier wohne, fahre ich Rad (since I've been living here, I've cycled)."
+          },
+          {
+            "de": "**bis** = bis zu einem Punkt: Bis der Film anfängt, essen wir noch etwas.",
+            "en": "**bis** = up to a point: Bis der Film anfängt, essen wir noch etwas (until the film starts, we'll have something to eat)."
+          },
+          {
+            "de": "**seit** und **bis** gibt es auch als Präposition: **seit** einem Jahr, **bis** Montag.",
+            "en": "**seit** and **bis** are prepositions too: **seit** einem Jahr (for a year), **bis** Montag (until Monday)."
+          }
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "❌ Seit ich wohne in Berlin, fahre ich Rad. ✅ Seit ich in Berlin **wohne**, **fahre** ich Rad. – Verb ans Ende, dann Verb, Verb.",
+          "en": "❌ Seit ich wohne in Berlin, fahre ich Rad. ✅ Seit ich in Berlin **wohne**, **fahre** ich Rad (since I've lived in Berlin, I've cycled). – Verb to the end, then verb, verb."
+        }
       },
       {
         "type": "points",

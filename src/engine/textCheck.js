@@ -356,6 +356,8 @@ const verbAtEnd = (words, clauses, lex) => {
   const out = [];
   for (const clause of clauses.flat()) {
     if (!SUBORD.has(words[clause[0]].lo) || clause.length < 3) continue;
+    // „Als Kind …“, „als Lehrerin …“: als + a noun without an article = “as”, no clause
+    if (words[clause[0]].lo === "als" && lex.nouns.has(words[clause[1]].lo)) continue;
     const rest = clause.slice(1);
     const last = words[rest[rest.length - 1]];
     const subj = rest.find((wi) => PRONOUN_PERSONS[words[wi].lo]);
