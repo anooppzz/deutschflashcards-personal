@@ -67,7 +67,7 @@ function CardFront({ card, q }) {
   );
 }
 
-function SearchResults({ query, cards, topics, lang, onOpenTopic, onOpenChapter, onSuggestCard }) {
+function SearchResults({ query, cards, topics, lang, onOpenTopic, onOpenChapter, onSuggestCard, onPick, start }) {
   // back from a grammar topic a card's 📖 chip opened: that card open again
   const { returnCard } = useContext(GrammarNavCtx);
   const back = returnCard ? cards.findIndex((c) => `${c.deck}::${c.front}` === returnCard) : -1;
@@ -82,8 +82,9 @@ function SearchResults({ query, cards, topics, lang, onOpenTopic, onOpenChapter,
   }, [query]);
 
   const q = query.trim();
+  // nothing typed yet: 🕘 recent searches and 💡 suggestions (SearchStart.jsx)
   if (!q) {
-    return <div role="status" style={{ textAlign: "center", padding: "40px 20px", color: "#7d8d9c", fontSize: 14, lineHeight: 1.6 }}>Ein Wort eingeben – Deutsch oder Englisch.<br />Gesucht wird in allen Kapiteln und der Grammatik.</div>;
+    return start || <div role="status" style={{ textAlign: "center", padding: "40px 20px", color: "#7d8d9c", fontSize: 14, lineHeight: 1.6 }}>Ein Wort eingeben – Deutsch oder Englisch.<br />Gesucht wird in allen Kapiteln und der Grammatik.</div>;
   }
   if (q.length < MIN_QUERY) {
     return <div role="status" style={{ textAlign: "center", padding: "40px 20px", color: "#7d8d9c", fontSize: 13 }}>Mindestens {MIN_QUERY} Buchstaben eingeben …</div>;
@@ -158,7 +159,7 @@ function SearchResults({ query, cards, topics, lang, onOpenTopic, onOpenChapter,
             const isOpen = open === i;
             return (
               <div key={`${card.deck}|${card.front}`}>
-                <button type="button" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : i)} style={{ ...rowStyle, borderColor: isOpen ? ACCENT : "#2c3a47" }}>
+                <button type="button" aria-expanded={isOpen} onClick={() => { if (!isOpen && onPick) onPick(); setOpen(isOpen ? null : i); }} style={{ ...rowStyle, borderColor: isOpen ? ACCENT : "#2c3a47" }}>
                   <span style={{ flex: 1, minWidth: 0 }}>
                     <span style={{ display: "block", fontSize: 15, fontWeight: 700 }}><CardFront card={card} q={q} /></span>
                     <span style={{ display: "block", fontSize: 12, color: "#9ab0c2", marginTop: 2 }}>
@@ -231,6 +232,8 @@ SearchResults.propTypes = {
   onOpenTopic: PropTypes.func.isRequired,
   onOpenChapter: PropTypes.func.isRequired,
   onSuggestCard: PropTypes.func.isRequired,
+  onPick: PropTypes.func, // a card was opened: remember the search
+  start: PropTypes.node, // shown while nothing is typed
 };
 Marked.propTypes = { text: PropTypes.string, q: PropTypes.string.isRequired };
 CardFront.propTypes = { card: PropTypes.object.isRequired, q: PropTypes.string.isRequired };

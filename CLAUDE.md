@@ -124,6 +124,8 @@ src/modes/                 one folder per study mode (cards, article, quiz, reve
                            topic as a page (tabs Regel · Üben · Wörter); the open topic
                            is App.jsx `grammarTopic`
                            🔍 search: box on the list + button in a topic's bar (onSearch)
+                           empty search: SearchStart.jsx (🕘 last searches + 💡 Fehlerheft
+                           words / due grammar), logic engine/searchHistory.js
                            + review ("Heute fällig" session)
                            + forms (🔁 Formen: Perfekt + Plural from each card's sub
                            line – keep `sub` formats as below; Präsens (er) +

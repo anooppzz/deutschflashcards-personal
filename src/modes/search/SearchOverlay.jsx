@@ -7,7 +7,7 @@ import PropTypes from "prop-types";
 // ← or the phone's back gesture (App.jsx backAction) closes it; the query is
 // kept, so opening it again shows the same results. Dialogs opened from a
 // result (✨ KI fragen: z 150, Modal: z 200) sit above it.
-function SearchOverlay({ query, onQuery, onClose, children }) {
+function SearchOverlay({ query, onQuery, onClose, onSubmit, children }) {
   const inputRef = useRef(null);
   const scrollRef = useRef(null);
 
@@ -58,8 +58,9 @@ function SearchOverlay({ query, onQuery, onClose, children }) {
               aria-label="Suchen in allen Wörtern und der Grammatik"
               value={query}
               onChange={(e) => onQuery(e.target.value)}
-              // Enter/"Suchen" on the keyboard: hide the keyboard to see the results
-              onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
+              // Enter/"Suchen" on the keyboard: hide the keyboard to see the
+              // results, and remember the search (🕘 Zuletzt gesucht)
+              onKeyDown={(e) => { if (e.key === "Enter") { e.currentTarget.blur(); if (onSubmit) onSubmit(); } }}
               placeholder="Wörter & Grammatik"
               style={{
                 width: "100%", boxSizing: "border-box", height: 44, padding: "0 40px 0 34px",
@@ -90,6 +91,7 @@ SearchOverlay.propTypes = {
   query: PropTypes.string.isRequired,
   onQuery: PropTypes.func.isRequired,
   onClose: PropTypes.func.isRequired,
+  onSubmit: PropTypes.func,
   children: PropTypes.node,
 };
 

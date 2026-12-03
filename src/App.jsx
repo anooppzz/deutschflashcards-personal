@@ -51,6 +51,7 @@ import {
   scheduleTopic, isTopicDue, nextGrammarTopic,
   distinctLevels, distinctSources, passesGlobalFilters, NO_SOURCE,
   buildGrammarIndex, buildGrammarSearchIndex, searchCards, searchGrammar, dueCards, applyRenames,
+  addSearch, removeSearch, cleanHistory, searchSuggestions,
   loadAiSettings, saveAiSettings, aiReady, parseInbox, addInboxItem, removeInboxItems, markExported,
 } from "./engine";
 import {
@@ -77,7 +78,7 @@ import {
   ReverseTrainer, ReverseSummary,
   ClozeTrainer, ClozeSummary, buildClozePool, buildClozeRound, saveClozeSizePref, resolveClozeRoundSize, isClozeCorrect,
   WordSearchTrainer, WordSearchSummary, buildWordSearchPool, buildWordSearchRound, resolveWordSearchSize,
-  GrammarView, SearchResults, SearchOverlay, ReviewSession, FormsTrainer, buildFormsPool, FORM_KINDS, MistakeBook,
+  GrammarView, SearchResults, SearchOverlay, SearchStart, ReviewSession, FormsTrainer, buildFormsPool, FORM_KINDS, MistakeBook,
   SatzbauTrainer, buildSatzbauPool, ReadingView, DtzTrainer, ChunkView, ListView,
 } from "./modes";
 
@@ -1051,7 +1052,18 @@ function App() {
   // searched, whatever topics are selected. A grammar result opens its
   // topic and hides the layer; "← Zurück" there brings it back (the query
   // stays).
-  const closeSearch = () => setSearchOpen(false);
+  // 🕘 Zuletzt gesucht (engine/searchHistory.js): a search is remembered on
+  // Enter, when a result is opened and when the search is closed
+  const [searchHistory, setSearchHistory] = useState(() => cleanHistory(readSaved(STORAGE_KEYS.SEARCH_HISTORY)));
+  const changeHistory = (fn) => setSearchHistory((prev) => {
+    const next = fn(prev);
+    if (next !== prev) {
+      try { localStorage.setItem(STORAGE_KEYS.SEARCH_HISTORY, JSON.stringify(next)); } catch { /* storage off */ }
+    }
+    return next;
+  });
+  const rememberSearch = () => changeHistory((h) => addSearch(h, query));
+  const closeSearch = () => { rememberSearch(); setSearchOpen(false); };
   // a topic opened by openGrammar (a card's 📖 chip, a search result, the
   // 🎯 plan) shows on top of a review, the Fehlerheft or DTZ; ← Zurück
   // returns to them
@@ -1152,6 +1164,12 @@ function App() {
   const newLeft = Math.max(0, newPerDay - day.newIds.length);
   const newCandidates = useMemo(() => newCardsFor(ALL_CARDS, progress, tabs, idOf, newLeft), [progress, tabs, newLeft]);
   const grammarDueKeys = GRAMMAR_TOPICS.filter((t) => isTopicDue(grammarSchedule[t.key], today)).map((t) => t.key);
+  // 💡 suggestions on the empty search: Fehlerheft words, due grammar
+  const searchStartSuggestions = useMemo(() => searchSuggestions({
+    mistakeCards: mistakeEntries.words.map((e) => e.card),
+    dueTopics: GRAMMAR_TOPICS.filter((t) => isTopicDue(grammarSchedule[t.key], today)).map((t) => ({ key: t.key, title: t.title.de })),
+    history: searchHistory,
+  }), [mistakeEntries, grammarSchedule, today, searchHistory]);
   const nextGrammar = nextGrammarTopic(GRAMMAR_TOPICS, GRAMMAR_EXERCISES, grammarSchedule, today);
   const nextGrammarTitle = nextGrammar ? (GRAMMAR_TOPICS.find((t) => t.key === nextGrammar.key).title.de) : "";
   const mistakesOpenToday = [...mistakeEntries.words, ...mistakeEntries.grammar].filter((e) => !e.rightDays.includes(today)).length;
@@ -1402,16 +1420,27 @@ function App() {
         </ErrorBoundary>
       )}
       {searchOpen && (
-        <SearchOverlay query={query} onQuery={setQuery} onClose={closeSearch}>
+        <SearchOverlay query={query} onQuery={setQuery} onClose={closeSearch} onSubmit={rememberSearch}>
           <ErrorBoundary resetKey={query} label="search">
             <SearchResults
               query={query}
               cards={searchCardResults}
               topics={searchTopicResults}
               lang={lang}
-              onOpenTopic={(key, section) => openGrammar(key, null, section)}
-              onOpenChapter={openChapterAt}
+              onOpenTopic={(key, section) => { rememberSearch(); openGrammar(key, null, section); }}
+              onOpenChapter={(deck, front) => { rememberSearch(); openChapterAt(deck, front); }}
               onSuggestCard={(entry) => changeInbox((items) => addInboxItem(items, entry))}
+              onPick={rememberSearch}
+              start={(
+                <SearchStart
+                  history={searchHistory}
+                  suggestions={searchStartSuggestions}
+                  onSearch={setQuery}
+                  onRemove={(h) => changeHistory((list) => removeSearch(list, h))}
+                  onClear={() => changeHistory(() => [])}
+                  onOpenTopic={(key) => openGrammar(key)}
+                />
+              )}
             />
           </ErrorBoundary>
         </SearchOverlay>

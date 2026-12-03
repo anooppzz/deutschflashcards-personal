@@ -32,3 +32,4 @@ export * from "./quickMeaning";
 export * from "./wiktionary";
 export * from "./chunks";
 export * from "./recordings";
+export * from "./searchHistory";

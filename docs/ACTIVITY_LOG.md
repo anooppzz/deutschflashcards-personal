@@ -224,6 +224,23 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-03 – 🔍 Search: recent searches and suggestions
+
+The learner asked for search history or suggestions when the search opens. Before
+anything is typed, the search layer now shows (`modes/search/SearchStart.jsx`, logic in
+`engine/searchHistory.js`):
+
+- **🕘 Zuletzt gesucht** – the last 8 searches, newest first; tap = search again, × = forget
+  one, "Alle löschen". A search is remembered on Enter, when a card/topic/chapter is opened
+  from the results, or when the search is closed with ≥ 2 letters typed. The same word in
+  another spelling (wohnung / Wohnung / ue for ü) counts once. Stored under
+  `searchHistory:v1` (in STORAGE_KEYS, so it is in the backup).
+- **💡 Vorschläge** – up to 4 words from the 📕 Fehlerheft (tap = search the word) and up to
+  3 grammar topics that are 📅 due (tap = open the topic). With neither, starting points:
+  Dativ, Perfekt, weil, Adjektivendungen, Wohnung, trotzdem (a test checks each finds something).
+
+Checked at 360/390px (no sideways scroll); tests in `engine/searchHistory.test.js`.
+
 ### 2026-12-02 – Lektion 20–24: five new chapters, grammar, Lesen texts
 
 The learner asked to add Lektion 20 to the end of the book. Source: the Lernwortschatz

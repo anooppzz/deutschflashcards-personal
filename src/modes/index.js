@@ -24,6 +24,7 @@ export { buildWordSearchPool, buildWordSearchRound, resolveWordSearchSize } from
 export { default as GrammarView } from "./grammar/GrammarView";
 export { default as SearchResults } from "./search/SearchResults";
 export { default as SearchOverlay } from "./search/SearchOverlay";
+export { default as SearchStart } from "./search/SearchStart";
 export { default as ReviewSession } from "./review/ReviewSession";
 
 export { default as FormsTrainer } from "./forms/FormsTrainer";

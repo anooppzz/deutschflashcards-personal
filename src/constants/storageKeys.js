@@ -29,6 +29,7 @@ export const STORAGE_KEYS = {
   AI_INBOX: "aiInbox:v1", // 📥 KI-Eingang: AI answers to add to the app later (engine/aiInbox.js)
   WRITING_WEAK: "writingWeak:v1", // 🔍 Fehler-Check: "Das mache ich oft falsch" { ticked: [round keys], own: [text] }
   TEXT_CHECK: "textCheck:v1", // ✍️ Text prüfen: the text being checked (draft)
+  SEARCH_HISTORY: "searchHistory:v1", // 🔍 🕘 Zuletzt gesucht: the last searches, newest first (engine/searchHistory.js)
 };
 
 // Keys that stay on this device only. They are deliberately NOT in
