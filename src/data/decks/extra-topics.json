@@ -8217,6 +8217,724 @@
     ]
   },
   {
+    "key": "kindheit",
+    "icon": "🧸",
+    "label": "Familie & Kindheit",
+    "added": "2026-12-08",
+    "note": "Verwandte, Kindheit und Jugend · am Anfang, am Ende, zum Schluss",
+    "alsoCards": [
+      "ki-eingang::die Geschichte",
+      "ki-eingang::die Sache",
+      "ki-eingang::sammeln",
+      "firma-produkte::streiten (sich)",
+      "andere-quellen::verkaufen",
+      "sprachen-lernen::zeichnen",
+      "unfall-notfall::der Satz",
+      "schule-beruf::das Studium",
+      "irregular::rufen",
+      "irregular::wachsen",
+      "sprachen-lernen::fleißig",
+      "persoenlich::zuerst",
+      "persoenlich::zum Schluss"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Cousin",
+        "sub": "Pl. -s",
+        "english": "cousin (male)",
+        "example": "Mein Cousin wohnt in Hamburg.",
+        "exampleEn": "My cousin lives in Hamburg.",
+        "note": "die Cousine = female cousin",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Cousine",
+        "sub": "Pl. -n",
+        "english": "cousin (female)",
+        "example": "Meine Cousine und ich sind gleich alt.",
+        "exampleEn": "My cousin and I are the same age.",
+        "note": "der Cousin = male cousin",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Neffe",
+        "sub": "Pl. -n",
+        "english": "nephew",
+        "example": "Mein Neffe ist drei Jahre alt.",
+        "exampleEn": "My nephew is three years old.",
+        "note": "die Nichte – der Neffe · den/dem Neffen (n-Deklination)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Nichte",
+        "sub": "Pl. -n",
+        "english": "niece",
+        "example": "Meine Nichte geht schon in die Schule.",
+        "exampleEn": "My niece already goes to school.",
+        "note": "die Nichte – der Neffe",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Onkel",
+        "sub": "Pl. -",
+        "english": "uncle",
+        "example": "Mein Onkel hat einen Bauernhof.",
+        "exampleEn": "My uncle has a farm.",
+        "note": "die Tante – der Onkel",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Tante",
+        "sub": "Pl. -n",
+        "english": "aunt",
+        "example": "Meine Tante besucht uns am Sonntag.",
+        "exampleEn": "My aunt is visiting us on Sunday.",
+        "note": "die Tante – der Onkel",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Schwiegervater",
+        "sub": "Pl. ¨-",
+        "english": "father-in-law",
+        "example": "Mein Schwiegervater kocht sehr gut.",
+        "exampleEn": "My father-in-law cooks very well.",
+        "note": "Schwieger- = -in-law: die Schwiegermutter – der Schwiegervater",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Schwiegermutter",
+        "sub": "Pl. ¨-",
+        "english": "mother-in-law",
+        "example": "Meine Schwiegermutter ruft jeden Sonntag an.",
+        "exampleEn": "My mother-in-law calls every Sunday.",
+        "note": "Schwieger- = -in-law: die Schwiegermutter – der Schwiegervater",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Schwiegersohn",
+        "sub": "Pl. ¨-e",
+        "english": "son-in-law",
+        "example": "Ihr Schwiegersohn ist Arzt.",
+        "exampleEn": "Her son-in-law is a doctor.",
+        "note": "die Schwiegertochter – der Schwiegersohn",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Schwiegertochter",
+        "sub": "Pl. ¨-",
+        "english": "daughter-in-law",
+        "example": "Seine Schwiegertochter kommt aus Spanien.",
+        "exampleEn": "His daughter-in-law is from Spain.",
+        "note": "die Schwiegertochter – der Schwiegersohn",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der/die",
+        "front": "der/die Jugendliche",
+        "sub": "Pl. -n",
+        "english": "teenager, young person",
+        "example": "Im Jugendzentrum treffen sich viele Jugendliche.",
+        "exampleEn": "Lots of teenagers meet at the youth centre.",
+        "note": "ein Jugendlicher / eine Jugendliche (Endung wie ein Adjektiv)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Puppe",
+        "sub": "Pl. -n",
+        "english": "doll",
+        "example": "Meine Tochter spielt gern mit ihrer Puppe.",
+        "exampleEn": "My daughter likes playing with her doll.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Spiel",
+        "sub": "Pl. -e",
+        "english": "game; match",
+        "example": "Das Spiel macht viel Spaß.",
+        "exampleEn": "The game is a lot of fun.",
+        "note": "spielen = to play · das Fußballspiel = football match",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Witz",
+        "sub": "Pl. -e",
+        "english": "joke",
+        "example": "Mein Opa erzählt gern einen Witz.",
+        "exampleEn": "My grandpa likes telling a joke.",
+        "note": "Witze erzählen = to tell jokes · witzig = funny",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "v",
+        "front": "klettern",
+        "sub": "ist geklettert",
+        "english": "to climb",
+        "example": "Die Kinder klettern gern auf Bäume.",
+        "exampleEn": "The children like climbing trees.",
+        "note": "Perfekt mit sein: Ich bin auf einen Baum geklettert.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1",
+        "forms": {
+          "praes": "klettert",
+          "praet": "kletterte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "übernachten",
+        "sub": "hat übernachtet",
+        "english": "to stay overnight",
+        "example": "Am Wochenende übernachten die Kinder bei Oma.",
+        "exampleEn": "At the weekend the children stay overnight at grandma's.",
+        "note": "die Übernachtung = overnight stay",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1",
+        "forms": {
+          "praes": "übernachtet",
+          "praet": "übernachtete"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "verrückt",
+        "sub": "",
+        "english": "crazy",
+        "example": "Das ist doch verrückt!",
+        "exampleEn": "That's crazy!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "sonst",
+        "front": "früher",
+        "sub": "",
+        "english": "in the past, earlier; former",
+        "example": "Früher habe ich in einem Dorf gewohnt.",
+        "exampleEn": "I used to live in a village.",
+        "note": "früher = used to … · der frühere Chef = the former boss",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Anfang",
+        "sub": "Pl. ¨-e",
+        "english": "beginning",
+        "example": "Am Anfang war der Deutschkurs schwer.",
+        "exampleEn": "At the beginning the German course was hard.",
+        "note": "am Anfang = at the beginning ↔ am Ende · anfangen = to begin",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Ende",
+        "sub": "Pl. -n",
+        "english": "end",
+        "example": "Am Ende war alles gut.",
+        "exampleEn": "In the end everything was fine.",
+        "note": "am Ende = at the end ↔ am Anfang · Ende Mai = at the end of May",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Mannschaft",
+        "sub": "Pl. -en",
+        "english": "team",
+        "example": "Unsere Mannschaft hat das Spiel gewonnen.",
+        "exampleEn": "Our team won the match.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Pfeffer",
+        "sub": "kein Plural",
+        "english": "pepper",
+        "example": "Kannst du mir bitte den Pfeffer geben?",
+        "exampleEn": "Can you pass me the pepper, please?",
+        "note": "Salz und Pfeffer = salt and pepper",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Punkt",
+        "sub": "Pl. -e",
+        "english": "point; full stop, dot",
+        "example": "Am Ende vom Satz steht ein Punkt.",
+        "exampleEn": "There's a full stop at the end of the sentence.",
+        "note": "auch: points in a game – Wir haben drei Punkte.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Schluss",
+        "sub": "kein Plural",
+        "english": "end, conclusion",
+        "example": "Der Schluss vom Film war traurig.",
+        "exampleEn": "The ending of the film was sad.",
+        "note": "zum Schluss = finally, at the end",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Zigarette",
+        "sub": "Pl. -n",
+        "english": "cigarette",
+        "example": "Er raucht keine Zigarette mehr.",
+        "exampleEn": "He doesn't smoke cigarettes any more.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "v",
+        "front": "auf·machen",
+        "sub": "hat aufgemacht",
+        "english": "to open",
+        "example": "Kannst du bitte das Fenster aufmachen?",
+        "exampleEn": "Can you open the window, please?",
+        "note": "↔ zumachen",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1",
+        "forms": {
+          "praes": "macht auf",
+          "praet": "machte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·passen",
+        "sub": "hat aufgepasst",
+        "english": "to pay attention; to look after",
+        "example": "Kannst du heute auf meinen Hund aufpassen?",
+        "exampleEn": "Can you look after my dog today?",
+        "note": "aufpassen auf + Akk. = look after · Pass auf! = Watch out!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1",
+        "grammar": [
+          "verben-praeposition"
+        ],
+        "forms": {
+          "praes": "passt auf",
+          "praet": "passte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "klappen",
+        "sub": "hat geklappt",
+        "english": "to work out",
+        "example": "Mit dem Termin wird es leider nicht klappen.",
+        "exampleEn": "Unfortunately the appointment won't work out.",
+        "note": "Das hat geklappt! = It worked!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1",
+        "forms": {
+          "praes": "klappt",
+          "praet": "klappte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "passieren",
+        "sub": "ist passiert",
+        "english": "to happen",
+        "example": "So etwas kann jedem passieren.",
+        "exampleEn": "That can happen to anyone.",
+        "note": "Was ist passiert? = What happened? (Perfekt mit sein)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1",
+        "forms": {
+          "praes": "passiert",
+          "praet": "passierte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "einfach",
+        "sub": "↔ kompliziert",
+        "english": "simple, easy; just",
+        "example": "Die Übung ist ganz einfach.",
+        "exampleEn": "The exercise is really easy.",
+        "note": "auch: just – Komm einfach mit!",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "adj",
+        "front": "geschlossen",
+        "sub": "↔ geöffnet",
+        "english": "closed",
+        "example": "Am Sonntag ist die Bank geschlossen.",
+        "exampleEn": "The bank is closed on Sunday.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      },
+      {
+        "type": "adj",
+        "front": "kompliziert",
+        "sub": "↔ einfach",
+        "english": "complicated",
+        "example": "Das Formular ist sehr kompliziert.",
+        "exampleEn": "The form is very complicated.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 1"
+      }
+    ]
+  },
+  {
+    "key": "einrichtung",
+    "icon": "🪑",
+    "label": "Einrichtung & Umzug",
+    "added": "2026-12-08",
+    "note": "Möbel, Geräte, Zimmer · stellen/stehen, legen/liegen, hängen",
+    "alsoCards": [
+      "hotel::der Fernseher",
+      "irregular::hängen",
+      "post-pakete::legen",
+      "irregular::liegen",
+      "andere-quellen::renovieren",
+      "irregular::stehen",
+      "moebel::schwer",
+      "persoenlich::sonst",
+      "essen::der Kühlschrank",
+      "haus::die Blume"
+    ],
+    "cards": [
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Ding",
+        "sub": "Pl. -e",
+        "english": "thing",
+        "example": "Was ist das für ein Ding?",
+        "exampleEn": "What kind of thing is that?",
+        "note": "≈ die Sache, der Gegenstand",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Ecke",
+        "sub": "Pl. -n",
+        "english": "corner",
+        "example": "Der Sessel steht in der Ecke.",
+        "exampleEn": "The armchair is in the corner.",
+        "note": "in der Ecke = in the corner · um die Ecke = around the corner",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Fernsehgerät",
+        "sub": "Pl. -e · A/CH: der Fernseher, -",
+        "english": "television set",
+        "example": "Das Fernsehgerät hängt an der Wand.",
+        "exampleEn": "The TV hangs on the wall.",
+        "note": "Geräte: der Herd, der Kühlschrank, das Fernsehgerät",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Gegenstand",
+        "sub": "Pl. ¨-e",
+        "english": "object, item",
+        "example": "Wie heißt dieser Gegenstand auf Deutsch?",
+        "exampleEn": "What's this object called in German?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Herd",
+        "sub": "Pl. -e",
+        "english": "stove, cooker",
+        "example": "Die Suppe steht auf dem Herd.",
+        "exampleEn": "The soup is on the stove.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Kissen",
+        "sub": "Pl. - · A: der Polster, -",
+        "english": "cushion, pillow",
+        "example": "Auf dem Sofa liegt ein rotes Kissen.",
+        "exampleEn": "There's a red cushion on the sofa.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Raum",
+        "sub": "Pl. ¨-e",
+        "english": "room, space",
+        "example": "Dieser Raum ist hell und groß.",
+        "exampleEn": "This room is bright and big.",
+        "note": "der Raum = room (general) · das Zimmer = a room in a home",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Regal",
+        "sub": "Pl. -e",
+        "english": "shelf, shelves",
+        "example": "Die Bücher stehen im Regal.",
+        "exampleEn": "The books are on the shelf.",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Schreibtisch",
+        "sub": "Pl. -e · CH auch: das Pult, -e",
+        "english": "desk",
+        "example": "Mein Laptop liegt auf dem Schreibtisch.",
+        "exampleEn": "My laptop is on the desk.",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Spiegel",
+        "sub": "Pl. -",
+        "english": "mirror",
+        "example": "Der Spiegel hängt im Bad.",
+        "exampleEn": "The mirror hangs in the bathroom.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Tür",
+        "sub": "Pl. -en",
+        "english": "door",
+        "example": "Mach bitte die Tür zu!",
+        "exampleEn": "Close the door, please!",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Vorhang",
+        "sub": "Pl. ¨-e",
+        "english": "curtain",
+        "example": "Kannst du bitte den Vorhang aufmachen?",
+        "exampleEn": "Can you open the curtain, please?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Wand",
+        "sub": "Pl. ¨-e",
+        "english": "wall",
+        "example": "Das Bild hängt an der Wand.",
+        "exampleEn": "The picture hangs on the wall.",
+        "note": "an der Wand (wo? Dativ) · an die Wand (wohin? Akkusativ)",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Werkzeug",
+        "sub": "Pl. -e",
+        "english": "tool; tools",
+        "example": "Hast du Werkzeug für das Regal?",
+        "exampleEn": "Do you have tools for the shelf?",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "v",
+        "front": "ein·richten",
+        "sub": "hat eingerichtet",
+        "english": "to furnish, set up",
+        "example": "Wir wollen das Kinderzimmer neu einrichten.",
+        "exampleEn": "We want to refurnish the children's room.",
+        "note": "die Einrichtung = furnishings",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2",
+        "forms": {
+          "praes": "richtet ein",
+          "praet": "richtete ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "stellen",
+        "sub": "hat gestellt",
+        "english": "to put, place (upright)",
+        "example": "Wohin sollen wir das Sofa stellen?",
+        "exampleEn": "Where should we put the sofa?",
+        "note": "stellen (wohin? + Akk.) ↔ stehen (wo? + Dat.): Das Sofa steht an der Wand.",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2",
+        "grammar": [
+          "wechselpraepositionen"
+        ],
+        "forms": {
+          "praes": "stellt",
+          "praet": "stellte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "dunkel",
+        "sub": "↔ hell",
+        "english": "dark",
+        "example": "Im Winter ist es schon um fünf Uhr dunkel.",
+        "exampleEn": "In winter it's already dark at five.",
+        "note": "ein dunkles Zimmer (dunkel → dunkl-)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "adj",
+        "front": "hell",
+        "sub": "↔ dunkel",
+        "english": "bright, light",
+        "example": "Das Wohnzimmer ist schön hell.",
+        "exampleEn": "The living room is nice and bright.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Heft",
+        "sub": "Pl. -e",
+        "english": "notebook, exercise book",
+        "example": "Schreibt die Wörter bitte in euer Heft.",
+        "exampleEn": "Please write the words in your exercise books.",
+        "level": "A1",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Souvenir",
+        "sub": "Pl. -s",
+        "english": "souvenir",
+        "example": "Ich habe ein Souvenir aus Rom mitgebracht.",
+        "exampleEn": "I brought a souvenir back from Rome.",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "v",
+        "front": "diskutieren",
+        "sub": "hat diskutiert",
+        "english": "to discuss",
+        "example": "Wir müssen noch über den Plan diskutieren.",
+        "exampleEn": "We still have to discuss the plan.",
+        "note": "diskutieren über + Akk. · die Diskussion",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2",
+        "grammar": [
+          "verben-praeposition"
+        ],
+        "forms": {
+          "praes": "diskutiert",
+          "praet": "diskutierte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verstecken",
+        "sub": "hat versteckt",
+        "english": "to hide",
+        "example": "Die Kinder verstecken die Ostereier im Garten.",
+        "exampleEn": "The children hide the Easter eggs in the garden.",
+        "note": "sich verstecken = to hide (yourself)",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2",
+        "forms": {
+          "praes": "versteckt",
+          "praet": "versteckte"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "vorsichtig",
+        "sub": "↔ unvorsichtig",
+        "english": "careful",
+        "example": "Fahr bitte vorsichtig!",
+        "exampleEn": "Please drive carefully!",
+        "note": "vorsichtig sein mit + Dat.: Sei vorsichtig mit dem Messer!",
+        "level": "A2",
+        "source": "Menschen A2 · Einheit 2"
+      }
+    ]
+  },
+  {
     "key": "natur-tourismus",
     "icon": "🏞️",
     "label": "Natur & Tourismus",

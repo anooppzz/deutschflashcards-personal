@@ -334,7 +334,8 @@
     "level": "A1",
     "grammar": [
       "verben-dativ"
-    ]
+    ],
+    "note": "A/CH: ist gestanden"
   },
   {
     "group": "Mischverben",
@@ -556,7 +557,7 @@
     "exampleEn": "The picture hung on the wall for a long time.",
     "level": "A2",
     "source": "Grammatik aktiv",
-    "note": "Wo? hing – hat gehangen · Wohin? hängte – hat gehängt",
+    "note": "Wo? hing – hat gehangen · Wohin? hängte – hat gehängt · A: ist gehangen, CH: ist gehängt",
     "grammar": [
       "wechselpraepositionen"
     ]
@@ -637,7 +638,7 @@
     "exampleEn": "The phone was lying on the table the whole time.",
     "level": "A1",
     "source": "Grammatik aktiv",
-    "note": "Wo? liegen – lag – gelegen · Wohin? legen – legte – gelegt",
+    "note": "Wo? liegen – lag – gelegen · Wohin? legen – legte – gelegt · A/CH: ist gelegen",
     "grammar": [
       "wechselpraepositionen"
     ]

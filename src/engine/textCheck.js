@@ -584,7 +584,6 @@ const TIME_NOUNS = new Set([
 // { want: "dat" | "acc", sure } or null. clauseWords: the words up to the
 // next und/oder/aber („… in einem Café und fahren zurück“ are two parts)
 const wantedTwoWay = (prep, nounLo, clauseWords, lex) => {
-  if (TIME_NOUNS.has(nounLo)) return prep === "über" ? null : { want: "dat", sure: true }; // über das Wochenende
   if (nounLo === "ferien" || nounLo === "urlaub") return null; // in den Ferien (time) / in die Ferien (fahren): both right
   // an … vorbei (past something) is always Dativ: Wir fahren am Dom vorbei
   if (prep === "an" && clauseWords.some((w) => w.lo === "vorbei")) return { want: "dat", sure: true };
@@ -593,6 +592,8 @@ const wantedTwoWay = (prep, nounLo, clauseWords, lex) => {
   // „ist … gelaufen“: sein/haben next to another verb is only the helper verb
   if (lemmas.some((l) => l !== "sein" && l !== "haben")) lemmas = lemmas.filter((l) => l !== "sein" && l !== "haben");
   if (["an", "auf", "über", "vor"].includes(prep) && lemmas.some((l) => FIXED_PREP.has(l))) return null;
+  // after the fixed-preposition verbs: „Ich erinnere mich an den Anfang“ is Akkusativ
+  if (TIME_NOUNS.has(nounLo)) return prep === "über" ? null : { want: "dat", sure: true }; // über das Wochenende
   const last = clauseWords[clauseWords.length - 1];
   if (lemmas.some((l) => PLACING.has(l))) return { want: "acc", sure: true };
   if (lemmas.some((l) => GOING.has(l))) {

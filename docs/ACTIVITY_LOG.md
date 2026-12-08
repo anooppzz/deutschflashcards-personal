@@ -39,6 +39,9 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
+- [ ] **Einheit 1–2 grammar (2026-12-08):** the chapters exist (words + Lesen). Their 📌
+  `grammarTopics`, 🧱 Sätze and 👄 drills wait for the learner's photos of the grammar pages.
+
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
   in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (the drills exist for L13–19),
   if the learner wants them.
@@ -223,6 +226,38 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-08 – Einheit 1 + 2 Lernwortschatz: new chapters 🧸 Familie & Kindheit, 🪑 Einrichtung & Umzug
+- The learner thought Einheit 1–2 were already in the app; they were not (chapters started at
+  Einheit 3). From photos of both Lernwortschatz pages, every word searched in all decks.
+- **`kindheit` "Familie & Kindheit"** (`added` 2026-12-08, before Einheit 3): 32 new cards –
+  Cousin, Cousine, Neffe, Nichte, Onkel, Tante, Schwiegervater/-mutter/-sohn/-tochter (plurals
+  ours, the page has none), der/die Jugendliche, Puppe, Spiel, Witz, klettern, übernachten,
+  verrückt, früher, Anfang (am Anfang in the note), Ende (am Ende), Mannschaft, Pfeffer, Punkt,
+  Schluss, Zigarette, auf·machen, auf·passen, klappen, passieren, einfach, geschlossen, kompliziert.
+  Already in the app → linked (`alsoCards`): die Geschichte, die Sache, sammeln (KI-Eingang),
+  streiten (sich) (Einheit 11), verkaufen (Andere Quellen), zeichnen (E13), der Satz (E8),
+  das Studium (E23), rufen + wachsen (🎵 Irregular), fleißig (E13), zuerst + zum Schluss (⭐).
+- **`einrichtung` "Einrichtung & Umzug"**: 23 new cards – Ding, Ecke (in der Ecke in the note),
+  Fernsehgerät (A/CH: der Fernseher), Gegenstand, Herd, Kissen (A: der Polster), Raum, Regal,
+  Schreibtisch (CH auch: das Pult), Spiegel, Tür, Vorhang, Wand, Werkzeug, ein·richten, stellen,
+  dunkel, hell, Heft, Souvenir, diskutieren, verstecken, vorsichtig ("vorsichtig sein mit" in the
+  note). Linked: der Fernseher (Hotel), hängen, liegen, stehen (🎵), legen (E14), renovieren
+  (Andere Quellen), schwer (Möbel), sonst (⭐), der Kühlschrank (Essen), die Blume (Haus) – the last
+  two from the page's word maps. The A/CH Perfekt variants (ist gestanden/gelegen/gehangen,
+  CH ist gehängt) were added to the notes of the 🎵 cards.
+- 📰 Lesen: "Sommer bei Tante und Onkel" and "Die neue Wohnung".
+- 🔍 Fehler-Check: now that *der Anfang* is a card, "Ich erinnere mich an den Anfang" was
+  flagged (Anfang is a time word → Dativ). Verbs with a fixed preposition (erinnern an, denken
+  an …) are now checked before time words; test added.
+- Learner's handwritten translations: all fine except **Pfeffer = pepper** (not referee; the
+  referee is der Schiedsrichter, a whistle die Pfeife). Unsure readings: none.
+- No `grammarTopics` yet: the grammar boxes of Einheit 1–2 are not photographed (see Pending).
+
+| Book box | In the app |
+|---|---|
+| Einheit 1 Lernwortschatz (Familie, Kindheit und Jugend, Weitere wichtige Wörter) | 🃏 Lernen → 📚 Themen → L1 · 🧸 Familie & Kindheit (+ 📰 Lesen "Sommer bei Tante und Onkel") |
+| Einheit 2 Lernwortschatz (Einrichtung und Umzug, Weitere wichtige Wörter, word maps) | 🃏 Lernen → 📚 Themen → L2 · 🪑 Einrichtung & Umzug (+ 📰 Lesen "Die neue Wohnung") |
 
 ### 2026-12-08 – Das Verb lassen (Grammatik aktiv Kap. 66, S. 154)
 - From a photo of Grammatik aktiv p. 154 ("Leben und leben lassen – Das Verb lassen", marked

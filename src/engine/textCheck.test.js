@@ -122,6 +122,9 @@ describe("two-way prepositions and endings without an article", () => {
     // an … vorbei is always Dativ, also after fahren/gehen
     expect(fixes("Wir fahren am Dom vorbei. Er geht an der Kirche vorbei.", "kasus")).toEqual([]);
     expect(fixes("Wir fahren an den Dom vorbei.", "kasus")).toEqual(["an dem Dom"]);
+    // a time noun after a verb with a fixed preposition: erinnern an + Akk.
+    expect(fixes("Ich erinnere mich gern an den Anfang.", "kasus")).toEqual([]);
+    expect(fixes("Wir treffen uns an den Anfang der Woche.", "kasus").length).toBe(1);
   });
   it("adjective endings without an article", () => {
     expect(fixes("Heute ist schön Wetter.", "adj-endung")).toEqual(["schönes"]);

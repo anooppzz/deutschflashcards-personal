@@ -722,6 +722,82 @@
   ]
  },
  {
+  "key": "kindheit",
+  "level": "A2",
+  "deck": "kindheit",
+  "title": "Sommer bei Tante und Onkel",
+  "paragraphs": [
+   "[[Früher|früher]] war ich jeden Sommer bei meiner [[Tante|die Tante]] und meinem [[Onkel|der Onkel]] auf dem Land. Mein [[Cousin|der Cousin]] Max und meine [[Cousine|die Cousine]] Lena waren auch da. Wir haben zusammen in einem Zimmer [[übernachtet|übernachten]] und abends [[Witze|der Witz]] erzählt.",
+   "Am [[Anfang|der Anfang]] hatte ich ein bisschen Angst, denn Max war schon ein [[Jugendlicher|der/die Jugendliche]]. Aber er war sehr nett. Wir sind auf Bäume [[geklettert|klettern]] und haben Steine [[gesammelt|sammeln]]. Lena hat lieber [[gezeichnet|zeichnen]] oder mit ihrer [[Puppe|die Puppe]] gespielt. Manchmal haben wir uns [[gestritten|streiten (sich)]], aber nie lange.",
+   "Einmal haben wir im Garten Limonade [[verkauft|verkaufen]]. Das hat super [[geklappt|klappen]]! [[Zum Schluss|zum Schluss]] hatten wir zehn Euro. Heute hat meine Schwester zwei Kinder – meine [[Nichte|die Nichte]] Mia und meinen [[Neffen|der Neffe]] Tom. Im Sommer erzähle ich ihnen [[Geschichten|die Geschichte]] von früher."
+  ],
+  "en": [
+   "In the past I spent every summer with my aunt and uncle in the countryside. My cousins Max and Lena were there too. We slept in one room together and told jokes in the evening.",
+   "At the beginning I was a bit scared, because Max was already a teenager. But he was very nice. We climbed trees and collected stones. Lena preferred drawing or playing with her doll. Sometimes we argued, but never for long.",
+   "Once we sold lemonade in the garden. It worked really well! At the end we had ten euros. Today my sister has two children – my niece Mia and my nephew Tom. In summer I tell them stories from the old days."
+  ],
+  "questions": [
+   {
+    "q": "Max war schon ein Jugendlicher.",
+    "en": "Max was already a teenager.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was haben die Kinder im Garten verkauft?",
+    "en": "What did the children sell in the garden?",
+    "options": [
+     "Limonade.",
+     "Puppen.",
+     "Steine."
+    ],
+    "answer": "Limonade."
+   },
+   {
+    "q": "Mia ist die Tochter von Lena.",
+    "en": "Mia is Lena's daughter.",
+    "answer": "falsch"
+   }
+  ]
+ },
+ {
+  "key": "einrichtung",
+  "level": "A2",
+  "deck": "einrichtung",
+  "title": "Die neue Wohnung",
+  "paragraphs": [
+   "Letzten Monat sind Anna und Jonas umgezogen. Die neue Wohnung ist groß und [[hell]], aber am Anfang war sie ganz leer. Zuerst haben sie die Wände [[renoviert|renovieren]]. Dann haben sie die Wohnung [[eingerichtet|ein·richten]].",
+   "Jonas hat das [[Regal|das Regal]] aufgebaut. Leider war sein [[Werkzeug|das Werkzeug]] noch in einer Kiste, und er musste lange suchen. Anna hat den [[Schreibtisch|der Schreibtisch]] in die [[Ecke|die Ecke]] [[gestellt|stellen]] und einen großen [[Spiegel|der Spiegel]] an die [[Wand|die Wand]] [[gehängt|hängen]].",
+   "Über das [[Fernsehgerät|das Fernsehgerät]] haben sie lange [[diskutiert|diskutieren]]: Jonas wollte es ins Wohnzimmer stellen, Anna ins Schlafzimmer. Jetzt [[steht|stehen]] es im Wohnzimmer, und auf dem Sofa [[liegen]] viele bunte [[Kissen|das Kissen]]. Am Abend machen sie die [[Vorhänge|der Vorhang]] zu. „Endlich zu Hause!“, sagt Anna."
+  ],
+  "en": [
+   "Last month Anna and Jonas moved. The new flat is big and bright, but at the beginning it was completely empty. First they redecorated the walls. Then they furnished the flat.",
+   "Jonas put up the shelves. Unfortunately his tools were still in a box, and he had to look for a long time. Anna put the desk in the corner and hung a big mirror on the wall.",
+   "They argued about the TV for a long time: Jonas wanted to put it in the living room, Anna in the bedroom. Now it's in the living room, and there are lots of colourful cushions on the sofa. In the evening they close the curtains. “Home at last!” says Anna."
+  ],
+  "questions": [
+   {
+    "q": "Die neue Wohnung ist dunkel.",
+    "en": "The new flat is dark.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Wohin hat Anna den Schreibtisch gestellt?",
+    "en": "Where did Anna put the desk?",
+    "options": [
+     "In die Ecke.",
+     "Ins Schlafzimmer.",
+     "Ans Fenster."
+    ],
+    "answer": "In die Ecke."
+   },
+   {
+    "q": "Das Fernsehgerät steht jetzt im Wohnzimmer.",
+    "en": "The TV is in the living room now.",
+    "answer": "richtig"
+   }
+  ]
+ },
+ {
   "key": "natur-tourismus",
   "level": "A2",
   "deck": "natur-tourismus",
