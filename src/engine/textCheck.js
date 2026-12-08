@@ -96,6 +96,7 @@ const FUNCTION_WORDS = new Set([
   "nicht", "auch", "sehr", "gern", "gerne", "schon", "noch", "nur", "bald", "heute", "morgen", "gestern", "hier", "da",
   "dort", "jetzt", "dann", "so", "ja", "nein", "doch", "mal", "viel", "wenig", "gut", "bis", "seit", "wieder",
   "paar", // ein paar Minuten
+  "dichter", // dichter Nebel (dicht), not der Dichter
 ]);
 // question words: after a comma they start a subordinate clause (…, wann ich will)
 const W_WORDS = new Set(["was", "wer", "wen", "wem", "wann", "wie", "wo", "woher", "wohin", "warum", "welche", "welcher", "welches", "welchen", "welchem"]);
@@ -574,6 +575,10 @@ const FIXED_PREP = new Set([
   "lachen", "nachdenken", "hoffen", "teilnehmen", "glauben", "schreiben", "bestehen", "verlieben", "vorbereiten", "kümmern", "wundern",
   "beschweren", "informieren", "diskutieren", "streiten",
 ]);
+// adjectives with a fixed preposition: eifersüchtig auf, stolz auf, froh über … – no Wo?/Wohin?
+const FIXED_PREP_ADJ = new Set([
+  "eifersüchtig", "stolz", "neugierig", "gespannt", "sauer", "böse", "wütend", "verliebt", "froh", "traurig", "ärgerlich",
+]);
 const TIME_NOUNS = new Set([
   "jahr", "monat", "woche", "tag", "stunde", "minute", "nacht", "abend", "morgen", "mittag", "nachmittag", "vormittag",
   "wochenende", "moment", "zeit", "sommer", "winter", "frühling", "herbst", "anfang", "ende",
@@ -591,7 +596,8 @@ const wantedTwoWay = (prep, nounLo, clauseWords, lex) => {
   let lemmas = clauseWords.filter((w, k) => k === 0 || !/^\p{Lu}/u.test(w.t)).map((w) => lex.lemma.get(w.lo)).filter(Boolean);
   // „ist … gelaufen“: sein/haben next to another verb is only the helper verb
   if (lemmas.some((l) => l !== "sein" && l !== "haben")) lemmas = lemmas.filter((l) => l !== "sein" && l !== "haben");
-  if (["an", "auf", "über", "vor"].includes(prep) && lemmas.some((l) => FIXED_PREP.has(l))) return null;
+  if (["an", "auf", "über", "vor"].includes(prep)
+    && (lemmas.some((l) => FIXED_PREP.has(l)) || clauseWords.some((w) => FIXED_PREP_ADJ.has(w.lo)))) return null;
   // after the fixed-preposition verbs: „Ich erinnere mich an den Anfang“ is Akkusativ
   if (TIME_NOUNS.has(nounLo)) return prep === "über" ? null : { want: "dat", sure: true }; // über das Wochenende
   const last = clauseWords[clauseWords.length - 1];

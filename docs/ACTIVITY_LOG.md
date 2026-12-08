@@ -227,6 +227,22 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-08 – KI-Eingang 2026-12-08 (12 searched words)
+- Per-entry result in `docs/ai-inbox/done/ki-eingang-2026-12-08.md`. 11 new cards
+  (source "KI-Eingang · 2026-12-08"): der Dichter, die Buchhandlung (📙 Bücher & Presse),
+  die Einweihung (🪑 Einrichtung & Umzug), das Kaufhaus, eifersüchtig, die Verhütung, das Gewehr,
+  schießen, einsam, der Tausch, die Veränderung (📥 Aus dem KI-Eingang). Left out: Wand (in the app
+  since Einheit 2). Verhütung and Gewehr are above A2, taken because the learner asked.
+- 🔍 Fehler-Check: "dichter" is never a noun (dichter Nebel); adjectives with a fixed preposition
+  (eifersüchtig/stolz/froh … auf/über/an) skip the Wo?/Wohin? check. Tests added.
+- Reminder set for the learner: 2026-12-09 18:00 Berlin – send the Einheit 1–2 grammar pages.
+
+| Entry | In the app |
+|---|---|
+| Dichter, Buchhandlung | 🃏 Lernen → 📚 Themen → 📙 Bücher & Presse |
+| Einweihung | 🃏 Lernen → 📚 Themen → 🪑 Einrichtung & Umzug |
+| the other 8 | 🃏 Lernen → 📚 Themen → 📥 Aus dem KI-Eingang |
+
 ### 2026-12-08 – Einheit 1 + 2 Lernwortschatz: new chapters 🧸 Familie & Kindheit, 🪑 Einrichtung & Umzug
 - The learner thought Einheit 1–2 were already in the app; they were not (chapters started at
   Einheit 3). From photos of both Lernwortschatz pages, every word searched in all decks.

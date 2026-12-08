@@ -125,6 +125,8 @@ describe("two-way prepositions and endings without an article", () => {
     // a time noun after a verb with a fixed preposition: erinnern an + Akk.
     expect(fixes("Ich erinnere mich gern an den Anfang.", "kasus")).toEqual([]);
     expect(fixes("Wir treffen uns an den Anfang der Woche.", "kasus").length).toBe(1);
+    // adjectives with a fixed preposition: eifersüchtig auf + Akk.
+    expect(fixes("Mein Bruder ist eifersüchtig auf das Baby.", "kasus")).toEqual([]);
   });
   it("adjective endings without an article", () => {
     expect(fixes("Heute ist schön Wetter.", "adj-endung")).toEqual(["schönes"]);

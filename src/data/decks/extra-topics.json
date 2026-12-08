@@ -8931,6 +8931,18 @@
         "note": "vorsichtig sein mit + Dat.: Sei vorsichtig mit dem Messer!",
         "level": "A2",
         "source": "Menschen A2 · Einheit 2"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Einweihung",
+        "sub": "Pl. -en",
+        "english": "inauguration, opening",
+        "example": "Zur Einweihung der neuen Wohnung machen wir eine Party.",
+        "exampleEn": "We're having a party to celebrate the new flat.",
+        "note": "die Einweihungsparty = housewarming party · einweihen = to inaugurate",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
       }
     ]
   },
@@ -16570,6 +16582,29 @@
         "note": "ein starkes Ja: großes Interesse",
         "level": "A2",
         "source": "Menschen A2 · Einheit 20"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Dichter",
+        "sub": "Pl. -",
+        "english": "poet",
+        "example": "Goethe ist ein berühmter deutscher Dichter.",
+        "exampleEn": "Goethe is a famous German poet.",
+        "note": "die Dichterin = female poet · das Gedicht = poem · ≠ dichter (dicht → dichter Nebel)",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Buchhandlung",
+        "sub": "Pl. -en",
+        "english": "bookshop",
+        "example": "Das Buch habe ich in der Buchhandlung bestellt.",
+        "exampleEn": "I ordered the book at the bookshop.",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
       }
     ]
   },
@@ -18126,6 +18161,102 @@
         "note": "auch: Anschluss an den Zug · der Gasanschluss, ¨-e",
         "level": "A2",
         "source": "KI-Eingang · 2026-11-25"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Kaufhaus",
+        "sub": "Pl. ¨-er",
+        "english": "department store",
+        "example": "Im Kaufhaus gibt es Kleidung, Spielzeug und Bücher.",
+        "exampleEn": "The department store has clothes, toys and books.",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "adj",
+        "front": "eifersüchtig",
+        "sub": "",
+        "english": "jealous",
+        "example": "Mein Bruder ist eifersüchtig auf das Baby.",
+        "exampleEn": "My brother is jealous of the baby.",
+        "note": "eifersüchtig auf + Akk. · die Eifersucht = jealousy",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Verhütung",
+        "sub": "kein Plural",
+        "english": "contraception; prevention",
+        "example": "Die Ärztin berät die Patientin zur Verhütung.",
+        "exampleEn": "The doctor advises the patient on contraception.",
+        "note": "verhüten = to prevent · das Verhütungsmittel = contraceptive",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "n",
+        "gender": "das",
+        "front": "das Gewehr",
+        "sub": "Pl. -e",
+        "english": "rifle, gun",
+        "example": "Der Jäger trägt ein Gewehr.",
+        "exampleEn": "The hunter is carrying a rifle.",
+        "note": "die Pistole = pistol, handgun",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "v",
+        "front": "schießen",
+        "sub": "schoss · hat geschossen",
+        "english": "to shoot",
+        "example": "Er will den Ball ins Tor schießen.",
+        "exampleEn": "He wants to shoot the ball into the goal.",
+        "note": "ein Tor schießen = to score a goal · das Schießen = shooting",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08",
+        "forms": {
+          "praes": "schießt",
+          "praet": "schoss"
+        }
+      },
+      {
+        "type": "adj",
+        "front": "einsam",
+        "sub": "",
+        "english": "lonely",
+        "example": "Seit dem Umzug ist meine Oma oft einsam.",
+        "exampleEn": "Since the move my grandma is often lonely.",
+        "note": "einsam = lonely (feeling) · allein = alone · die Einsamkeit",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "n",
+        "gender": "der",
+        "front": "der Tausch",
+        "sub": "Pl. -e",
+        "english": "exchange, swap",
+        "example": "Der Tausch war für beide gut.",
+        "exampleEn": "The swap was good for both of them.",
+        "note": "tauschen = to swap · umtauschen = to exchange (in a shop)",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
+      },
+      {
+        "type": "n",
+        "gender": "die",
+        "front": "die Veränderung",
+        "sub": "Pl. -en",
+        "english": "change",
+        "example": "Der Umzug war eine große Veränderung für uns.",
+        "exampleEn": "The move was a big change for us.",
+        "note": "(sich) verändern = to change",
+        "level": "A2",
+        "source": "KI-Eingang · 2026-12-08"
       }
     ]
   },
