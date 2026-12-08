@@ -1889,11 +1889,11 @@
     "key": "lassen",
     "level": "A2",
     "group": {"de": "Verben", "en": "Verbs"},
-    "title": {"de": "Verb lassen: etwas machen lassen", "en": "lassen: having something done"},
+    "title": {"de": "Das Verb lassen", "en": "The verb lassen: leave, let, have done"},
     "intro": {
       "what": {
-        "de": "**lassen** + Infinitiv: Jemand anderes macht etwas für dich. Ich **lasse** mein Auto **reparieren**.",
-        "en": "**lassen** + infinitive: someone else does something for you. Ich **lasse** mein Auto **reparieren** (I'm having my car repaired)."
+        "de": "**lassen** hat drei Bedeutungen: nicht mitnehmen, erlauben und nicht selbst machen. Ich **lasse** mein Auto **reparieren**.",
+        "en": "**lassen** has three meanings: leave (behind), let (allow) and have something done. Ich **lasse** mein Auto **reparieren** (I'm having my car repaired)."
       },
       "when": {
         "de": "Bei Dienstleistungen: Haare schneiden lassen, die Jacke reinigen lassen, das Schloss wechseln lassen.",
@@ -1923,6 +1923,46 @@
           ["wir", "lassen", "ließ**en**"],
           ["ihr", "lasst", "ließ**t**"],
           ["sie/Sie", "lassen", "ließ**en**"]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "drei-bedeutungen",
+        "book": "Grammatik aktiv · Kap. 66 · S. 154",
+        "title": {"de": "Das Verb lassen: drei Bedeutungen", "en": "The verb lassen: three meanings"},
+        "head": [{"de": "Bedeutung", "en": "Meaning"}, {"de": "Präsens", "en": "Present"}, {"de": "Perfekt", "en": "Perfect"}],
+        "rows": [
+          [
+            {"t": "nicht mitnehmen", "en": "leave (behind)"},
+            {"t": "Ich **lasse** das Auto heute zu Hause.", "en": "I'm leaving the car at home today."},
+            {"t": "Ich habe das Auto zu Hause **gelassen**.", "en": "I left the car at home."}
+          ],
+          [
+            {"t": "(nicht) erlauben + Infinitiv", "en": "(not) let, allow + infinitive"},
+            {"t": "Wir **lassen** die Kinder lange **spielen**.", "en": "We let the children play for a long time."},
+            {"t": "⚠ Wir haben die Kinder lange spielen **lassen**.", "en": "We let the children play for a long time."}
+          ],
+          [
+            {"t": "nicht selbst machen + Infinitiv", "en": "have something done + infinitive"},
+            {"t": "Ich **lasse** mein Fahrrad **reparieren**.", "en": "I'm having my bike repaired."},
+            {"t": "⚠ Ich habe mein Fahrrad reparieren **lassen**.", "en": "I've had my bike repaired."}
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "id": "erlauben",
+        "book": "Grammatik aktiv · Kap. 66 · S. 154",
+        "title": {"de": "Etwas erlauben: lassen statt erlauben", "en": "Allowing something: lassen instead of erlauben"},
+        "items": [
+          {
+            "de": "erlauben + **Dativ** + zu-Infinitiv = lassen + **Akkusativ** + Infinitiv **ohne zu**.",
+            "en": "erlauben (allow) + **dative** + zu-infinitive = lassen + **accusative** + infinitive **without zu**."
+          },
+          {"t": "Ich erlaube **meinem** Sohn, Fußball **zu** spielen.", "en": "I allow my son to play football."},
+          {"t": "Ich **lasse meinen** Sohn Fußball **spielen**.", "en": "I let my son play football."},
+          {"t": "**Lassen** Sie Ihre Kinder allein in die Stadt **fahren**?", "en": "Do you let your children go into town alone?"},
+          {"t": "Nein, ich **lasse** sie nicht allein **fahren**.", "en": "No, I don't let them go alone."}
         ]
       },
       {
@@ -1957,8 +1997,8 @@
             "en": "I'm leaving my phone at home today. (= leave, no infinitive)"
           },
           {
-            "de": "Perfekt mit Infinitiv: Ich **habe** mein Auto reparieren **lassen** (nicht gelassen).",
-            "en": "The Perfekt uses the infinitive: Ich **habe** mein Auto reparieren **lassen** (not gelassen) – I've had my car repaired."
+            "de": "Perfekt: allein → **gelassen** (Ich habe den Schlüssel im Büro **gelassen**). Mit Infinitiv → **lassen** am Ende (Ich **habe** mein Auto reparieren **lassen**).",
+            "en": "Perfekt: on its own → **gelassen** (Ich habe den Schlüssel im Büro **gelassen** – I left the key at the office). With an infinitive → **lassen** at the end (Ich **habe** mein Auto reparieren **lassen** – I've had my car repaired)."
           },
           {
             "de": "Für dich selbst mit **mir**: Ich lasse **mir** die Haare schneiden.",
@@ -1978,6 +2018,13 @@
         "text": {
           "de": "❌ Ich lasse mein Auto repariert. ✅ Ich lasse mein Auto **reparieren**. – Nach lassen kommt immer der **Infinitiv**.",
           "en": "❌ Ich lasse mein Auto repariert. ✅ Ich lasse mein Auto **reparieren** (I'm having my car repaired). – After lassen always use the **infinitive**."
+        }
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "Kein **zu** nach lassen: ❌ Ich lasse ihn ins Kino zu gehen. ✅ Ich lasse ihn ins Kino **gehen**. Und mit Infinitiv kein gelassen: ❌ Ich habe ihn gehen gelassen. ✅ Ich habe ihn gehen **lassen**.",
+          "en": "No **zu** after lassen: ❌ Ich lasse ihn ins Kino zu gehen. ✅ Ich lasse ihn ins Kino **gehen** (I let him go to the cinema). And no gelassen with an infinitive: ❌ Ich habe ihn gehen gelassen. ✅ Ich habe ihn gehen **lassen** (I let him go)."
         }
       }
     ],

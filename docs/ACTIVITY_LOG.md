@@ -224,6 +224,27 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-08 – Das Verb lassen (Grammatik aktiv Kap. 66, S. 154)
+- From a photo of Grammatik aktiv p. 154 ("Leben und leben lassen – Das Verb lassen", marked
+  B1; kept A2 because Menschen A2 Einheit 21 teaches lassen). The topic `lassen` existed but
+  only covered "etwas machen lassen". Added to it:
+  - New title "Das Verb lassen" (en: leave, let, have done); 🧭 intro names the three meanings.
+  - Table **"Das Verb lassen: drei Bedeutungen"** (`#drei-bedeutungen`, 📗 Kap. 66 · S. 154):
+    nicht mitnehmen (Perfekt **gelassen**) · (nicht) erlauben + Infinitiv · nicht selbst machen
+    + Infinitiv (both Perfekt with **lassen** at the end). Own example sentences, not the book's.
+  - Points **"Etwas erlauben: lassen statt erlauben"** (`#erlauben`): erlauben + Dativ + zu ↔
+    lassen + Akkusativ + Infinitiv ohne zu (the book's Übung 2 idea, own sentences).
+  - The Perfekt bullet now says when gelassen and when lassen; new ⚠ warning (no zu after
+    lassen; no gelassen with an infinitive).
+  - ✏️ Üben +3 (13): erlauben without zu, Akkusativ after lassen, Perfekt "gehen lassen".
+- No new cards (no word list on the page; `lassen` is already in 🎵 Irregular and Einheit 21).
+  Checked at 360/390px: the three-column table fits.
+
+| Book box | In the app |
+|---|---|
+| Grammatik aktiv Kap. 66 table (nicht mitnehmen / erlauben / nicht selbst machen) | 📖 Grammatik → Verben → Das Verb lassen → "Das Verb lassen: drei Bedeutungen" |
+| Übung 1–2 (Nicht mitnehmen, Etwas erlauben) | same topic → "Etwas erlauben: lassen statt erlauben" + ✏️ Üben |
+
 ### 2026-12-03 – 🔍 Search: recent searches and suggestions
 
 The learner asked for search history or suggestions when the search opens. Before
