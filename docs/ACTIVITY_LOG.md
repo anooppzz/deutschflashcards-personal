@@ -42,10 +42,6 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 - [ ] **Einheit 1–2 follow-ups (2026-12-09):** grammar, 📌 links and 🧱 Sätze are in (see the log).
   Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none).
 
-- [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
-  in. Still open: 👄 pronunciation drills for L21–24 (drills exist for L13–20; L20 = Satzmelodie; 🧱 Sätze sets for L20–24 done 2026-12-09),
-  if the learner wants them.
-
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
 
@@ -226,6 +222,13 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-09 – 👄 Pronunciation drills for Lektion 21–24
+- New 🧱 Sätze sets `aussprache-21` … `aussprache-24` (own words and sentences, rules in de/en):
+  z = ts (Staat & Verwaltung) · st/sp = scht/schp (Mobilität) · ü und ö (Schule & Beruf) ·
+  ich-Laut / ach-Laut (Arbeiten im Ausland). The sounds were chosen by the agent (common problems
+  for English speakers, fitting each chapter's words) – the Arbeitsbuch Aussprache pages of
+  L21–24 were not available; swap them if the learner sends those pages.
 
 ### 2026-12-09 – Einheit 1 + 2 grammar boxes (Menschen A2 S. 12, 14, 16, 18)
 - From the learner's 4 photos (Einheit 1: S. 12 + 14, Einheit 2: S. 16 + 18). Compared with the
