@@ -227,6 +227,20 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 🎵 Satzmelodie switch: automatic ↘ ↗ → on example sentences
+- The learner asked for melody arrows on all sentences, switch off by default.
+- `engine/melody.js`: arrows from punctuation – `.`/`!` → ↘; `?` → ↘ for W-questions (also
+  "Und wo …", "Mit wem …", after a short lead-in like "Entschuldigung, …"), else ↗ ("Wie bitte?"
+  ↗); a comma in the middle → →. Skips dates (3. Mai), abbreviations (z. B.), 1,50, "...".
+  The setting: `STORAGE_KEYS.MELODY` ("on"/"off", in backups), `useMelodyOn`/`setMelodyOn`.
+- Shown (when on) on: card back examples (FlipCard), 🧱 Sätze lines, 📰 Lesen paragraphs (marks
+  of the whole paragraph, cut per segment), grammar BEISPIELE. Hand-`marked` drill lines show
+  their own marks as before. The stressed word stays hand-made (🧱 Sätze `marked` only).
+- Switch: ☰ Mehr → "🎵 Satzmelodie: an/aus", plus a "🎵 Melodie an/aus" button in 📰 Lesen and
+  in a 🧱 Sätze set (same setting).
+- `engine/melody.test.js`: the rules, and that they agree with every hand-marked line of
+  👄 aussprache-20. Checked at 360/390px (Lesen, card back): no sideways scroll.
+
 ### 2026-12-09 – 👄 Satzmelodie und Satzakzent (Arbeitsbuch Modul 7, S. 161)
 - The learner sent the Arbeitsbuch page "Training: Aussprache – Satzmelodie, Satzakzent" and
   asked what the rule means (explained in chat; their answers were right except "Nein." → ↘).
@@ -237,7 +251,7 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   in `**…**`. It is shown instead of `de`; 🔊 still speaks `de`, and recordings keep their id.
   `chunks.test.js` checks that `marked` minus the marks equals `de`, ends in ↘/↗ and has a
   stressed word.
-- Discussed, not built: melody marks on more sentences (see the reply of 2026-12-09).
+- Melody marks on more sentences: built the same day (next entry, 🎵 Satzmelodie switch).
 
 ### 2026-12-08 – KI-Eingang 2026-12-08 (12 searched words)
 - Per-entry result in `docs/ai-inbox/done/ki-eingang-2026-12-08.md`. 11 new cards

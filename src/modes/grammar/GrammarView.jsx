@@ -8,6 +8,7 @@ import { speak } from "../../engine/speech";
 import { iconBtn } from "../../components/cardStyles";
 import FlipCard from "../../components/FlipCard";
 import Reveal from "../../components/Reveal";
+import { MelodyText } from "../../components/MelodyText";
 import LookupLinks from "../../components/LookupLinks";
 import { topicLinks, topicQuestion, topicSubject } from "../../engine/lookup";
 import TopicBody, { GLOSSARY_KEY } from "./GrammarSections";
@@ -188,7 +189,7 @@ function GrammarTopicPage({ topic, words = [], lang, exercises = [], best, due, 
         {topic.examples.map((ex, i) => (
           <div key={i} style={{ marginBottom: i === topic.examples.length - 1 ? 0 : 10, padding: "8px 12px", borderRadius: 10, background: "#161d24" }}>
             <div style={{ fontSize: 14, color: "#f2f5f8", fontStyle: "italic" }}>
-              {ex.de}
+              <MelodyText text={ex.de} />
               <button
                 onClick={() => speak(ex.de, () => setAudioErr(true))}
                 aria-label={`Aussprechen: ${ex.de}`}

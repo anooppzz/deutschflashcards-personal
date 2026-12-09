@@ -9,6 +9,7 @@ import { GrammarNavCtx } from "../context/GrammarNavCtx";
 import { ConjugationCtx } from "../context/ConjugationCtx";
 import { faceStyle, badgeStyle, iconBtn } from "./cardStyles";
 import LookupLinks from "./LookupLinks";
+import { MelodyText } from "./MelodyText";
 import { wordLinks, wordQuestion, wordSubject } from "../engine/lookup";
 
 function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge, type, gender, deck, cardId, lang = "en", level, source, sources, note, showMarks = true }) {
@@ -223,7 +224,7 @@ function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge
           {shown ? (
             <>
               <div style={{ marginTop: 16, fontSize: 14, color: "#cdd8e2", textAlign: "center", fontStyle: "italic", lineHeight: 1.5 }}>
-                „{shown.de}"
+                „<MelodyText text={shown.de} />"
                 <button onClick={stop(() => speak(shown.de, () => setAudioErr(true)))} aria-label={`Aussprechen: ${shown.de}`} style={{ ...iconBtn, fontSize: 13 }}>🔊</button>
               </div>
               {shown.en && (

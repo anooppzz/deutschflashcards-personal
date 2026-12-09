@@ -30,6 +30,7 @@ export const STORAGE_KEYS = {
   WRITING_WEAK: "writingWeak:v1", // 🔍 Fehler-Check: "Das mache ich oft falsch" { ticked: [round keys], own: [text] }
   TEXT_CHECK: "textCheck:v1", // ✍️ Text prüfen: the text being checked (draft)
   SEARCH_HISTORY: "searchHistory:v1", // 🔍 🕘 Zuletzt gesucht: the last searches, newest first (engine/searchHistory.js)
+  MELODY: "melody:v1", // 🎵 Satzmelodie: "on" = arrows ↘ ↗ → on example sentences (engine/melody.js; off by default)
 };
 
 // Keys that stay on this device only. They are deliberately NOT in

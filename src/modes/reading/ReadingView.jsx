@@ -1,9 +1,9 @@
 import { useState, useEffect, useMemo, useContext, Fragment } from "react";
 import { GrammarNavCtx } from "../../context/GrammarNavCtx";
 import PropTypes from "prop-types";
-import { FlipCard, AudioControls, Reveal } from "../../components";
+import { FlipCard, AudioControls, Reveal, MelodyText, MelodyToggle } from "../../components";
 import { DECK_META, ALL_CARDS } from "../../data";
-import { idOf, parseParagraph, plainParagraph, indexCardsByFront, resolveLink } from "../../engine";
+import { idOf, parseParagraph, plainParagraph, indexCardsByFront, resolveLink, melodyMarks } from "../../engine";
 
 // 📰 Lesen: a short A2 text per chapter (engine/reading.js). Underlined
 // words open their card under the paragraph; 🔊 reads the text aloud;
@@ -90,6 +90,12 @@ function TextView({ text, lang, best, onScore, onBack, onOpenChapter }) {
   }); // "paragraph:segment" of the opened word
   const meta = DECK_META[text.deck];
   const lines = useMemo(() => text.paragraphs.map((p) => ({ text: plainParagraph(p) })), [text]);
+  // 🎵 arrows from the whole paragraph; each segment shows its own part
+  const melody = useMemo(() => lines.map((l) => melodyMarks(l.text)), [lines]);
+  const segStart = useMemo(() => paragraphs.map((segs) => {
+    let at = 0;
+    return segs.map((s) => { const st = at; at += s.text.length; return st; });
+  }), [paragraphs]);
 
   return (
     <div>
@@ -99,6 +105,7 @@ function TextView({ text, lang, best, onScore, onBack, onOpenChapter }) {
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 12 }}>
         <AudioControls lines={lines} label="🔊 Vorlesen" rate={0.9} />
         <button type="button" aria-pressed={showEn} onClick={() => setShowEn((v) => !v)} style={toggle(showEn)}>🇬🇧 Übersetzung</button>
+        <MelodyToggle style={toggle} />
       </div>
       <div style={{ fontSize: 11, color: "#7d8d9c", marginBottom: 10 }}>Tippe auf ein unterstrichenes Wort, um seine Karte zu sehen.</div>
 
@@ -117,8 +124,8 @@ function TextView({ text, lang, best, onScore, onBack, onOpenChapter }) {
                   onClick={() => setOpen(openSeg === si ? null : `${pi}:${si}`)}
                   className="inline-tap"
                   style={{ background: openSeg === si ? "rgba(224,131,59,.18)" : "none", border: "none", padding: 0, font: "inherit", color: openSeg === si ? ACCENT : "#cfe3f3", cursor: "pointer", textDecoration: "underline dotted", textUnderlineOffset: 4, borderRadius: 4 }}
-                >{s.text}</button>
-              ) : <Fragment key={si}>{s.text}</Fragment>))}
+                ><MelodyText text={s.text} start={segStart[pi][si]} marks={melody[pi]} /></button>
+              ) : <Fragment key={si}><MelodyText text={s.text} start={segStart[pi][si]} marks={melody[pi]} /></Fragment>))}
             </p>
             {showEn && <p style={{ margin: "0 0 14px", fontSize: 13, lineHeight: 1.5, color: "#7d8d9c", fontStyle: "italic" }}>{text.en[pi]}</p>}
             {!showEn && <div style={{ height: 8 }} />}

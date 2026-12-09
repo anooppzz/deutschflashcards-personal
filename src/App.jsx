@@ -70,6 +70,7 @@ import AiChat from "./components/AiChat";
 import AiSettingsModal from "./components/AiSettingsModal";
 import AiInboxModal from "./components/AiInboxModal";
 import { useBackButton } from "./engine/useBackButton";
+import { useMelodyOn, setMelodyOn } from "./engine/melody";
 import {
   DeckView, buildDeckViews, visibleCards, initialSlice,
   ArticleTrainer, ArticleSummary,
@@ -1346,6 +1347,7 @@ function App() {
   ];
   const fromMore = (fn) => () => { setMoreOpen(false); fn(); };
   const curLang = LANGUAGES.find(([k]) => k === lang);
+  const melodyOn = useMelodyOn();
   const moreItems = [
     { key: "lesen", icon: "📰", label: "Lesen", detail: "Ein kurzer Text pro Kapitel", onClick: fromMore(() => goSection("lesen")) },
     { key: "lists", icon: "📋", label: "Wortlisten", detail: WORD_LISTS.map((l) => l.label).join(" · "), onClick: fromMore(() => setListsView({ key: null })) },
@@ -1354,6 +1356,7 @@ function App() {
     { key: "backup", icon: "💾", label: "Fortschritt sichern & App", detail: lastBackupAt ? `Zuletzt gesichert vor ${Math.floor((Date.now() - lastBackupAt) / DAY_MS)} Tagen` : "Noch nie gesichert", accent: backupDue ? "#e0833b" : undefined, onClick: fromMore(() => setShowBackup(true)) },
     { key: "ai", icon: "🤖", label: "KI-Assistent", detail: aiSettings.enabled ? "an" : "aus", accent: aiSettings.enabled ? "#5fa85f" : undefined, onClick: fromMore(() => setAiSettingsOpen(true)) },
     ...(aiInbox.length > 0 || aiSettings.enabled ? [{ key: "inbox", icon: "📥", label: "KI-Eingang", detail: `${aiInbox.length} ${aiInbox.length === 1 ? "Vorschlag" : "Vorschläge"}`, accent: aiInbox.length ? "#e0833b" : undefined, onClick: fromMore(() => setInboxOpen(true)) }] : []),
+    { key: "melody", icon: "🎵", label: `Satzmelodie: ${melodyOn ? "an" : "aus"}`, detail: "Pfeile ↘ ↗ → an Beispielsätzen", accent: melodyOn ? "#5fa85f" : undefined, onClick: () => setMelodyOn(!melodyOn) },
     { key: "lang", icon: "🌐", label: "Übersetzungssprache", detail: curLang ? `${curLang[2]} ${curLang[1]}` : lang, onClick: fromMore(() => { goSection("heute"); setLangOpen(true); }) },
     { key: "help", icon: "❓", label: "Hilfe & Übersicht", onClick: fromMore(() => setShowHelp(true)) },
   ];

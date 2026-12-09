@@ -33,3 +33,4 @@ export * from "./wiktionary";
 export * from "./chunks";
 export * from "./recordings";
 export * from "./searchHistory";
+export * from "./melody";

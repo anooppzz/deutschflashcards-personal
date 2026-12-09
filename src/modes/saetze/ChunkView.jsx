@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, useRef } from "react";
 import PropTypes from "prop-types";
-import { AudioControls } from "../../components";
+import { AudioControls, MelodyText, MelodyToggle } from "../../components";
 import { DECK_META } from "../../data";
 import {
   linesOf, VOICE_OF,
@@ -83,7 +83,7 @@ function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPl
         </div>
       )}
       {showDe ? (
-        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.marked ? <Marked text={line.marked} /> : line.de}</div>
+        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.marked ? <Marked text={line.marked} /> : <MelodyText text={line.de} />}</div>
       ) : (
         <button type="button" onClick={onReveal} style={{ ...small(), color: "#9ab0c2", fontWeight: 600 }}>👀 Deutsch zeigen</button>
       )}
@@ -198,6 +198,7 @@ function SetView({ set, onBack }) {
       <div style={{ fontSize: 13, color: "#7d8d9c", marginBottom: 12 }}>{set.en}</div>
       {set.rules && <Rules rules={set.rules} />}
       <HowTo />
+      <div style={{ marginBottom: 10 }}><MelodyToggle style={chip} /></div>
 
       {hasDialog && (
         <div role="tablist" style={{ display: "flex", gap: 6, marginBottom: 10 }}>
