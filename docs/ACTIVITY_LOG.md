@@ -224,6 +224,13 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 📌 Einheit 21: Grammatik aktiv lassen parts pinned
+- The learner asked to add the Grammatik aktiv "Verb lassen" page: it was already in (2026-12-08,
+  Kap. 66 · S. 154). Now 🏛️ Staat & Verwaltung's 📌 box also lists `lassen#drei-bedeutungen`
+  and `lassen#erlauben`, next to the Menschen A2 "Verb lassen" box.
+- 📍 Where to find it: 📖 Grammatik with 🏛️ Staat & Verwaltung selected → 📌 Zu diesem Kapitel →
+  "Das Verb lassen: drei Bedeutungen" / "Etwas erlauben" (or Grammatik → Verben → Das Verb lassen).
+
 ### 2026-12-09 – 👄 Pronunciation drills for Einheit 1 and 2
 - The learner asked for them. The photographed pages had no Aussprache box, so the sounds are
   our own choice, picked to fit the chapter words (not from the book – if the book's Arbeitsbuch
