@@ -227,6 +227,14 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 🧱 Sätze dialogues: the stressed word (Satzakzent) in every line
+- All 129 dialogue lines of the 15 🧱 Sätze sets (16 dialogues) got a hand-picked `marked` line:
+  one stressed word per sentence (the new / important word), shown in orange. The arrows in
+  `marked` come from `engine/melody.js`, so they always agree with the rules (test).
+- Display: the stress always shows; the arrows only with 🎵 Satzmelodie on. In a 👄 drill
+  (`kind: "aussprache"`) both always show, as before. Arrows in marked lines are blue like elsewhere.
+- Open (learner's choice): the 173 single 🧱 sentences; checked at 360/390px.
+
 ### 2026-12-09 – 🎵 Satzmelodie switch: automatic ↘ ↗ → on example sentences
 - The learner asked for melody arrows on all sentences, switch off by default.
 - `engine/melody.js`: arrows from punctuation – `.`/`!` → ↘; `?` → ↘ for W-questions (also

@@ -9,6 +9,7 @@ import {
 import { speak, stopSpeaking } from "../../engine/speech";
 import { useRecorder, recorderSupported } from "../exam/speakingMedia";
 import { parseHighlights } from "../grammar/richText";
+import { useMelodyOn } from "../../engine/melody";
 
 // 🧱 Sätze: ready-made sentences and dialogues per chapter (engine/chunks.js)
 // to learn as whole chunks: 🔊 listen, say along, 🙈 say it from the English,
@@ -63,15 +64,20 @@ function HowTo() {
 
 const fmt = (s) => `0:${String(s).padStart(2, "0")}`;
 
-// 👄 melody drills: `marked` is the line with ↘ ↗ → and the stressed word in **…**;
-// it is shown, the phone speaks the plain `de`
-function Marked({ text }) {
-  return parseHighlights(text).map((p, i) => (p.hl
+// `marked` is the line with ↘ ↗ → and the stressed word in **…**; it is shown,
+// the phone speaks the plain `de`. The stress always shows; the arrows only in a
+// 👄 drill (`always`) or with 🎵 Satzmelodie switched on.
+function Marked({ text, always }) {
+  const on = useMelodyOn();
+  const shown = always || on ? text : text.replace(/\s*[↘↗→]/g, "");
+  return parseHighlights(shown).map((p, i) => (p.hl
     ? <span key={i} style={{ color: "#f5a25d", textDecoration: "underline", textUnderlineOffset: 3 }}>{p.text}</span>
-    : <span key={i}>{p.text}</span>));
+    : <span key={i}>{p.text.split(/([↘↗→])/).map((t, j) => (/^[↘↗→]$/.test(t)
+      ? <span key={j} aria-hidden="true" style={{ color: "#8fb8d8", fontWeight: 700, userSelect: "none" }}>{t}</span>
+      : t))}</span>));
 }
 
-function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPlayMine, onCompare, onDelete, canRecord }) {
+function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPlayMine, onCompare, onDelete, canRecord, drill }) {
   const isMe = line.who === "B";
   const showDe = !hidden || revealed;
   const recordingHere = rec.recording && rec.lineId === line.id;
@@ -83,7 +89,7 @@ function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPl
         </div>
       )}
       {showDe ? (
-        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.marked ? <Marked text={line.marked} /> : <MelodyText text={line.de} />}</div>
+        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.marked ? <Marked text={line.marked} always={drill} /> : <MelodyText text={line.de} />}</div>
       ) : (
         <button type="button" onClick={onReveal} style={{ ...small(), color: "#9ab0c2", fontWeight: 600 }}>👀 Deutsch zeigen</button>
       )}
@@ -237,6 +243,7 @@ function SetView({ set, onBack }) {
           onCompare={() => compare(l)}
           onDelete={() => remove(l)}
           canRecord={canRecord}
+          drill={set.kind === "aussprache"}
         />
       ))}
 
@@ -319,7 +326,7 @@ LineRow.propTypes = {
   hidden: PropTypes.bool, revealed: PropTypes.bool, onReveal: PropTypes.func.isRequired, hasRec: PropTypes.bool,
   rec: PropTypes.shape({ recording: PropTypes.bool, seconds: PropTypes.number, lineId: PropTypes.string }).isRequired,
   onRecord: PropTypes.func.isRequired, onPlayMine: PropTypes.func.isRequired, onCompare: PropTypes.func.isRequired,
-  onDelete: PropTypes.func.isRequired, canRecord: PropTypes.bool,
+  onDelete: PropTypes.func.isRequired, canRecord: PropTypes.bool, drill: PropTypes.bool,
 };
 Rules.propTypes = { rules: PropTypes.arrayOf(lineShape).isRequired };
 SetView.propTypes = { set: setShape.isRequired, onBack: PropTypes.func.isRequired };
@@ -331,3 +338,4 @@ ChunkView.propTypes = {
 };
 
 export default ChunkView;
+Marked.propTypes = { text: PropTypes.string.isRequired, always: PropTypes.bool };

@@ -63,42 +63,50 @@
      {
       "who": "A",
       "de": "Guten Tag! Sie müssen dieses Formular ausfüllen und unten unterschreiben.",
-      "en": "Hello! You have to fill in this form and sign at the bottom."
+      "en": "Hello! You have to fill in this form and sign at the bottom.",
+      "marked": "Guten **Tag**! ↘ Sie müssen dieses **Formular** ausfüllen und unten **unterschreiben**. ↘"
      },
      {
       "who": "B",
       "de": "Entschuldigung, können Sie das bitte wiederholen? Ich lerne noch Deutsch.",
-      "en": "Sorry, could you repeat that, please? I'm still learning German."
+      "en": "Sorry, could you repeat that, please? I'm still learning German.",
+      "marked": "**Entschuldigung**, → können Sie das bitte **wiederholen**? ↗ Ich lerne noch **Deutsch**. ↘"
      },
      {
       "who": "A",
       "de": "Kein Problem. Bitte füllen Sie das Formular aus.",
-      "en": "No problem. Please fill in the form."
+      "en": "No problem. Please fill in the form.",
+      "marked": "Kein **Problem**. ↘ Bitte füllen Sie das Formular **aus**. ↘"
      },
      {
       "who": "B",
       "de": "Was bedeutet „ausfüllen“?",
-      "en": "What does “ausfüllen” mean?"
+      "en": "What does “ausfüllen” mean?",
+      "marked": "Was bedeutet „**ausfüllen**“? ↘"
      },
      {
       "who": "A",
       "de": "Sie schreiben Ihren Namen und Ihre Adresse hier hinein.",
-      "en": "You write your name and your address in here."
+      "en": "You write your name and your address in here.",
+      "marked": "Sie schreiben Ihren **Namen** und Ihre **Adresse** hier hinein. ↘"
      },
      {
       "who": "B",
       "de": "Ah, jetzt verstehe ich. Und wo muss ich unterschreiben?",
-      "en": "Ah, now I understand. And where do I have to sign?"
+      "en": "Ah, now I understand. And where do I have to sign?",
+      "marked": "Ah, → **jetzt** verstehe ich. ↘ Und **wo** muss ich unterschreiben? ↘"
      },
      {
       "who": "A",
       "de": "Ganz unten, hier.",
-      "en": "Right at the bottom, here."
+      "en": "Right at the bottom, here.",
+      "marked": "Ganz **unten**, → **hier**. ↘"
      },
      {
       "who": "B",
       "de": "Vielen Dank für Ihre Hilfe!",
-      "en": "Thank you very much for your help!"
+      "en": "Thank you very much for your help!",
+      "marked": "Vielen **Dank** für Ihre Hilfe! ↘"
      }
     ]
    }
@@ -168,52 +176,62 @@
      {
       "who": "A",
       "de": "Guten Tag! Was kann ich für Sie tun?",
-      "en": "Hello! What can I do for you?"
+      "en": "Hello! What can I do for you?",
+      "marked": "Guten **Tag**! ↘ Was kann ich für Sie **tun**? ↘"
      },
      {
       "who": "B",
       "de": "Guten Tag. Ich möchte dieses Paket nach Indien schicken.",
-      "en": "Hello. I'd like to send this parcel to India."
+      "en": "Hello. I'd like to send this parcel to India.",
+      "marked": "Guten **Tag**. ↘ Ich möchte dieses Paket nach **Indien** schicken. ↘"
      },
      {
       "who": "A",
       "de": "Legen Sie es bitte auf die Waage. Es wiegt vier Kilo.",
-      "en": "Please put it on the scale. It weighs four kilos."
+      "en": "Please put it on the scale. It weighs four kilos.",
+      "marked": "Legen Sie es bitte auf die **Waage**. ↘ Es wiegt **vier** Kilo. ↘"
      },
      {
       "who": "B",
       "de": "Wie viel kostet das?",
-      "en": "How much is that?"
+      "en": "How much is that?",
+      "marked": "Wie viel **kostet** das? ↘"
      },
      {
       "who": "A",
       "de": "Das kostet 45 Euro.",
-      "en": "That costs 45 euros."
+      "en": "That costs 45 euros.",
+      "marked": "Das kostet **45** Euro. ↘"
      },
      {
       "who": "B",
       "de": "Und wie lange braucht das Paket?",
-      "en": "And how long does the parcel take?"
+      "en": "And how long does the parcel take?",
+      "marked": "Und wie **lange** braucht das Paket? ↘"
      },
      {
       "who": "A",
       "de": "Ungefähr eine Woche. Bitte unterschreiben Sie hier.",
-      "en": "About a week. Please sign here."
+      "en": "About a week. Please sign here.",
+      "marked": "Ungefähr eine **Woche**. ↘ Bitte unterschreiben Sie **hier**. ↘"
      },
      {
       "who": "B",
       "de": "Hier? Gut. Kann ich mit Karte bezahlen?",
-      "en": "Here? Okay. Can I pay by card?"
+      "en": "Here? Okay. Can I pay by card?",
+      "marked": "**Hier**? ↗ **Gut**. ↘ Kann ich mit **Karte** bezahlen? ↗"
      },
      {
       "who": "A",
       "de": "Ja, natürlich. Hier ist Ihre Quittung.",
-      "en": "Yes, of course. Here is your receipt."
+      "en": "Yes, of course. Here is your receipt.",
+      "marked": "Ja, → **natürlich**. ↘ Hier ist Ihre **Quittung**. ↘"
      },
      {
       "who": "B",
       "de": "Vielen Dank. Auf Wiedersehen!",
-      "en": "Thank you very much. Goodbye!"
+      "en": "Thank you very much. Goodbye!",
+      "marked": "Vielen **Dank**. ↘ Auf **Wiedersehen**! ↘"
      }
     ]
    }
@@ -283,42 +301,50 @@
      {
       "who": "A",
       "de": "Hallo! Ist mein Paket schon angekommen?",
-      "en": "Hello! Has my parcel arrived yet?"
+      "en": "Hello! Has my parcel arrived yet?",
+      "marked": "**Hallo**! ↘ Ist mein Paket schon **angekommen**? ↗"
      },
      {
       "who": "B",
       "de": "Ja, heute Morgen! Vielen Dank für die tollen Geschenke!",
-      "en": "Yes, this morning! Thank you so much for the great presents!"
+      "en": "Yes, this morning! Thank you so much for the great presents!",
+      "marked": "Ja, → heute **Morgen**! ↘ Vielen Dank für die tollen **Geschenke**! ↘"
      },
      {
       "who": "A",
       "de": "Gern geschehen. Gefällt dir der Schal?",
-      "en": "You're welcome. Do you like the scarf?"
+      "en": "You're welcome. Do you like the scarf?",
+      "marked": "Gern **geschehen**. ↘ Gefällt dir der **Schal**? ↗"
      },
      {
       "who": "B",
       "de": "Ja, sehr! Den mag ich besonders gern.",
-      "en": "Yes, a lot! I especially like it."
+      "en": "Yes, a lot! I especially like it.",
+      "marked": "Ja, → **sehr**! ↘ Den mag ich **besonders** gern. ↘"
      },
      {
       "who": "A",
       "de": "Und die Schokolade?",
-      "en": "And the chocolate?"
+      "en": "And the chocolate?",
+      "marked": "Und die **Schokolade**? ↗"
      },
      {
       "who": "B",
       "de": "Die ist super! Schön, dass du an mich gedacht hast.",
-      "en": "It's great! How nice that you thought of me."
+      "en": "It's great! How nice that you thought of me.",
+      "marked": "Die ist **super**! ↘ **Schön**, → dass du an **mich** gedacht hast. ↘"
      },
      {
       "who": "A",
       "de": "Kommst du uns im Dezember besuchen?",
-      "en": "Are you coming to visit us in December?"
+      "en": "Are you coming to visit us in December?",
+      "marked": "Kommst du uns im **Dezember** besuchen? ↗"
      },
      {
       "who": "B",
       "de": "Ja, klar! Ich freue mich schon sehr auf euch.",
-      "en": "Yes, of course! I'm already really looking forward to seeing you."
+      "en": "Yes, of course! I'm already really looking forward to seeing you.",
+      "marked": "Ja, → **klar**! ↘ Ich freue mich schon sehr auf **euch**. ↘"
      }
     ]
    }
@@ -384,52 +410,62 @@
      {
       "who": "A",
       "de": "Guten Morgen! Was darf es sein?",
-      "en": "Good morning! What would you like?"
+      "en": "Good morning! What would you like?",
+      "marked": "Guten **Morgen**! ↘ Was darf es **sein**? ↘"
      },
      {
       "who": "B",
       "de": "Guten Morgen. Ich hätte gern ein Kilo Tomaten.",
-      "en": "Good morning. I'd like a kilo of tomatoes."
+      "en": "Good morning. I'd like a kilo of tomatoes.",
+      "marked": "Guten **Morgen**. ↘ Ich hätte gern ein Kilo **Tomaten**. ↘"
      },
      {
       "who": "A",
       "de": "Gern. Darf es noch etwas sein?",
-      "en": "Sure. Would you like anything else?"
+      "en": "Sure. Would you like anything else?",
+      "marked": "**Gern**. ↘ Darf es noch **etwas** sein? ↗"
      },
      {
       "who": "B",
       "de": "Ja, ein Pfund Bananen, bitte. Sind die Birnen frisch?",
-      "en": "Yes, a pound of bananas, please. Are the pears fresh?"
+      "en": "Yes, a pound of bananas, please. Are the pears fresh?",
+      "marked": "Ja, → ein Pfund **Bananen**, → bitte. ↘ Sind die Birnen **frisch**? ↗"
      },
      {
       "who": "A",
       "de": "Ja, die sind von heute.",
-      "en": "Yes, they're from today."
+      "en": "Yes, they're from today.",
+      "marked": "Ja, → die sind von **heute**. ↘"
      },
      {
       "who": "B",
       "de": "Dann nehme ich auch ein Kilo Birnen.",
-      "en": "Then I'll take a kilo of pears too."
+      "en": "Then I'll take a kilo of pears too.",
+      "marked": "Dann nehme ich **auch** ein Kilo Birnen. ↘"
      },
      {
       "who": "A",
       "de": "Noch etwas?",
-      "en": "Anything else?"
+      "en": "Anything else?",
+      "marked": "Noch **etwas**? ↗"
      },
      {
       "who": "B",
       "de": "Nein, danke. Das ist alles. Was macht das?",
-      "en": "No, thank you. That's all. How much is that?"
+      "en": "No, thank you. That's all. How much is that?",
+      "marked": "Nein, → **danke**. ↘ Das ist **alles**. ↘ Was **macht** das? ↘"
      },
      {
       "who": "A",
       "de": "Das macht 6,80 Euro.",
-      "en": "That's 6.80 euros."
+      "en": "That's 6.80 euros.",
+      "marked": "Das macht **6,80** Euro. ↘"
      },
      {
       "who": "B",
       "de": "Hier, bitte. Ich brauche keine Tüte.",
-      "en": "Here you are. I don't need a bag."
+      "en": "Here you are. I don't need a bag.",
+      "marked": "Hier, → **bitte**. ↘ Ich brauche **keine** Tüte. ↘"
      }
     ]
    }
@@ -495,52 +531,62 @@
      {
       "who": "A",
       "de": "Guten Abend! Was kann ich Ihnen bringen?",
-      "en": "Good evening! What can I bring you?"
+      "en": "Good evening! What can I bring you?",
+      "marked": "Guten **Abend**! ↘ Was kann ich Ihnen **bringen**? ↘"
      },
      {
       "who": "B",
       "de": "Guten Abend. Ich hätte gern das Hähnchen mit Reis.",
-      "en": "Good evening. I'd like the chicken with rice."
+      "en": "Good evening. I'd like the chicken with rice.",
+      "marked": "Guten **Abend**. ↘ Ich hätte gern das **Hähnchen** mit Reis. ↘"
      },
      {
       "who": "A",
       "de": "Und was möchten Sie trinken?",
-      "en": "And what would you like to drink?"
+      "en": "And what would you like to drink?",
+      "marked": "Und was möchten Sie **trinken**? ↘"
      },
      {
       "who": "B",
       "de": "Ein Glas Apfelsaft, bitte.",
-      "en": "A glass of apple juice, please."
+      "en": "A glass of apple juice, please.",
+      "marked": "Ein Glas **Apfelsaft**, → bitte. ↘"
      },
      {
       "who": "A",
       "de": "Gern. Ich komme gleich.",
-      "en": "Sure. I'll be right back."
+      "en": "Sure. I'll be right back.",
+      "marked": "**Gern**. ↘ Ich komme **gleich**. ↘"
      },
      {
       "who": "B",
       "de": "Entschuldigung, wir würden gern zahlen.",
-      "en": "Excuse me, we'd like to pay."
+      "en": "Excuse me, we'd like to pay.",
+      "marked": "**Entschuldigung**, → wir würden gern **zahlen**. ↘"
      },
      {
       "who": "A",
       "de": "Zusammen oder getrennt?",
-      "en": "Together or separately?"
+      "en": "Together or separately?",
+      "marked": "**Zusammen** oder **getrennt**? ↗"
      },
      {
       "who": "B",
       "de": "Getrennt, bitte. Ich zahle das Hähnchen und den Saft.",
-      "en": "Separately, please. I'm paying for the chicken and the juice."
+      "en": "Separately, please. I'm paying for the chicken and the juice.",
+      "marked": "**Getrennt**, → bitte. ↘ Ich zahle das **Hähnchen** und den **Saft**. ↘"
      },
      {
       "who": "A",
       "de": "Das macht 17,50 Euro.",
-      "en": "That's 17.50 euros."
+      "en": "That's 17.50 euros.",
+      "marked": "Das macht **17,50** Euro. ↘"
      },
      {
       "who": "B",
       "de": "Hier sind 20 Euro. Das stimmt so.",
-      "en": "Here's 20 euros. Keep the change."
+      "en": "Here's 20 euros. Keep the change.",
+      "marked": "Hier sind **20** Euro. ↘ Das stimmt **so**. ↘"
      }
     ]
    }
@@ -606,52 +652,62 @@
      {
       "who": "A",
       "de": "Guten Tag, was fehlt Ihnen denn?",
-      "en": "Hello, what's the matter?"
+      "en": "Hello, what's the matter?",
+      "marked": "Guten **Tag**, → was **fehlt** Ihnen denn? ↘"
      },
      {
       "who": "B",
       "de": "Guten Tag. Ich fühle mich nicht gut. Ich habe Kopfschmerzen und Fieber.",
-      "en": "Hello. I don't feel well. I have a headache and a fever."
+      "en": "Hello. I don't feel well. I have a headache and a fever.",
+      "marked": "Guten **Tag**. ↘ Ich fühle mich **nicht** gut. ↘ Ich habe **Kopfschmerzen** und **Fieber**. ↘"
      },
      {
       "who": "A",
       "de": "Seit wann haben Sie das?",
-      "en": "Since when have you had that?"
+      "en": "Since when have you had that?",
+      "marked": "Seit **wann** haben Sie das? ↘"
      },
      {
       "who": "B",
       "de": "Seit drei Tagen. Und ich huste viel.",
-      "en": "For three days. And I'm coughing a lot."
+      "en": "For three days. And I'm coughing a lot.",
+      "marked": "Seit **drei** Tagen. ↘ Und ich **huste** viel. ↘"
      },
      {
       "who": "A",
       "de": "Ich untersuche Sie jetzt. … Sie haben eine Grippe.",
-      "en": "I'll examine you now. … You have the flu."
+      "en": "I'll examine you now. … You have the flu.",
+      "marked": "Ich untersuche Sie **jetzt**. ↘ … Sie haben eine **Grippe**. ↘"
      },
      {
       "who": "B",
       "de": "Was soll ich machen?",
-      "en": "What should I do?"
+      "en": "What should I do?",
+      "marked": "Was soll ich **machen**? ↘"
      },
      {
       "who": "A",
       "de": "Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.",
-      "en": "Stay in bed for three days and drink lots of tea."
+      "en": "Stay in bed for three days and drink lots of tea.",
+      "marked": "Bleiben Sie drei Tage im **Bett** und trinken Sie viel **Tee**. ↘"
      },
      {
       "who": "B",
       "de": "Ich brauche eine Krankmeldung für meinen Arbeitgeber.",
-      "en": "I need a sick note for my employer."
+      "en": "I need a sick note for my employer.",
+      "marked": "Ich brauche eine **Krankmeldung** für meinen Arbeitgeber. ↘"
      },
      {
       "who": "A",
       "de": "Kein Problem. Gute Besserung!",
-      "en": "No problem. Get well soon!"
+      "en": "No problem. Get well soon!",
+      "marked": "Kein **Problem**. ↘ Gute **Besserung**! ↘"
      },
      {
       "who": "B",
       "de": "Danke schön. Auf Wiedersehen!",
-      "en": "Thank you. Goodbye!"
+      "en": "Thank you. Goodbye!",
+      "marked": "**Danke** schön. ↘ Auf **Wiedersehen**! ↘"
      }
     ]
    }
@@ -717,52 +773,62 @@
      {
       "who": "A",
       "de": "Meier, guten Tag.",
-      "en": "Meier speaking, hello."
+      "en": "Meier speaking, hello.",
+      "marked": "**Meier**, → guten **Tag**. ↘"
      },
      {
       "who": "B",
       "de": "Guten Tag, Herr Meier. Ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
-      "en": "Hello, Mr Meier. I'm calling about the advert. Is the flat still available?"
+      "en": "Hello, Mr Meier. I'm calling about the advert. Is the flat still available?",
+      "marked": "Guten Tag, → Herr **Meier**. ↘ Ich rufe wegen der **Anzeige** an. ↘ Ist die Wohnung noch **frei**? ↗"
      },
      {
       "who": "A",
       "de": "Ja, sie ist noch frei.",
-      "en": "Yes, it's still available."
+      "en": "Yes, it's still available.",
+      "marked": "Ja, → sie ist **noch** frei. ↘"
      },
      {
       "who": "B",
       "de": "Wie hoch ist die Miete?",
-      "en": "How much is the rent?"
+      "en": "How much is the rent?",
+      "marked": "Wie hoch ist die **Miete**? ↘"
      },
      {
       "who": "A",
       "de": "650 Euro warm, also mit Nebenkosten.",
-      "en": "650 euros including heating, so with utility costs."
+      "en": "650 euros including heating, so with utility costs.",
+      "marked": "650 Euro **warm**, → also mit **Nebenkosten**. ↘"
      },
      {
       "who": "B",
       "de": "In welchem Stock liegt die Wohnung?",
-      "en": "Which floor is the flat on?"
+      "en": "Which floor is the flat on?",
+      "marked": "In welchem **Stock** liegt die Wohnung? ↘"
      },
      {
       "who": "A",
       "de": "Im dritten Stock. Es gibt leider keinen Aufzug.",
-      "en": "On the third floor. Unfortunately there's no lift."
+      "en": "On the third floor. Unfortunately there's no lift.",
+      "marked": "Im **dritten** Stock. ↘ Es gibt leider keinen **Aufzug**. ↘"
      },
      {
       "who": "B",
       "de": "Das ist kein Problem. Kann ich die Wohnung besichtigen?",
-      "en": "That's no problem. Can I view the flat?"
+      "en": "That's no problem. Can I view the flat?",
+      "marked": "Das ist **kein** Problem. ↘ Kann ich die Wohnung **besichtigen**? ↗"
      },
      {
       "who": "A",
       "de": "Ja, am Samstag um elf Uhr?",
-      "en": "Yes, on Saturday at eleven?"
+      "en": "Yes, on Saturday at eleven?",
+      "marked": "Ja, → am **Samstag** um **elf** Uhr? ↗"
      },
      {
       "who": "B",
       "de": "Das passt gut. Bis Samstag!",
-      "en": "That suits me well. See you on Saturday!"
+      "en": "That suits me well. See you on Saturday!",
+      "marked": "Das passt **gut**. ↘ Bis **Samstag**! ↘"
      }
     ]
    }
@@ -828,47 +894,56 @@
      {
       "who": "A",
       "de": "Firma Weber, Schulz am Apparat.",
-      "en": "Weber company, Schulz speaking."
+      "en": "Weber company, Schulz speaking.",
+      "marked": "Firma **Weber**, → **Schulz** am Apparat. ↘"
      },
      {
       "who": "B",
       "de": "Guten Morgen, Frau Schulz. Hier ist Ravi. Ich bin heute leider krank.",
-      "en": "Good morning, Ms Schulz. This is Ravi. Unfortunately I'm ill today."
+      "en": "Good morning, Ms Schulz. This is Ravi. Unfortunately I'm ill today.",
+      "marked": "Guten Morgen, → Frau **Schulz**. ↘ Hier ist **Ravi**. ↘ Ich bin heute leider **krank**. ↘"
      },
      {
       "who": "A",
       "de": "Oh, das tut mir leid. Was haben Sie denn?",
-      "en": "Oh, I'm sorry. What's wrong?"
+      "en": "Oh, I'm sorry. What's wrong?",
+      "marked": "Oh, → das tut mir **leid**. ↘ Was **haben** Sie denn? ↘"
      },
      {
       "who": "B",
       "de": "Ich habe Fieber. Ich gehe heute Vormittag zum Arzt.",
-      "en": "I have a fever. I'm going to the doctor this morning."
+      "en": "I have a fever. I'm going to the doctor this morning.",
+      "marked": "Ich habe **Fieber**. ↘ Ich gehe heute Vormittag zum **Arzt**. ↘"
      },
      {
       "who": "A",
       "de": "Gut. Bringen Sie bitte eine Krankmeldung.",
-      "en": "Fine. Please bring a sick note."
+      "en": "Fine. Please bring a sick note.",
+      "marked": "**Gut**. ↘ Bringen Sie bitte eine **Krankmeldung**. ↘"
      },
      {
       "who": "B",
       "de": "Ja, natürlich. Die Reparatur für Herrn Braun ist leider noch nicht fertig.",
-      "en": "Yes, of course. Unfortunately the repair for Mr Braun isn't finished yet."
+      "en": "Yes, of course. Unfortunately the repair for Mr Braun isn't finished yet.",
+      "marked": "Ja, → **natürlich**. ↘ Die Reparatur für Herrn Braun ist leider noch nicht **fertig**. ↘"
      },
      {
       "who": "A",
       "de": "Kein Problem, das macht heute Tim.",
-      "en": "No problem, Tim will do it today."
+      "en": "No problem, Tim will do it today.",
+      "marked": "Kein **Problem**, → das macht heute **Tim**. ↘"
      },
      {
       "who": "B",
       "de": "Danke. Ich melde mich morgen wieder.",
-      "en": "Thanks. I'll get back in touch tomorrow."
+      "en": "Thanks. I'll get back in touch tomorrow.",
+      "marked": "**Danke**. ↘ Ich melde mich **morgen** wieder. ↘"
      },
      {
       "who": "A",
       "de": "Gute Besserung!",
-      "en": "Get well soon!"
+      "en": "Get well soon!",
+      "marked": "Gute **Besserung**! ↘"
      }
     ]
    }
@@ -938,42 +1013,50 @@
      {
       "who": "A",
       "de": "Was siehst du am liebsten im Fernsehen?",
-      "en": "What do you like watching most on TV?"
+      "en": "What do you like watching most on TV?",
+      "marked": "Was siehst du am **liebsten** im Fernsehen? ↘"
      },
      {
       "who": "B",
       "de": "Am liebsten sehe ich Krimis. Meine Lieblingssendung ist der Tatort.",
-      "en": "I like crime dramas best. My favourite programme is the Tatort."
+      "en": "I like crime dramas best. My favourite programme is the Tatort.",
+      "marked": "Am liebsten sehe ich **Krimis**. ↘ Meine Lieblingssendung ist der **Tatort**. ↘"
      },
      {
       "who": "A",
       "de": "Guckst du allein oder mit anderen?",
-      "en": "Do you watch alone or with others?"
+      "en": "Do you watch alone or with others?",
+      "marked": "Guckst du **allein** oder mit **anderen**? ↗"
      },
      {
       "who": "B",
       "de": "Meistens treffe ich mich am Sonntag mit Freunden. Wir gucken bei Tom.",
-      "en": "Mostly I meet up with friends on Sunday. We watch at Tom's."
+      "en": "Mostly I meet up with friends on Sunday. We watch at Tom's.",
+      "marked": "Meistens treffe ich mich am Sonntag mit **Freunden**. ↘ Wir gucken bei **Tom**. ↘"
      },
      {
       "who": "A",
       "de": "Und wenn du am Sonntag keine Zeit hast?",
-      "en": "And if you have no time on Sunday?"
+      "en": "And if you have no time on Sunday?",
+      "marked": "Und wenn du am Sonntag **keine** Zeit hast? ↗"
      },
      {
       "who": "B",
       "de": "Dann gucke ich den Krimi später in der Mediathek.",
-      "en": "Then I watch the crime drama later on the catch-up service."
+      "en": "Then I watch the crime drama later on the catch-up service.",
+      "marked": "Dann gucke ich den Krimi später in der **Mediathek**. ↘"
      },
      {
       "who": "A",
       "de": "Kannst du mir eine gute Serie empfehlen?",
-      "en": "Can you recommend a good series to me?"
+      "en": "Can you recommend a good series to me?",
+      "marked": "Kannst du mir eine gute **Serie** empfehlen? ↗"
      },
      {
       "who": "B",
       "de": "Klar! Ich schicke dir morgen den Link.",
-      "en": "Sure! I'll send you the link tomorrow."
+      "en": "Sure! I'll send you the link tomorrow.",
+      "marked": "**Klar**! ↘ Ich schicke dir morgen den **Link**. ↘"
      }
     ]
    }
@@ -1043,37 +1126,44 @@
      {
       "who": "A",
       "de": "Guten Abend! Kann ich Ihnen helfen?",
-      "en": "Good evening! Can I help you?"
+      "en": "Good evening! Can I help you?",
+      "marked": "Guten **Abend**! ↘ Kann ich Ihnen **helfen**? ↗"
      },
      {
       "who": "B",
       "de": "Guten Abend! Haben Sie noch ein Einzelzimmer frei?",
-      "en": "Good evening! Do you still have a single room available?"
+      "en": "Good evening! Do you still have a single room available?",
+      "marked": "Guten **Abend**! ↘ Haben Sie noch ein **Einzelzimmer** frei? ↗"
      },
      {
       "who": "A",
       "de": "Ja, für wie viele Nächte?",
-      "en": "Yes, for how many nights?"
+      "en": "Yes, for how many nights?",
+      "marked": "Ja, → für wie viele **Nächte**? ↘"
      },
      {
       "who": "B",
       "de": "Für zwei Nächte. Was kostet das?",
-      "en": "For two nights. How much is it?"
+      "en": "For two nights. How much is it?",
+      "marked": "Für **zwei** Nächte. ↘ Was **kostet** das? ↘"
      },
      {
       "who": "A",
       "de": "89 Euro pro Nacht, mit Frühstück.",
-      "en": "89 euros per night, with breakfast."
+      "en": "89 euros per night, with breakfast.",
+      "marked": "89 Euro pro **Nacht**, → mit **Frühstück**. ↘"
      },
      {
       "who": "B",
       "de": "Gut, ich nehme es. Wo ist der Frühstücksraum?",
-      "en": "Good, I'll take it. Where is the breakfast room?"
+      "en": "Good, I'll take it. Where is the breakfast room?",
+      "marked": "Gut, → ich **nehme** es. ↘ Wo ist der **Frühstücksraum**? ↘"
      },
      {
       "who": "A",
       "de": "Gegenüber der Rezeption. Hier ist Ihr Schlüssel. Einen schönen Aufenthalt!",
-      "en": "Opposite reception. Here's your key. Enjoy your stay!"
+      "en": "Opposite reception. Here's your key. Enjoy your stay!",
+      "marked": "Gegenüber der **Rezeption**. ↘ Hier ist Ihr **Schlüssel**. ↘ Einen schönen **Aufenthalt**! ↘"
      }
     ]
    }
@@ -1143,37 +1233,44 @@
      {
       "who": "A",
       "de": "Guten Tag, kann ich Ihnen helfen?",
-      "en": "Hello, can I help you?"
+      "en": "Hello, can I help you?",
+      "marked": "Guten **Tag**, → kann ich Ihnen **helfen**? ↗"
      },
      {
       "who": "B",
       "de": "Ja, ich möchte gern wissen, wann das Schwimmbad geöffnet hat.",
-      "en": "Yes, I'd like to know when the swimming pool is open."
+      "en": "Yes, I'd like to know when the swimming pool is open.",
+      "marked": "Ja, → ich möchte gern wissen, → wann das Schwimmbad **geöffnet** hat. ↘"
      },
      {
       "who": "A",
       "de": "Das Schwimmbad hat von Montag bis Freitag von 7 bis 22 Uhr geöffnet und am Wochenende von 8 bis 20 Uhr.",
-      "en": "The pool is open Monday to Friday from 7 am to 10 pm and at the weekend from 8 am to 8 pm."
+      "en": "The pool is open Monday to Friday from 7 am to 10 pm and at the weekend from 8 am to 8 pm.",
+      "marked": "Das Schwimmbad hat von Montag bis **Freitag** von 7 bis 22 Uhr geöffnet und am **Wochenende** von 8 bis 20 Uhr. ↘"
      },
      {
       "who": "B",
       "de": "Sehr gut, vielen Dank. Und können Sie mir sagen, wo das Schwimmbad ist?",
-      "en": "Very good, thank you. And can you tell me where the pool is?"
+      "en": "Very good, thank you. And can you tell me where the pool is?",
+      "marked": "Sehr **gut**, → vielen **Dank**. ↘ Und können Sie mir sagen, → **wo** das Schwimmbad ist? ↗"
      },
      {
       "who": "A",
       "de": "Gehen Sie am Frühstücksraum vorbei und dann durch die Glastür. Nehmen Sie dort die Treppe nach unten.",
-      "en": "Go past the breakfast room and then through the glass door. Take the stairs down there."
+      "en": "Go past the breakfast room and then through the glass door. Take the stairs down there.",
+      "marked": "Gehen Sie am Frühstücksraum **vorbei** und dann durch die **Glastür**. ↘ Nehmen Sie dort die Treppe nach **unten**. ↘"
      },
      {
       "who": "B",
       "de": "Vielen Dank!",
-      "en": "Thank you very much!"
+      "en": "Thank you very much!",
+      "marked": "Vielen **Dank**! ↘"
      },
      {
       "who": "A",
       "de": "Gern. Ich wünsche Ihnen viel Spaß!",
-      "en": "You're welcome. Have fun!"
+      "en": "You're welcome. Have fun!",
+      "marked": "**Gern**. ↘ Ich wünsche Ihnen viel **Spaß**! ↘"
      }
     ]
    },
@@ -1184,42 +1281,50 @@
      {
       "who": "A",
       "de": "Guten Tag, kann ich Ihnen helfen?",
-      "en": "Hello, can I help you?"
+      "en": "Hello, can I help you?",
+      "marked": "Guten **Tag**, → kann ich Ihnen **helfen**? ↗"
      },
      {
       "who": "B",
       "de": "Ja, ich möchte ein Zimmer buchen. Haben Sie noch ein Zimmer frei?",
-      "en": "Yes, I'd like to book a room. Do you still have a room available?"
+      "en": "Yes, I'd like to book a room. Do you still have a room available?",
+      "marked": "Ja, → ich möchte ein Zimmer **buchen**. ↘ Haben Sie noch ein Zimmer **frei**? ↗"
      },
      {
       "who": "A",
       "de": "Darf ich fragen, wie lange Sie bleiben möchten? Möchten Sie ein Einzel- oder ein Doppelzimmer?",
-      "en": "May I ask how long you'd like to stay? Would you like a single or a double room?"
+      "en": "May I ask how long you'd like to stay? Would you like a single or a double room?",
+      "marked": "Darf ich fragen, → wie **lange** Sie bleiben möchten? ↗ Möchten Sie ein **Einzel**- oder ein **Doppelzimmer**? ↗"
      },
      {
       "who": "B",
       "de": "Ich brauche ein Einzelzimmer für zwei Nächte.",
-      "en": "I need a single room for two nights."
+      "en": "I need a single room for two nights.",
+      "marked": "Ich brauche ein **Einzelzimmer** für **zwei** Nächte. ↘"
      },
      {
       "who": "A",
       "de": "Wir haben noch ein Einzelzimmer mit Frühstück. Möchten Sie es buchen?",
-      "en": "We still have a single room with breakfast. Would you like to book it?"
+      "en": "We still have a single room with breakfast. Would you like to book it?",
+      "marked": "Wir haben noch ein Einzelzimmer mit **Frühstück**. ↘ Möchten Sie es **buchen**? ↗"
      },
      {
       "who": "B",
       "de": "Ja, gern.",
-      "en": "Yes, please."
+      "en": "Yes, please.",
+      "marked": "Ja, → **gern**. ↘"
      },
      {
       "who": "A",
       "de": "Hier ist Ihr Schlüssel. Ich wünsche Ihnen einen angenehmen Aufenthalt.",
-      "en": "Here is your key. I wish you a pleasant stay."
+      "en": "Here is your key. I wish you a pleasant stay.",
+      "marked": "Hier ist Ihr **Schlüssel**. ↘ Ich wünsche Ihnen einen angenehmen **Aufenthalt**. ↘"
      },
      {
       "who": "B",
       "de": "Vielen Dank.",
-      "en": "Thank you very much."
+      "en": "Thank you very much.",
+      "marked": "Vielen **Dank**. ↘"
      }
     ]
    }
@@ -1289,32 +1394,38 @@
      {
       "who": "A",
       "de": "Wo warst du im Urlaub?",
-      "en": "Where were you on holiday?"
+      "en": "Where were you on holiday?",
+      "marked": "Wo warst du im **Urlaub**? ↘"
      },
      {
       "who": "B",
       "de": "Ich war zwei Wochen auf einer Insel in Griechenland.",
-      "en": "I was on an island in Greece for two weeks."
+      "en": "I was on an island in Greece for two weeks.",
+      "marked": "Ich war zwei Wochen auf einer Insel in **Griechenland**. ↘"
      },
      {
       "who": "A",
       "de": "Toll! Wie bist du auf die Insel gekommen?",
-      "en": "Great! How did you get to the island?"
+      "en": "Great! How did you get to the island?",
+      "marked": "**Toll**! ↘ Wie bist du auf die Insel **gekommen**? ↘"
      },
      {
       "who": "B",
       "de": "Mit der Fähre. Aber auf dem Weg zum Hafen hatten wir eine Panne.",
-      "en": "By ferry. But on the way to the port we broke down."
+      "en": "By ferry. But on the way to the port we broke down.",
+      "marked": "Mit der **Fähre**. ↘ Aber auf dem Weg zum Hafen hatten wir eine **Panne**. ↘"
      },
      {
       "who": "A",
       "de": "So ein Pech! Das war sicher ärgerlich.",
-      "en": "What bad luck! That must have been annoying."
+      "en": "What bad luck! That must have been annoying.",
+      "marked": "So ein **Pech**! ↘ Das war sicher **ärgerlich**. ↘"
      },
      {
       "who": "B",
       "de": "Ja, aber ein Bauer hat uns geholfen. Und dann war es wunderschön.",
-      "en": "Yes, but a farmer helped us. And then it was wonderful."
+      "en": "Yes, but a farmer helped us. And then it was wonderful.",
+      "marked": "Ja, → aber ein **Bauer** hat uns geholfen. ↘ Und dann war es **wunderschön**. ↘"
      }
     ]
    }
@@ -1384,32 +1495,38 @@
      {
       "who": "A",
       "de": "Wie ist das Wetter heute bei dir?",
-      "en": "What's the weather like at your place today?"
+      "en": "What's the weather like at your place today?",
+      "marked": "Wie ist das Wetter heute bei **dir**? ↘"
      },
      {
       "who": "B",
       "de": "Es ist kalt und windig, und es regnet.",
-      "en": "It's cold and windy, and it's raining."
+      "en": "It's cold and windy, and it's raining.",
+      "marked": "Es ist **kalt** und **windig**, → und es **regnet**. ↘"
      },
      {
       "who": "A",
       "de": "Ist das Wetter typisch für die Jahreszeit?",
-      "en": "Is the weather typical for the time of year?"
+      "en": "Is the weather typical for the time of year?",
+      "marked": "Ist das Wetter **typisch** für die Jahreszeit? ↗"
      },
      {
       "who": "B",
       "de": "Nein, im November ist es sonst wärmer als heute.",
-      "en": "No, in November it's usually warmer than today."
+      "en": "No, in November it's usually warmer than today.",
+      "marked": "**Nein**, → im November ist es sonst **wärmer** als heute. ↘"
      },
      {
       "who": "A",
       "de": "Worauf freust du dich dann?",
-      "en": "What are you looking forward to, then?"
+      "en": "What are you looking forward to, then?",
+      "marked": "**Worauf** freust du dich dann? ↘"
      },
      {
       "who": "B",
       "de": "Ich freue mich auf den Sommer. Dann ist es heiß und trocken.",
-      "en": "I'm looking forward to the summer. Then it's hot and dry."
+      "en": "I'm looking forward to the summer. Then it's hot and dry.",
+      "marked": "Ich freue mich auf den **Sommer**. ↘ Dann ist es **heiß** und **trocken**. ↘"
      }
     ]
    }
@@ -1475,32 +1592,38 @@
      {
       "who": "A",
       "de": "Wie lange lernst du schon Deutsch?",
-      "en": "How long have you been learning German?"
+      "en": "How long have you been learning German?",
+      "marked": "Wie **lange** lernst du schon Deutsch? ↘"
      },
      {
       "who": "B",
       "de": "Seit einem Jahr. Als ich angekommen bin, konnte ich nur „Hallo“ sagen.",
-      "en": "For a year. When I arrived, I could only say “hello”."
+      "en": "For a year. When I arrived, I could only say “hello”.",
+      "marked": "Seit einem **Jahr**. ↘ Als ich **angekommen** bin, → konnte ich nur „**Hallo**“ sagen. ↘"
      },
      {
       "who": "A",
       "de": "Und wie lernst du am liebsten?",
-      "en": "And how do you like to learn best?"
+      "en": "And how do you like to learn best?",
+      "marked": "Und wie lernst du am **liebsten**? ↘"
      },
      {
       "who": "B",
       "de": "Ich schaue Filme an und schreibe neue Wörter auf.",
-      "en": "I watch films and write new words down."
+      "en": "I watch films and write new words down.",
+      "marked": "Ich schaue **Filme** an und schreibe neue **Wörter** auf. ↘"
      },
      {
       "who": "A",
       "de": "Hast du noch einen Tipp für mich?",
-      "en": "Do you have another tip for me?"
+      "en": "Do you have another tip for me?",
+      "marked": "Hast du noch einen **Tipp** für mich? ↗"
      },
      {
       "who": "B",
       "de": "Sprich so oft wie möglich, auch wenn du Fehler machst.",
-      "en": "Speak as often as possible, even if you make mistakes."
+      "en": "Speak as often as possible, even if you make mistakes.",
+      "marked": "Sprich so **oft** wie möglich, → auch wenn du **Fehler** machst. ↘"
      }
     ]
    }
@@ -1566,32 +1689,38 @@
      {
       "who": "A",
       "de": "Am Freitag gibt es einen Poetry Slam. Kommst du mit?",
-      "en": "There's a poetry slam on Friday. Are you coming?"
+      "en": "There's a poetry slam on Friday. Are you coming?",
+      "marked": "Am Freitag gibt es einen Poetry **Slam**. ↘ Kommst du **mit**? ↗"
      },
      {
       "who": "B",
       "de": "Also, ich weiß nicht. Ist das nicht langweilig?",
-      "en": "Well, I don't know. Isn't that boring?"
+      "en": "Well, I don't know. Isn't that boring?",
+      "marked": "Also, → ich weiß **nicht**. ↘ Ist das nicht **langweilig**? ↗"
      },
      {
       "who": "A",
       "de": "Nein, das Publikum stimmt am Ende ab. Das ist lustig.",
-      "en": "No, the audience votes at the end. It's fun."
+      "en": "No, the audience votes at the end. It's fun.",
+      "marked": "Nein, → das **Publikum** stimmt am Ende ab. ↘ Das ist **lustig**. ↘"
      },
      {
       "who": "B",
       "de": "Und wie viel kostet der Eintritt?",
-      "en": "And how much is admission?"
+      "en": "And how much is admission?",
+      "marked": "Und wie viel kostet der **Eintritt**? ↘"
      },
      {
       "who": "A",
       "de": "Nichts, er ist kostenlos. Probier es doch einmal!",
-      "en": "Nothing, it's free. Just give it a try!"
+      "en": "Nothing, it's free. Just give it a try!",
+      "marked": "**Nichts**, → er ist **kostenlos**. ↘ Probier es doch **einmal**! ↘"
      },
      {
       "who": "B",
       "de": "Na gut, du hast mich überzeugt. Wann ist der Beginn?",
-      "en": "All right, you've convinced me. What time does it start?"
+      "en": "All right, you've convinced me. What time does it start?",
+      "marked": "Na **gut**, → du hast mich **überzeugt**. ↘ Wann ist der **Beginn**? ↘"
      }
     ]
    }
