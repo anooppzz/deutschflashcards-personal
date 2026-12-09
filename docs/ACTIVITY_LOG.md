@@ -43,7 +43,7 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   `grammarTopics`, 🧱 Sätze and 👄 drills wait for the learner's photos of the grammar pages.
 
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
-  in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (drills exist for L13–20; L20 = Satzmelodie),
+  in. Still open: 👄 pronunciation drills for L21–24 (drills exist for L13–20; L20 = Satzmelodie; 🧱 Sätze sets for L20–24 done 2026-12-09),
   if the learner wants them.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
@@ -226,6 +226,20 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-09 – 🧱 Sätze sets for Lektion 20–24
+- Five new sets (own sentences from each chapter's words, ~12 sentences + one dialogue, every line
+  with a hand-picked stressed word in `marked`):
+  `buecher-presse` 📚 "Über Bücher sprechen" (dialogue: In der Buchhandlung) ·
+  `staat-verwaltung` 🪪 "Ausweis, Karten und Polizei" (Bei der Polizei) ·
+  `mobilitaet` 🚲 "Online anmelden und unterwegs" (Carsharing) ·
+  `schule-beruf` 🏫 "Schule, Ausbildung und Bewerbung" (Pläne nach dem Kurs) ·
+  `ausland` ✈️ "Im Ausland arbeiten" (Am Flughafen).
+- 🔍 Fehler-Check, three false alarms on the new sentences fixed (tests added): n-Deklination
+  (für meinen Neffen / den Polizisten = singular), Perfekt with a second infinitive (Ich habe die
+  Karte sperren lassen – lassen/müssen/können … stay infinitives), and an unknown participle at the
+  end of a clause (… in unsere Wohnung eingebrochen) is no longer guessed as Wo? → Dativ.
+- Still open from the L20–24 follow-ups: 👄 pronunciation drills for L21–24.
 
 ### 2026-12-09 – 🧱 Sätze single sentences: the stressed word too
 - The 173 single sentences of the 15 🧱 Sätze sets got a hand-picked `marked` line (one stressed
