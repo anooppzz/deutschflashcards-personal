@@ -2770,6 +2770,148 @@
   ]
  },
  {
+  "key": "aussprache-1",
+  "deck": "kindheit",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: lange und kurze Vokale",
+  "en": "Pronunciation: long and short vowels",
+  "rules": [
+   {
+    "de": "Vor zwei Konsonanten (auch doppelt) ist der Vokal meistens kurz: Puppe, Witz, Onkel.",
+    "en": "Before two consonants (also a double one) the vowel is usually short: Puppe, Witz, Onkel."
+   },
+   {
+    "de": "Vokal + h, ein doppelter Vokal und ie sind lang: Sohn, Zoo, Spiel.",
+    "en": "Vowel + h, a double vowel and ie are long: Sohn, Zoo, Spiel."
+   },
+   {
+    "de": "Vor nur einem Konsonanten ist der Vokal oft lang: Opa, Oma, Vater.",
+    "en": "Before just one consonant the vowel is often long: Opa, Oma, Vater."
+   },
+   {
+    "de": "Lang oder kurz kann die Bedeutung ändern: der Staat – die Stadt.",
+    "en": "Long or short can change the meaning: der Staat (state) – die Stadt (town)."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Opa – Onkel.",
+    "en": "grandpa – uncle (long o – short o)"
+   },
+   {
+    "de": "Vater – Tante.",
+    "en": "father – aunt (long a – short a)"
+   },
+   {
+    "de": "Spiel – Witz.",
+    "en": "game – joke (long i – short i)"
+   },
+   {
+    "de": "Sohn – Sonne.",
+    "en": "son – sun (long o – short o)"
+   },
+   {
+    "de": "Der Staat – die Stadt.",
+    "en": "the state – the town (long a – short a)"
+   },
+   {
+    "de": "Schwiegersohn – Schwiegertochter.",
+    "en": "son-in-law – daughter-in-law (long o – short o)"
+   },
+   {
+    "de": "Mein Onkel erzählt immer Witze.",
+    "en": "My uncle always tells jokes."
+   },
+   {
+    "de": "Meine Oma hatte viele Puppen.",
+    "en": "My grandma had lots of dolls."
+   },
+   {
+    "de": "Als Kind bin ich gern geklettert.",
+    "en": "As a child I liked climbing."
+   },
+   {
+    "de": "Unsere Mannschaft hat das Spiel gewonnen.",
+    "en": "Our team won the game."
+   },
+   {
+    "de": "Mein Sohn schläft heute bei seiner Tante.",
+    "en": "My son is sleeping at his aunt's tonight."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-2",
+  "deck": "einrichtung",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: st und sp",
+  "en": "Pronunciation: st and sp",
+  "rules": [
+   {
+    "de": "Am Wortanfang spricht man st wie „scht“ und sp wie „schp“: stellen, Spiegel.",
+    "en": "At the start of a word st sounds like \"sht\" and sp like \"shp\": stellen, Spiegel."
+   },
+   {
+    "de": "Auch am Anfang von einem Wortteil: verstecken, aufstehen.",
+    "en": "Also at the start of a word part: verstecken, aufstehen."
+   },
+   {
+    "de": "In der Mitte oder am Ende hört man s-t: Fenster, zuerst, du stellst.",
+    "en": "In the middle or at the end you hear s-t: Fenster, zuerst, du stellst."
+   },
+   {
+    "de": "Achtung: nicht wie Englisch „stop“ – Stuhl beginnt mit „sch“.",
+    "en": "Careful: not like English \"stop\" – Stuhl starts with \"sh\"."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Stuhl – Stühle – stellen.",
+    "en": "chair – chairs – to put (upright)"
+   },
+   {
+    "de": "stehen – Spiegel – spielen.",
+    "en": "to stand – mirror – to play"
+   },
+   {
+    "de": "Fenster – Kasten – zuerst.",
+    "en": "window – box – first (s-t, no \"sch\")"
+   },
+   {
+    "de": "verstecken – aufstehen.",
+    "en": "to hide – to get up"
+   },
+   {
+    "de": "Du stellst. Er steht.",
+    "en": "You put. He stands."
+   },
+   {
+    "de": "Stell den Stuhl an den Schreibtisch.",
+    "en": "Put the chair at the desk."
+   },
+   {
+    "de": "Die Stühle stehen am Fenster.",
+    "en": "The chairs are by the window."
+   },
+   {
+    "de": "Der Spiegel hängt neben der Tür.",
+    "en": "The mirror is hanging next to the door."
+   },
+   {
+    "de": "Er hat das Spielzeug im Schrank versteckt.",
+    "en": "He hid the toys in the cupboard."
+   },
+   {
+    "de": "Zuerst stellst du das Regal an die Wand.",
+    "en": "First you put the shelf against the wall."
+   }
+  ],
+  "dialogues": []
+ },
+ {
   "key": "aussprache-13",
   "deck": "sprachen-lernen",
   "icon": "👄",
@@ -3446,62 +3588,66 @@
   "deck": "mobilitaet",
   "icon": "👄",
   "kind": "aussprache",
-  "title": "Aussprache: st und sp",
-  "en": "Pronunciation: st and sp",
+  "title": "Aussprache: das r",
+  "en": "Pronunciation: the German r",
   "rules": [
    {
-    "de": "st und sp am Wortanfang klingen wie „scht“ und „schp“: Straße, Sport.",
-    "en": "At the start of a word, st and sp sound like „scht“ and „schp“."
+    "de": "Am Silbenanfang ist r hinten im Hals, fast wie ein leises Gurgeln: Rad, Reise, fahren.",
+    "en": "At the start of a syllable, r is made at the back of the throat, like a soft gargle."
    },
    {
-    "de": "Auch am Anfang einer Silbe im Wort: be-stätigen, Buch-stabe, ver-stehen.",
-    "en": "Also at the start of a syllable inside a word."
+    "de": "Nach einem Vokal am Silbenende klingt r fast wie ein kurzes a: Fahrer, Uhr, vor.",
+    "en": "After a vowel at the end of a syllable, r sounds almost like a short a."
    },
    {
-    "de": "Sonst klingt st wie im Englischen: Fenster, erst, Post.",
-    "en": "Elsewhere st sounds as in English."
+    "de": "-er am Wortende klingt wie ein offenes a: Fahrer, Roller, oder.",
+    "en": "-er at the end of a word sounds like an open „a“."
+   },
+   {
+    "de": "Achtung: Kein englisches r mit der Zunge oben!",
+    "en": "Watch out: no English r with the tongue curled up!"
    }
   ],
   "sentences": [
    {
-    "de": "Die Steuer.",
-    "en": "The tax."
+    "de": "Das Rad.",
+    "en": "The bike."
    },
    {
-    "de": "Der Buchstabe.",
-    "en": "The letter."
+    "de": "Die Reise.",
+    "en": "The journey."
    },
    {
-    "de": "Die Straße.",
-    "en": "The street."
+    "de": "Der Fahrer.",
+    "en": "The driver."
    },
    {
-    "de": "Der Stadtplan.",
-    "en": "The city map."
+    "de": "Der Roller.",
+    "en": "The scooter."
    },
    {
-    "de": "Das Fenster.",
-    "en": "The window."
+    "de": "Die Uhr.",
+    "en": "The clock."
    },
    {
-    "de": "Die Post.",
-    "en": "The post office."
+    "de": "Fahrrad oder Roller?",
+    "en": "Bike or scooter?"
    },
    {
-    "de": "Bitte bestätigen Sie Ihre Daten.",
-    "en": "Please confirm your details."
+    "de": "Der Fahrer wartet vor der Tür.",
+    "en": "The driver is waiting outside the door."
    },
    {
-    "de": "Das Passwort braucht einen großen Buchstaben.",
-    "en": "The password needs a capital letter."
+    "de": "Morgen fahre ich mit dem Rad zur Arbeit.",
+    "en": "Tomorrow I'm cycling to work."
    },
    {
-    "de": "Ich fahre mit dem Fahrrad zum Sport.",
-    "en": "I cycle to sport."
+    "de": "Der Zug fährt um vier Uhr ab.",
+    "en": "The train leaves at four o'clock."
    },
    {
-    "de": "Am Fenster steht ein Stuhl.",
-    "en": "There's a chair by the window."
+    "de": "Wir reisen im Frühling nach Rom.",
+    "en": "We're travelling to Rome in spring."
    }
   ],
   "dialogues": []

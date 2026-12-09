@@ -39,9 +39,6 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **Einheit 1–2 follow-ups (2026-12-09):** grammar, 📌 links and 🧱 Sätze are in (see the log).
-  Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none).
-
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
 
@@ -225,10 +222,34 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ### 2026-12-09 – 👄 Pronunciation drills for Lektion 21–24
 - New 🧱 Sätze sets `aussprache-21` … `aussprache-24` (own words and sentences, rules in de/en):
-  z = ts (Staat & Verwaltung) · st/sp = scht/schp (Mobilität) · ü und ö (Schule & Beruf) ·
+  z = ts (Staat & Verwaltung) · das r (Mobilität – not st/sp, the Einheit 2 drill has that) · ü und ö (Schule & Beruf) ·
   ich-Laut / ach-Laut (Arbeiten im Ausland). The sounds were chosen by the agent (common problems
   for English speakers, fitting each chapter's words) – the Arbeitsbuch Aussprache pages of
   L21–24 were not available; swap them if the learner sends those pages.
+
+| Drill | Where to find it |
+|---|---|
+| z klingt wie ts | 🃏 Lernen → 🧱 Sätze (L21 · 🪪 Staat & Verwaltung) → 👄 Aussprache: z klingt wie ts |
+| das r | 🃏 Lernen → 🧱 Sätze (L22 · 🚲 Mobilität) → 👄 Aussprache: das r |
+| ü und ö | 🃏 Lernen → 🧱 Sätze (L23 · 🏫 Schule & Beruf) → 👄 Aussprache: ü und ö |
+| ich-Laut und ach-Laut | 🃏 Lernen → 🧱 Sätze (L24 · ✈️ Ausland) → 👄 Aussprache: ich-Laut und ach-Laut |
+
+### 2026-12-09 – 👄 Pronunciation drills for Einheit 1 and 2
+- The learner asked for them. The photographed pages had no Aussprache box, so the sounds are
+  our own choice, picked to fit the chapter words (not from the book – if the book's Arbeitsbuch
+  trains other sounds for Einheit 1–2, swap them):
+  - `aussprache-1` (🧸 Familie & Kindheit) **lange und kurze Vokale**: Opa – Onkel, Vater – Tante,
+    Spiel – Witz, Staat – Stadt, + 5 sentences with the chapter's words.
+  - `aussprache-2` (🪑 Einrichtung & Umzug) **st und sp** ("scht"/"schp" at the start of a word or
+    word part, s-t in the middle/end): Stuhl, stellen, Spiegel, verstecken, Fenster, + 5 sentences.
+- No `marked` lines (word drills, like L13–19). Fehler-Check false alarm on "Du stellst – er steht."
+  (read as one clause) avoided by writing "Du stellst. Er steht."
+- Checked at 360/390px.
+
+| Drill | In the app |
+|---|---|
+| Lange und kurze Vokale | 🃏 Lernen → 🧱 Sätze (chapter L1 · 🧸 Familie & Kindheit) → 👄 Aussprache: lange und kurze Vokale |
+| st und sp | 🃏 Lernen → 🧱 Sätze (chapter L2 · 🪑 Einrichtung & Umzug) → 👄 Aussprache: st und sp |
 
 ### 2026-12-09 – Einheit 1 + 2 grammar boxes (Menschen A2 S. 12, 14, 16, 18)
 - From the learner's 4 photos (Einheit 1: S. 12 + 14, Einheit 2: S. 16 + 18). Compared with the
