@@ -4251,5 +4251,285 @@
     ]
    }
   ]
+ },
+ {
+  "key": "aussprache-21",
+  "deck": "staat-verwaltung",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: z klingt wie ts",
+  "en": "Pronunciation: z sounds like ts",
+  "rules": [
+   {
+    "de": "Das deutsche z klingt immer wie ts: Zeit, Polizei, Zeuge.",
+    "en": "German z always sounds like ts – never like English z."
+   },
+   {
+    "de": "tz, ts und ds klingen auch wie ts: Platz, nachts, abends.",
+    "en": "tz, ts and ds also sound like ts."
+   },
+   {
+    "de": "-tion klingt wie „tsjon“: Information, Organisation.",
+    "en": "-tion sounds like „tsjon“."
+   },
+   {
+    "de": "Achtung: s am Wortanfang vor einem Vokal klingt wie englisches z: Sonne, sieben.",
+    "en": "Watch out: s before a vowel at the start sounds like English z – English z = German s!"
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Polizei.",
+    "en": "The police."
+   },
+   {
+    "de": "Der Zeuge.",
+    "en": "The witness."
+   },
+   {
+    "de": "Die Zahl.",
+    "en": "The number."
+   },
+   {
+    "de": "Der Platz.",
+    "en": "The square."
+   },
+   {
+    "de": "Die Organisation.",
+    "en": "The organisation."
+   },
+   {
+    "de": "Rufen Sie bitte die Polizei!",
+    "en": "Please call the police!"
+   },
+   {
+    "de": "Der Zeuge hat den Täter gesehen.",
+    "en": "The witness saw the offender."
+   },
+   {
+    "de": "Zahlen Sie bar oder mit Karte?",
+    "en": "Are you paying in cash or by card?"
+   },
+   {
+    "de": "Um zehn Uhr kommt die Polizistin zurück.",
+    "en": "The police officer is coming back at ten."
+   },
+   {
+    "de": "Sieben Zeugen sitzen im Saal.",
+    "en": "Seven witnesses are sitting in the hall."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-22",
+  "deck": "mobilitaet",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: das r",
+  "en": "Pronunciation: the German r",
+  "rules": [
+   {
+    "de": "Am Silbenanfang ist r hinten im Hals, fast wie ein leises Gurgeln: Rad, Reise, fahren.",
+    "en": "At the start of a syllable, r is made at the back of the throat, like a soft gargle."
+   },
+   {
+    "de": "Nach einem Vokal am Silbenende klingt r fast wie ein kurzes a: Fahrer, Uhr, vor.",
+    "en": "After a vowel at the end of a syllable, r sounds almost like a short a."
+   },
+   {
+    "de": "-er am Wortende klingt wie ein offenes a: Fahrer, Roller, oder.",
+    "en": "-er at the end of a word sounds like an open „a“."
+   },
+   {
+    "de": "Achtung: Kein englisches r mit der Zunge oben!",
+    "en": "Watch out: no English r with the tongue curled up!"
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Das Rad.",
+    "en": "The bike."
+   },
+   {
+    "de": "Die Reise.",
+    "en": "The journey."
+   },
+   {
+    "de": "Der Fahrer.",
+    "en": "The driver."
+   },
+   {
+    "de": "Der Roller.",
+    "en": "The scooter."
+   },
+   {
+    "de": "Die Uhr.",
+    "en": "The clock."
+   },
+   {
+    "de": "Fahrrad oder Roller?",
+    "en": "Bike or scooter?"
+   },
+   {
+    "de": "Der Fahrer wartet vor der Tür.",
+    "en": "The driver is waiting outside the door."
+   },
+   {
+    "de": "Morgen fahre ich mit dem Rad zur Arbeit.",
+    "en": "Tomorrow I'm cycling to work."
+   },
+   {
+    "de": "Der Zug fährt um vier Uhr ab.",
+    "en": "The train leaves at four o'clock."
+   },
+   {
+    "de": "Wir reisen im Frühling nach Rom.",
+    "en": "We're travelling to Rome in spring."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-23",
+  "deck": "schule-beruf",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: ü und ö",
+  "en": "Pronunciation: ü and ö",
+  "rules": [
+   {
+    "de": "ü: Sag „i“ und mach die Lippen rund wie bei „u“: Prüfung, mündlich.",
+    "en": "ü: say „i“ and round your lips as for „u“."
+   },
+   {
+    "de": "ö: Sag „e“ und mach die Lippen rund wie bei „o“: stören, Hörbuch.",
+    "en": "ö: say „e“ and round your lips as for „o“."
+   },
+   {
+    "de": "y in Wörtern aus dem Griechischen klingt meist wie ü: Gymnasium, typisch.",
+    "en": "y in words from Greek usually sounds like ü."
+   },
+   {
+    "de": "Achtung: Der Umlaut ändert die Bedeutung: schon – schön, Mutter – Mütter.",
+    "en": "Watch out: the umlaut changes the meaning: schon (already) – schön (beautiful)."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Prüfung.",
+    "en": "The exam."
+   },
+   {
+    "de": "Mündlich und schriftlich.",
+    "en": "Oral and written."
+   },
+   {
+    "de": "Die Kündigung.",
+    "en": "The notice."
+   },
+   {
+    "de": "Das Gymnasium.",
+    "en": "The grammar school."
+   },
+   {
+    "de": "Das Hörbuch.",
+    "en": "The audiobook."
+   },
+   {
+    "de": "Das ist schon schön.",
+    "en": "That's really nice."
+   },
+   {
+    "de": "Die mündliche Prüfung war schwer.",
+    "en": "The oral exam was hard."
+   },
+   {
+    "de": "Mein Sohn geht aufs Gymnasium.",
+    "en": "My son goes to grammar school."
+   },
+   {
+    "de": "Entschuldigung, störe ich?",
+    "en": "Sorry, am I disturbing you?"
+   },
+   {
+    "de": "Meine Kollegin hat gestern gekündigt.",
+    "en": "My colleague quit yesterday."
+   },
+   {
+    "de": "Ich höre im Bus gern Hörbücher.",
+    "en": "I like listening to audiobooks on the bus."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-24",
+  "deck": "ausland",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: ich-Laut und ach-Laut",
+  "en": "Pronunciation: the two ch sounds",
+  "rules": [
+   {
+    "de": "Nach a, o, u und au ist ch hinten im Hals: acht, Woche, Buch, auch.",
+    "en": "After a, o, u and au, ch is made at the back of the throat, like Scottish „loch“."
+   },
+   {
+    "de": "Sonst ist ch vorne und weich: ich, ähnlich, Milch, München.",
+    "en": "Everywhere else ch is soft and at the front – like the h in „huge“, whispered."
+   },
+   {
+    "de": "-ig am Ende klingt wie -ich: gültig, wichtig (im Süden auch -ik).",
+    "en": "-ig at the end sounds like -ich (in the south also -ik)."
+   },
+   {
+    "de": "Achtung: ch ist nie k und nie tsch.",
+    "en": "Watch out: ch is never k and never the ch of „church“."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Ich möchte.",
+    "en": "I would like."
+   },
+   {
+    "de": "Die Nacht.",
+    "en": "The night."
+   },
+   {
+    "de": "Das Buch.",
+    "en": "The book."
+   },
+   {
+    "de": "Acht Wochen.",
+    "en": "Eight weeks."
+   },
+   {
+    "de": "Der Pass ist noch gültig.",
+    "en": "The passport is still valid."
+   },
+   {
+    "de": "Das Leben dort ist ähnlich.",
+    "en": "Life there is similar."
+   },
+   {
+    "de": "Das ist wirklich wichtig.",
+    "en": "That's really important."
+   },
+   {
+    "de": "Ich möchte acht Wochen im Ausland arbeiten.",
+    "en": "I'd like to work abroad for eight weeks."
+   },
+   {
+    "de": "Am Wochenende suche ich ein Buch über Kanada.",
+    "en": "At the weekend I'm looking for a book about Canada."
+   },
+   {
+    "de": "Nach der Nacht im Flugzeug bin ich auch müde.",
+    "en": "After the night on the plane I'm tired too."
+   }
+  ],
+  "dialogues": []
  }
 ]
