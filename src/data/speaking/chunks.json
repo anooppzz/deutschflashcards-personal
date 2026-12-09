@@ -8,51 +8,63 @@
   "sentences": [
    {
     "de": "Wie bitte?",
-    "en": "Sorry? / Pardon?"
+    "en": "Sorry? / Pardon?",
+    "marked": "Wie **bitte**? ↗"
    },
    {
     "de": "Können Sie das bitte wiederholen?",
-    "en": "Could you repeat that, please?"
+    "en": "Could you repeat that, please?",
+    "marked": "Können Sie das bitte **wiederholen**? ↗"
    },
    {
     "de": "Sprechen Sie bitte etwas langsamer.",
-    "en": "Please speak a little more slowly."
+    "en": "Please speak a little more slowly.",
+    "marked": "Sprechen Sie bitte etwas **langsamer**. ↘"
    },
    {
     "de": "Das habe ich nicht verstanden.",
-    "en": "I didn't understand that."
+    "en": "I didn't understand that.",
+    "marked": "Das habe ich **nicht** verstanden. ↘"
    },
    {
     "de": "Was bedeutet das Wort „Absender“?",
-    "en": "What does the word “Absender” mean?"
+    "en": "What does the word “Absender” mean?",
+    "marked": "Was bedeutet das Wort „**Absender**“? ↘"
    },
    {
     "de": "Wie sagt man „receipt“ auf Deutsch?",
-    "en": "How do you say “receipt” in German?"
+    "en": "How do you say “receipt” in German?",
+    "marked": "Wie sagt man „**receipt**“ auf Deutsch? ↘"
    },
    {
     "de": "Können Sie das bitte aufschreiben?",
-    "en": "Could you write that down, please?"
+    "en": "Could you write that down, please?",
+    "marked": "Können Sie das bitte **aufschreiben**? ↗"
    },
    {
     "de": "Moment, ich überlege kurz.",
-    "en": "One moment, let me think."
+    "en": "One moment, let me think.",
+    "marked": "**Moment**, → ich **überlege** kurz. ↘"
    },
    {
     "de": "Ich lerne noch Deutsch.",
-    "en": "I'm still learning German."
+    "en": "I'm still learning German.",
+    "marked": "Ich lerne noch **Deutsch**. ↘"
    },
    {
     "de": "Entschuldigung, wo ist hier die Toilette?",
-    "en": "Excuse me, where is the toilet here?"
+    "en": "Excuse me, where is the toilet here?",
+    "marked": "**Entschuldigung**, → wo ist hier die **Toilette**? ↘"
    },
    {
     "de": "Ich hätte gern einen Termin.",
-    "en": "I'd like an appointment."
+    "en": "I'd like an appointment.",
+    "marked": "Ich hätte gern einen **Termin**. ↘"
    },
    {
     "de": "Vielen Dank für Ihre Hilfe!",
-    "en": "Thank you very much for your help!"
+    "en": "Thank you very much for your help!",
+    "marked": "Vielen **Dank** für Ihre Hilfe! ↘"
    }
   ],
   "dialogues": [
@@ -121,51 +133,63 @@
   "sentences": [
    {
     "de": "Ich möchte dieses Paket nach Indien schicken.",
-    "en": "I'd like to send this parcel to India."
+    "en": "I'd like to send this parcel to India.",
+    "marked": "Ich möchte dieses Paket nach **Indien** schicken. ↘"
    },
    {
     "de": "Ist das ein Päckchen oder ein Paket?",
-    "en": "Is that a small parcel or a parcel?"
+    "en": "Is that a small parcel or a parcel?",
+    "marked": "Ist das ein **Päckchen** oder ein **Paket**? ↗"
    },
    {
     "de": "Wie viel kostet ein Brief nach Österreich?",
-    "en": "How much does a letter to Austria cost?"
+    "en": "How much does a letter to Austria cost?",
+    "marked": "Wie viel kostet ein Brief nach **Österreich**? ↘"
    },
    {
     "de": "Wie lange braucht das Paket?",
-    "en": "How long does the parcel take?"
+    "en": "How long does the parcel take?",
+    "marked": "Wie **lange** braucht das Paket? ↘"
    },
    {
     "de": "Wo muss ich unterschreiben?",
-    "en": "Where do I have to sign?"
+    "en": "Where do I have to sign?",
+    "marked": "Wo muss ich **unterschreiben**? ↘"
    },
    {
     "de": "Ich habe den Absender vergessen.",
-    "en": "I forgot the sender's address."
+    "en": "I forgot the sender's address.",
+    "marked": "Ich habe den **Absender** vergessen. ↘"
    },
    {
     "de": "Der Empfänger war nicht zu Hause.",
-    "en": "The recipient wasn't at home."
+    "en": "The recipient wasn't at home.",
+    "marked": "Der Empfänger war **nicht** zu Hause. ↘"
    },
    {
     "de": "Ich möchte ein Paket abholen.",
-    "en": "I'd like to pick up a parcel."
+    "en": "I'd like to pick up a parcel.",
+    "marked": "Ich möchte ein Paket **abholen**. ↘"
    },
    {
     "de": "Hier ist mein Ausweis.",
-    "en": "Here is my ID."
+    "en": "Here is my ID.",
+    "marked": "Hier ist mein **Ausweis**. ↘"
    },
    {
     "de": "Wo ist der nächste Briefkasten?",
-    "en": "Where is the nearest postbox?"
+    "en": "Where is the nearest postbox?",
+    "marked": "Wo ist der nächste **Briefkasten**? ↘"
    },
    {
     "de": "Ich muss das Geschenk noch einpacken.",
-    "en": "I still have to wrap the present."
+    "en": "I still have to wrap the present.",
+    "marked": "Ich muss das Geschenk noch **einpacken**. ↘"
    },
    {
     "de": "Haben Sie auch Briefmarken?",
-    "en": "Do you also have stamps?"
+    "en": "Do you also have stamps?",
+    "marked": "Haben Sie auch **Briefmarken**? ↗"
    }
   ],
   "dialogues": [
@@ -246,51 +270,63 @@
   "sentences": [
    {
     "de": "Vielen Dank für deine tollen Geschenke!",
-    "en": "Thank you so much for your great presents!"
+    "en": "Thank you so much for your great presents!",
+    "marked": "Vielen Dank für deine tollen **Geschenke**! ↘"
    },
    {
     "de": "Schön, dass du an mich gedacht hast.",
-    "en": "How nice that you thought of me."
+    "en": "How nice that you thought of me.",
+    "marked": "**Schön**, → dass du an **mich** gedacht hast. ↘"
    },
    {
     "de": "Das Buch hat mich sehr gefreut.",
-    "en": "I was really pleased with the book."
+    "en": "I was really pleased with the book.",
+    "marked": "Das **Buch** hat mich sehr gefreut. ↘"
    },
    {
     "de": "Die Blumen haben mich sehr gefreut.",
-    "en": "I was really pleased with the flowers."
+    "en": "I was really pleased with the flowers.",
+    "marked": "Die **Blumen** haben mich sehr gefreut. ↘"
    },
    {
     "de": "Ich liebe Schokolade!",
-    "en": "I love chocolate!"
+    "en": "I love chocolate!",
+    "marked": "Ich liebe **Schokolade**! ↘"
    },
    {
     "de": "Den Schal mag ich besonders gern.",
-    "en": "I especially like the scarf."
+    "en": "I especially like the scarf.",
+    "marked": "Den Schal mag ich **besonders** gern. ↘"
    },
    {
     "de": "Die Tasse ist super!",
-    "en": "The mug is great!"
+    "en": "The mug is great!",
+    "marked": "Die Tasse ist **super**! ↘"
    },
    {
     "de": "Das ist eine tolle Idee.",
-    "en": "That's a great idea."
+    "en": "That's a great idea.",
+    "marked": "Das ist eine **tolle** Idee. ↘"
    },
    {
     "de": "Ich bin sehr froh, dass du kommst.",
-    "en": "I'm very glad that you're coming."
+    "en": "I'm very glad that you're coming.",
+    "marked": "Ich bin sehr **froh**, → dass du **kommst**. ↘"
    },
    {
     "de": "Ich freue mich sehr auf deinen Besuch.",
-    "en": "I'm really looking forward to your visit."
+    "en": "I'm really looking forward to your visit.",
+    "marked": "Ich freue mich sehr auf deinen **Besuch**. ↘"
    },
    {
     "de": "Ich habe mich sehr über dein Paket gefreut.",
-    "en": "I was really happy about your parcel."
+    "en": "I was really happy about your parcel.",
+    "marked": "Ich habe mich sehr über dein **Paket** gefreut. ↘"
    },
    {
     "de": "Das ist aber lieb von dir!",
-    "en": "That's really sweet of you!"
+    "en": "That's really sweet of you!",
+    "marked": "Das ist aber **lieb** von dir! ↘"
    }
   ],
   "dialogues": [
@@ -359,47 +395,58 @@
   "sentences": [
    {
     "de": "Ich hätte gern ein Kilo Tomaten.",
-    "en": "I'd like a kilo of tomatoes."
+    "en": "I'd like a kilo of tomatoes.",
+    "marked": "Ich hätte gern ein Kilo **Tomaten**. ↘"
    },
    {
     "de": "Haben Sie auch fettarme Milch?",
-    "en": "Do you also have low-fat milk?"
+    "en": "Do you also have low-fat milk?",
+    "marked": "Haben Sie auch **fettarme** Milch? ↗"
    },
    {
     "de": "Wo finde ich das Mehl?",
-    "en": "Where can I find the flour?"
+    "en": "Where can I find the flour?",
+    "marked": "Wo finde ich das **Mehl**? ↘"
    },
    {
     "de": "Ich brauche noch eine Packung Reis.",
-    "en": "I still need a packet of rice."
+    "en": "I still need a packet of rice.",
+    "marked": "Ich brauche noch eine Packung **Reis**. ↘"
    },
    {
     "de": "Was kostet ein Liter Saft?",
-    "en": "How much is a litre of juice?"
+    "en": "How much is a litre of juice?",
+    "marked": "Was kostet ein Liter **Saft**? ↘"
    },
    {
     "de": "Ist das Gemüse frisch?",
-    "en": "Are the vegetables fresh?"
+    "en": "Are the vegetables fresh?",
+    "marked": "Ist das Gemüse **frisch**? ↗"
    },
    {
     "de": "Ich nehme zwei Dosen Bohnen.",
-    "en": "I'll take two tins of beans."
+    "en": "I'll take two tins of beans.",
+    "marked": "Ich nehme zwei Dosen **Bohnen**. ↘"
    },
    {
     "de": "Darf es noch etwas sein?",
-    "en": "Would you like anything else?"
+    "en": "Would you like anything else?",
+    "marked": "Darf es noch **etwas** sein? ↗"
    },
    {
     "de": "Nein, danke. Das ist alles.",
-    "en": "No, thank you. That's all."
+    "en": "No, thank you. That's all.",
+    "marked": "Nein, → **danke**. ↘ Das ist **alles**. ↘"
    },
    {
     "de": "Ich brauche keine Tüte.",
-    "en": "I don't need a bag."
+    "en": "I don't need a bag.",
+    "marked": "Ich brauche **keine** Tüte. ↘"
    },
    {
     "de": "Ich habe meinen Einkaufszettel vergessen.",
-    "en": "I forgot my shopping list."
+    "en": "I forgot my shopping list.",
+    "marked": "Ich habe meinen **Einkaufszettel** vergessen. ↘"
    }
   ],
   "dialogues": [
@@ -480,47 +527,58 @@
   "sentences": [
    {
     "de": "Ich habe einen Tisch für zwei Personen reserviert.",
-    "en": "I've reserved a table for two people."
+    "en": "I've reserved a table for two people.",
+    "marked": "Ich habe einen Tisch für **zwei** Personen reserviert. ↘"
    },
    {
     "de": "Können wir bitte die Speisekarte haben?",
-    "en": "Could we have the menu, please?"
+    "en": "Could we have the menu, please?",
+    "marked": "Können wir bitte die **Speisekarte** haben? ↗"
    },
    {
     "de": "Wir würden gern bestellen.",
-    "en": "We'd like to order."
+    "en": "We'd like to order.",
+    "marked": "Wir würden gern **bestellen**. ↘"
    },
    {
     "de": "Ich hätte gern das Schnitzel mit Pommes frites.",
-    "en": "I'd like the schnitzel with chips."
+    "en": "I'd like the schnitzel with chips.",
+    "marked": "Ich hätte gern das **Schnitzel** mit Pommes frites. ↘"
    },
    {
     "de": "Bringen Sie mir bitte ein Glas Wasser.",
-    "en": "Please bring me a glass of water."
+    "en": "Please bring me a glass of water.",
+    "marked": "Bringen Sie mir bitte ein Glas **Wasser**. ↘"
    },
    {
     "de": "Könnte ich bitte ein anderes Messer bekommen?",
-    "en": "Could I get another knife, please?"
+    "en": "Could I get another knife, please?",
+    "marked": "Könnte ich bitte ein **anderes** Messer bekommen? ↗"
    },
    {
     "de": "Die Suppe ist leider versalzen.",
-    "en": "Unfortunately the soup is too salty."
+    "en": "Unfortunately the soup is too salty.",
+    "marked": "Die Suppe ist leider **versalzen**. ↘"
    },
    {
     "de": "Wir würden gern zahlen.",
-    "en": "We'd like to pay."
+    "en": "We'd like to pay.",
+    "marked": "Wir würden gern **zahlen**. ↘"
    },
    {
     "de": "Zusammen, bitte.",
-    "en": "Together, please."
+    "en": "Together, please.",
+    "marked": "**Zusammen**, → bitte. ↘"
    },
    {
     "de": "Das stimmt so.",
-    "en": "Keep the change."
+    "en": "Keep the change.",
+    "marked": "Das stimmt **so**. ↘"
    },
    {
     "de": "Es hat sehr gut geschmeckt.",
-    "en": "It was very tasty."
+    "en": "It was very tasty.",
+    "marked": "Es hat sehr **gut** geschmeckt. ↘"
    }
   ],
   "dialogues": [
@@ -601,47 +659,58 @@
   "sentences": [
    {
     "de": "Ich möchte einen Termin beim Arzt machen.",
-    "en": "I'd like to make an appointment with the doctor."
+    "en": "I'd like to make an appointment with the doctor.",
+    "marked": "Ich möchte einen **Termin** beim Arzt machen. ↘"
    },
    {
     "de": "Ich fühle mich nicht gut.",
-    "en": "I don't feel well."
+    "en": "I don't feel well.",
+    "marked": "Ich fühle mich **nicht** gut. ↘"
    },
    {
     "de": "Ich habe seit drei Tagen Fieber.",
-    "en": "I've had a fever for three days."
+    "en": "I've had a fever for three days.",
+    "marked": "Ich habe seit drei Tagen **Fieber**. ↘"
    },
    {
     "de": "Mir tut der Kopf weh.",
-    "en": "My head hurts."
+    "en": "My head hurts.",
+    "marked": "Mir tut der **Kopf** weh. ↘"
    },
    {
     "de": "Ich bin stark erkältet.",
-    "en": "I have a bad cold."
+    "en": "I have a bad cold.",
+    "marked": "Ich bin stark **erkältet**. ↘"
    },
    {
     "de": "Ich habe Bauchschmerzen.",
-    "en": "I have a stomach ache."
+    "en": "I have a stomach ache.",
+    "marked": "Ich habe **Bauchschmerzen**. ↘"
    },
    {
     "de": "Ich bin gestern hingefallen.",
-    "en": "I fell over yesterday."
+    "en": "I fell over yesterday.",
+    "marked": "Ich bin gestern **hingefallen**. ↘"
    },
    {
     "de": "Muss ich ins Krankenhaus?",
-    "en": "Do I have to go to hospital?"
+    "en": "Do I have to go to hospital?",
+    "marked": "Muss ich ins **Krankenhaus**? ↗"
    },
    {
     "de": "Wie oft muss ich die Tabletten nehmen?",
-    "en": "How often do I have to take the tablets?"
+    "en": "How often do I have to take the tablets?",
+    "marked": "Wie **oft** muss ich die Tabletten nehmen? ↘"
    },
    {
     "de": "Ich brauche eine Krankmeldung für meinen Arbeitgeber.",
-    "en": "I need a sick note for my employer."
+    "en": "I need a sick note for my employer.",
+    "marked": "Ich brauche eine **Krankmeldung** für meinen Arbeitgeber. ↘"
    },
    {
     "de": "Wann ist die Sprechstunde?",
-    "en": "When are the surgery hours?"
+    "en": "When are the surgery hours?",
+    "marked": "Wann ist die **Sprechstunde**? ↘"
    }
   ],
   "dialogues": [
@@ -722,47 +791,58 @@
   "sentences": [
    {
     "de": "Ich suche eine Wohnung mit zwei Zimmern.",
-    "en": "I'm looking for a flat with two rooms."
+    "en": "I'm looking for a flat with two rooms.",
+    "marked": "Ich suche eine Wohnung mit **zwei** Zimmern. ↘"
    },
    {
     "de": "Ist die Wohnung noch frei?",
-    "en": "Is the flat still available?"
+    "en": "Is the flat still available?",
+    "marked": "Ist die Wohnung noch **frei**? ↗"
    },
    {
     "de": "Wie hoch ist die Miete?",
-    "en": "How much is the rent?"
+    "en": "How much is the rent?",
+    "marked": "Wie hoch ist die **Miete**? ↘"
    },
    {
     "de": "Sind die Nebenkosten in der Miete dabei?",
-    "en": "Are the utility costs included in the rent?"
+    "en": "Are the utility costs included in the rent?",
+    "marked": "Sind die **Nebenkosten** in der Miete dabei? ↗"
    },
    {
     "de": "In welchem Stock liegt die Wohnung?",
-    "en": "Which floor is the flat on?"
+    "en": "Which floor is the flat on?",
+    "marked": "In welchem **Stock** liegt die Wohnung? ↘"
    },
    {
     "de": "Gibt es einen Balkon?",
-    "en": "Is there a balcony?"
+    "en": "Is there a balcony?",
+    "marked": "Gibt es einen **Balkon**? ↗"
    },
    {
     "de": "Ist die Wohnung möbliert?",
-    "en": "Is the flat furnished?"
+    "en": "Is the flat furnished?",
+    "marked": "Ist die Wohnung **möbliert**? ↗"
    },
    {
     "de": "Kann ich die Wohnung besichtigen?",
-    "en": "Can I view the flat?"
+    "en": "Can I view the flat?",
+    "marked": "Kann ich die Wohnung **besichtigen**? ↗"
    },
    {
     "de": "Wann kann ich einziehen?",
-    "en": "When can I move in?"
+    "en": "When can I move in?",
+    "marked": "Wann kann ich **einziehen**? ↘"
    },
    {
     "de": "Die Heizung in der Küche funktioniert nicht.",
-    "en": "The heating in the kitchen isn't working."
+    "en": "The heating in the kitchen isn't working.",
+    "marked": "Die **Heizung** in der Küche funktioniert nicht. ↘"
    },
    {
     "de": "Wo kommt der Müll hin?",
-    "en": "Where does the rubbish go?"
+    "en": "Where does the rubbish go?",
+    "marked": "Wo kommt der **Müll** hin? ↘"
    }
   ],
   "dialogues": [
@@ -843,47 +923,58 @@
   "sentences": [
    {
     "de": "Ich arbeite seit zwei Jahren in diesem Betrieb.",
-    "en": "I've worked at this company for two years."
+    "en": "I've worked at this company for two years.",
+    "marked": "Ich arbeite seit **zwei** Jahren in diesem Betrieb. ↘"
    },
    {
     "de": "Ich bin als Mechatroniker angestellt.",
-    "en": "I'm employed as a mechatronics technician."
+    "en": "I'm employed as a mechatronics technician.",
+    "marked": "Ich bin als **Mechatroniker** angestellt. ↘"
    },
    {
     "de": "Können Sie mir das bitte noch einmal erklären?",
-    "en": "Could you explain that to me again, please?"
+    "en": "Could you explain that to me again, please?",
+    "marked": "Können Sie mir das bitte noch einmal **erklären**? ↗"
    },
    {
     "de": "Ich bin heute leider krank.",
-    "en": "Unfortunately I'm ill today."
+    "en": "Unfortunately I'm ill today.",
+    "marked": "Ich bin heute leider **krank**. ↘"
    },
    {
     "de": "Ich komme heute etwas später.",
-    "en": "I'll be a bit late today."
+    "en": "I'll be a bit late today.",
+    "marked": "Ich komme heute etwas **später**. ↘"
    },
    {
     "de": "Wann ist die Besprechung?",
-    "en": "When is the meeting?"
+    "en": "When is the meeting?",
+    "marked": "Wann ist die **Besprechung**? ↘"
    },
    {
     "de": "Die Maschine ist kaputt.",
-    "en": "The machine is broken."
+    "en": "The machine is broken.",
+    "marked": "Die Maschine ist **kaputt**. ↘"
    },
    {
     "de": "Das ist dringend.",
-    "en": "That's urgent."
+    "en": "That's urgent.",
+    "marked": "Das ist **dringend**. ↘"
    },
    {
     "de": "Ich möchte nächste Woche Urlaub nehmen.",
-    "en": "I'd like to take holiday next week."
+    "en": "I'd like to take holiday next week.",
+    "marked": "Ich möchte nächste Woche **Urlaub** nehmen. ↘"
    },
    {
     "de": "Kann ich heute früher gehen?",
-    "en": "Can I leave earlier today?"
+    "en": "Can I leave earlier today?",
+    "marked": "Kann ich heute **früher** gehen? ↗"
    },
    {
     "de": "Ich arbeite gern im Team.",
-    "en": "I like working in a team."
+    "en": "I like working in a team.",
+    "marked": "Ich arbeite gern im **Team**. ↘"
    }
   ],
   "dialogues": [
@@ -958,51 +1049,63 @@
   "sentences": [
    {
     "de": "Ich sehe am liebsten Krimis.",
-    "en": "I like watching crime dramas best."
+    "en": "I like watching crime dramas best.",
+    "marked": "Ich sehe am liebsten **Krimis**. ↘"
    },
    {
     "de": "Ich sehe meistens Serien im Internet.",
-    "en": "I mostly watch series online."
+    "en": "I mostly watch series online.",
+    "marked": "Ich sehe meistens Serien im **Internet**. ↘"
    },
    {
     "de": "Am Sonntag treffe ich mich mit meinen Freunden.",
-    "en": "On Sundays I meet up with my friends."
+    "en": "On Sundays I meet up with my friends.",
+    "marked": "Am Sonntag treffe ich mich mit meinen **Freunden**. ↘"
    },
    {
     "de": "Wir treffen uns bei Anna oder im Café.",
-    "en": "We meet at Anna's or in the café."
+    "en": "We meet at Anna's or in the café.",
+    "marked": "Wir treffen uns bei **Anna** oder im **Café**. ↘"
    },
    {
     "de": "Manchmal gucke ich allein zu Hause, aber meistens zusammen mit meiner Familie.",
-    "en": "Sometimes I watch alone at home, but mostly together with my family."
+    "en": "Sometimes I watch alone at home, but mostly together with my family.",
+    "marked": "Manchmal gucke ich **allein** zu Hause, → aber meistens zusammen mit meiner **Familie**. ↘"
    },
    {
     "de": "Ich sehe oft Nachrichten, aber ich habe keine feste Gewohnheit.",
-    "en": "I often watch the news, but I don't have a fixed habit."
+    "en": "I often watch the news, but I don't have a fixed habit.",
+    "marked": "Ich sehe oft **Nachrichten**, → aber ich habe **keine** feste Gewohnheit. ↘"
    },
    {
     "de": "Wenn ich am Abend keine Zeit habe, gucke ich die Sendung später in der Mediathek.",
-    "en": "When I have no time in the evening, I watch the programme later on the catch-up service."
+    "en": "When I have no time in the evening, I watch the programme later on the catch-up service.",
+    "marked": "Wenn ich am Abend keine **Zeit** habe, → gucke ich die Sendung später in der **Mediathek**. ↘"
    },
    {
     "de": "Dazu gibt's immer Chips und etwas zu trinken.",
-    "en": "There are always crisps and something to drink with it."
+    "en": "There are always crisps and something to drink with it.",
+    "marked": "Dazu gibt's immer **Chips** und etwas zu **trinken**. ↘"
    },
    {
     "de": "Dann kochen wir zusammen und anschließend sehen wir den Film.",
-    "en": "Then we cook together and afterwards we watch the film."
+    "en": "Then we cook together and afterwards we watch the film.",
+    "marked": "Dann **kochen** wir zusammen und anschließend sehen wir den **Film**. ↘"
    },
    {
     "de": "Danach sprechen wir noch über die Folge.",
-    "en": "After that we talk about the episode."
+    "en": "After that we talk about the episode.",
+    "marked": "Danach sprechen wir noch über die **Folge**. ↘"
    },
    {
     "de": "Meine Lieblingssendung ist der Tatort.",
-    "en": "My favourite programme is the Tatort."
+    "en": "My favourite programme is the Tatort.",
+    "marked": "Meine Lieblingssendung ist der **Tatort**. ↘"
    },
    {
     "de": "Ich habe keine Lieblingssendung.",
-    "en": "I don't have a favourite programme."
+    "en": "I don't have a favourite programme.",
+    "marked": "Ich habe **keine** Lieblingssendung. ↘"
    }
   ],
   "dialogues": [
@@ -1071,51 +1174,63 @@
   "sentences": [
    {
     "de": "Ich habe ein Zimmer reserviert.",
-    "en": "I've booked a room."
+    "en": "I've booked a room.",
+    "marked": "Ich habe ein Zimmer **reserviert**. ↘"
    },
    {
     "de": "Haben Sie noch ein Doppelzimmer frei?",
-    "en": "Do you still have a double room available?"
+    "en": "Do you still have a double room available?",
+    "marked": "Haben Sie noch ein **Doppelzimmer** frei? ↗"
    },
    {
     "de": "Ich hätte gern ein Einzelzimmer für zwei Nächte.",
-    "en": "I'd like a single room for two nights."
+    "en": "I'd like a single room for two nights.",
+    "marked": "Ich hätte gern ein **Einzelzimmer** für zwei Nächte. ↘"
    },
    {
     "de": "Wie viel kostet das Zimmer pro Nacht?",
-    "en": "How much is the room per night?"
+    "en": "How much is the room per night?",
+    "marked": "Wie viel **kostet** das Zimmer pro Nacht? ↘"
    },
    {
     "de": "Ist das Frühstück im Preis inbegriffen?",
-    "en": "Is breakfast included in the price?"
+    "en": "Is breakfast included in the price?",
+    "marked": "Ist das Frühstück im **Preis** inbegriffen? ↗"
    },
    {
     "de": "Wir möchten Halbpension, bitte.",
-    "en": "We'd like half board, please."
+    "en": "We'd like half board, please.",
+    "marked": "Wir möchten **Halbpension**, → bitte. ↘"
    },
    {
     "de": "Ich hätte gern ein Nichtraucherzimmer.",
-    "en": "I'd like a non-smoking room."
+    "en": "I'd like a non-smoking room.",
+    "marked": "Ich hätte gern ein **Nichtraucherzimmer**. ↘"
    },
    {
     "de": "Wann gibt es Frühstück?",
-    "en": "When is breakfast?"
+    "en": "When is breakfast?",
+    "marked": "Wann gibt es **Frühstück**? ↘"
    },
    {
     "de": "Gibt es einen Parkplatz am Hotel?",
-    "en": "Is there parking at the hotel?"
+    "en": "Is there parking at the hotel?",
+    "marked": "Gibt es einen **Parkplatz** am Hotel? ↗"
    },
    {
     "de": "Können Sie mich bitte um sieben Uhr wecken?",
-    "en": "Could you wake me at seven, please?"
+    "en": "Could you wake me at seven, please?",
+    "marked": "Können Sie mich bitte um **sieben** Uhr wecken? ↗"
    },
    {
     "de": "Wo ist der Fitnessraum?",
-    "en": "Where is the gym?"
+    "en": "Where is the gym?",
+    "marked": "Wo ist der **Fitnessraum**? ↘"
    },
    {
     "de": "Die Heizung in meinem Zimmer funktioniert nicht.",
-    "en": "The heating in my room doesn't work."
+    "en": "The heating in my room doesn't work.",
+    "marked": "Die **Heizung** in meinem Zimmer funktioniert nicht. ↘"
    }
   ],
   "dialogues": [
@@ -1178,51 +1293,63 @@
   "sentences": [
    {
     "de": "Ich möchte ein Zimmer buchen.",
-    "en": "I'd like to book a room."
+    "en": "I'd like to book a room.",
+    "marked": "Ich möchte ein Zimmer **buchen**. ↘"
    },
    {
     "de": "Ich brauche ein Doppelzimmer für drei Nächte.",
-    "en": "I need a double room for three nights."
+    "en": "I need a double room for three nights.",
+    "marked": "Ich brauche ein **Doppelzimmer** für drei Nächte. ↘"
    },
    {
     "de": "Ich würde gern wissen, ob Sie noch ein Zimmer frei haben.",
-    "en": "I'd like to know whether you still have a room available."
+    "en": "I'd like to know whether you still have a room available.",
+    "marked": "Ich würde gern wissen, → ob Sie noch ein Zimmer **frei** haben. ↘"
    },
    {
     "de": "Können Sie mir sagen, wann das Schwimmbad geöffnet hat?",
-    "en": "Can you tell me when the swimming pool is open?"
+    "en": "Can you tell me when the swimming pool is open?",
+    "marked": "Können Sie mir sagen, → wann das Schwimmbad **geöffnet** hat? ↗"
    },
    {
     "de": "Wissen Sie, ob es hier eine Sauna gibt?",
-    "en": "Do you know if there's a sauna here?"
+    "en": "Do you know if there's a sauna here?",
+    "marked": "Wissen Sie, → ob es hier eine **Sauna** gibt? ↗"
    },
    {
     "de": "Können Sie mir sagen, wo der Frühstücksraum ist?",
-    "en": "Can you tell me where the breakfast room is?"
+    "en": "Can you tell me where the breakfast room is?",
+    "marked": "Können Sie mir sagen, → wo der **Frühstücksraum** ist? ↗"
    },
    {
     "de": "Darf ich fragen, ob ich mit Kreditkarte zahlen kann?",
-    "en": "May I ask whether I can pay by credit card?"
+    "en": "May I ask whether I can pay by credit card?",
+    "marked": "Darf ich fragen, → ob ich mit **Kreditkarte** zahlen kann? ↗"
    },
    {
     "de": "Am besten gehen Sie geradeaus und dann nach links.",
-    "en": "It's best to go straight on and then left."
+    "en": "It's best to go straight on and then left.",
+    "marked": "Am besten gehen Sie **geradeaus** und dann nach **links**. ↘"
    },
    {
     "de": "Gehen Sie am Restaurant vorbei und durch die Empfangshalle.",
-    "en": "Go past the restaurant and through the lobby."
+    "en": "Go past the restaurant and through the lobby.",
+    "marked": "Gehen Sie am **Restaurant** vorbei und durch die **Empfangshalle**. ↘"
    },
    {
     "de": "Nehmen Sie die Treppe nach unten.",
-    "en": "Take the stairs down."
+    "en": "Take the stairs down.",
+    "marked": "Nehmen Sie die Treppe nach **unten**. ↘"
    },
    {
     "de": "Die Sauna liegt gegenüber vom Schwimmbad.",
-    "en": "The sauna is opposite the swimming pool."
+    "en": "The sauna is opposite the swimming pool.",
+    "marked": "Die Sauna liegt gegenüber vom **Schwimmbad**. ↘"
    },
    {
     "de": "Ich wünsche Ihnen einen angenehmen Aufenthalt.",
-    "en": "I wish you a pleasant stay."
+    "en": "I wish you a pleasant stay.",
+    "marked": "Ich wünsche Ihnen einen angenehmen **Aufenthalt**. ↘"
    }
   ],
   "dialogues": [
@@ -1339,51 +1466,63 @@
   "sentences": [
    {
     "de": "Nicht zu glauben! Es gibt noch Sandstraßen in Europa.",
-    "en": "Unbelievable! There are still dirt roads in Europe."
+    "en": "Unbelievable! There are still dirt roads in Europe.",
+    "marked": "Nicht zu **glauben**! ↘ Es gibt noch **Sandstraßen** in Europa. ↘"
    },
    {
     "de": "So ein Zufall! Ich war auch schon einmal auf dem Friedhof in Săpânța.",
-    "en": "What a coincidence! I've been to the cemetery in Săpânța too."
+    "en": "What a coincidence! I've been to the cemetery in Săpânța too.",
+    "marked": "So ein **Zufall**! ↘ Ich war **auch** schon einmal auf dem Friedhof in Săpânța. ↘"
    },
    {
     "de": "Der Markt sieht toll aus.",
-    "en": "The market looks great."
+    "en": "The market looks great.",
+    "marked": "Der Markt sieht **toll** aus. ↘"
    },
    {
     "de": "Die Straßen sehen schrecklich aus.",
-    "en": "The roads look terrible."
+    "en": "The roads look terrible.",
+    "marked": "Die Straßen sehen **schrecklich** aus. ↘"
    },
    {
     "de": "Ist das nicht spannend?",
-    "en": "Isn't that exciting?"
+    "en": "Isn't that exciting?",
+    "marked": "Ist das nicht **spannend**? ↗"
    },
    {
     "de": "Ich finde das prima.",
-    "en": "I think that's great."
+    "en": "I think that's great.",
+    "marked": "Ich finde das **prima**. ↘"
    },
    {
     "de": "Das hat sicher Spaß gemacht.",
-    "en": "That must have been fun."
+    "en": "That must have been fun.",
+    "marked": "Das hat sicher **Spaß** gemacht. ↘"
    },
    {
     "de": "Das war bestimmt anstrengend.",
-    "en": "That must have been tiring."
+    "en": "That must have been tiring.",
+    "marked": "Das war bestimmt **anstrengend**. ↘"
    },
    {
     "de": "So ein Pech! Das ist wirklich ärgerlich.",
-    "en": "What bad luck! That's really annoying."
+    "en": "What bad luck! That's really annoying.",
+    "marked": "So ein **Pech**! ↘ Das ist wirklich **ärgerlich**. ↘"
    },
    {
     "de": "Wir hatten mitten auf der Autobahn eine Panne.",
-    "en": "We broke down in the middle of the motorway."
+    "en": "We broke down in the middle of the motorway.",
+    "marked": "Wir hatten mitten auf der Autobahn eine **Panne**. ↘"
    },
    {
     "de": "Wo ist die nächste Tankstelle?",
-    "en": "Where is the nearest petrol station?"
+    "en": "Where is the nearest petrol station?",
+    "marked": "Wo ist die nächste **Tankstelle**? ↘"
    },
    {
     "de": "Wo warst du im Urlaub? Ich war am Meer.",
-    "en": "Where were you on holiday? I was at the seaside."
+    "en": "Where were you on holiday? I was at the seaside.",
+    "marked": "Wo warst du im **Urlaub**? ↘ Ich war am **Meer**. ↘"
    }
   ],
   "dialogues": [
@@ -1440,51 +1579,63 @@
   "sentences": [
    {
     "de": "Wie ist das Wetter heute?",
-    "en": "What's the weather like today?"
+    "en": "What's the weather like today?",
+    "marked": "Wie ist das Wetter **heute**? ↘"
    },
    {
     "de": "Es ist kalt, windig und trocken.",
-    "en": "It's cold, windy and dry."
+    "en": "It's cold, windy and dry.",
+    "marked": "Es ist **kalt**, → **windig** und **trocken**. ↘"
    },
    {
     "de": "Heute ist es eisig.",
-    "en": "Today it's freezing."
+    "en": "Today it's freezing.",
+    "marked": "Heute ist es **eisig**. ↘"
    },
    {
     "de": "Es regnet schon seit Stunden.",
-    "en": "It's been raining for hours."
+    "en": "It's been raining for hours.",
+    "marked": "Es regnet schon seit **Stunden**. ↘"
    },
    {
     "de": "Im Winter schneit es hier oft.",
-    "en": "In winter it often snows here."
+    "en": "In winter it often snows here.",
+    "marked": "Im Winter schneit es hier **oft**. ↘"
    },
    {
     "de": "Ist das Wetter typisch für die Jahreszeit?",
-    "en": "Is the weather typical for the time of year?"
+    "en": "Is the weather typical for the time of year?",
+    "marked": "Ist das Wetter **typisch** für die Jahreszeit? ↗"
    },
    {
     "de": "Im Sommer sind Schauer typisch.",
-    "en": "Showers are typical in summer."
+    "en": "Showers are typical in summer.",
+    "marked": "Im Sommer sind **Schauer** typisch. ↘"
    },
    {
     "de": "Die Temperaturen sind sonst nicht niedriger als heute.",
-    "en": "The temperatures are usually not lower than today."
+    "en": "The temperatures are usually not lower than today.",
+    "marked": "Die Temperaturen sind sonst nicht **niedriger** als heute. ↘"
    },
    {
     "de": "Es ist sonst wärmer als zurzeit.",
-    "en": "It's usually warmer than at the moment."
+    "en": "It's usually warmer than at the moment.",
+    "marked": "Es ist sonst **wärmer** als zurzeit. ↘"
    },
    {
     "de": "Normalerweise ist das Wetter im Mai schön.",
-    "en": "Normally the weather is nice in May."
+    "en": "Normally the weather is nice in May.",
+    "marked": "Normalerweise ist das Wetter im Mai **schön**. ↘"
    },
    {
     "de": "Ich bin mit dem Wetter nicht zufrieden.",
-    "en": "I'm not satisfied with the weather."
+    "en": "I'm not satisfied with the weather.",
+    "marked": "Ich bin mit dem Wetter **nicht** zufrieden. ↘"
    },
    {
     "de": "Ich freue mich auf den Sommer.",
-    "en": "I'm looking forward to the summer."
+    "en": "I'm looking forward to the summer.",
+    "marked": "Ich freue mich auf den **Sommer**. ↘"
    }
   ],
   "dialogues": [
@@ -1541,47 +1692,58 @@
   "sentences": [
    {
     "de": "Als ich nach Deutschland gekommen bin, habe ich nur wenig verstanden.",
-    "en": "When I came to Germany, I understood only a little."
+    "en": "When I came to Germany, I understood only a little.",
+    "marked": "Als ich nach **Deutschland** gekommen bin, → habe ich nur **wenig** verstanden. ↘"
    },
    {
     "de": "Ich lerne seit einem Jahr Deutsch.",
-    "en": "I have been learning German for a year."
+    "en": "I have been learning German for a year.",
+    "marked": "Ich lerne seit einem **Jahr** Deutsch. ↘"
    },
    {
     "de": "Am wichtigsten ist für mich das Sprechen.",
-    "en": "The most important thing for me is speaking."
+    "en": "The most important thing for me is speaking.",
+    "marked": "Am wichtigsten ist für mich das **Sprechen**. ↘"
    },
    {
     "de": "Neue Wörter schreibe ich immer auf.",
-    "en": "I always write new words down."
+    "en": "I always write new words down.",
+    "marked": "Neue **Wörter** schreibe ich immer **auf**. ↘"
    },
    {
     "de": "Ich wiederhole die Wörter jeden Abend.",
-    "en": "I repeat the words every evening."
+    "en": "I repeat the words every evening.",
+    "marked": "Ich wiederhole die Wörter jeden **Abend**. ↘"
    },
    {
     "de": "So kann ich mir die Wörter gut merken.",
-    "en": "That way I can remember the words well."
+    "en": "That way I can remember the words well.",
+    "marked": "So kann ich mir die Wörter gut **merken**. ↘"
    },
    {
     "de": "Ich finde es wichtig, dass man viel spricht.",
-    "en": "I think it is important to speak a lot."
+    "en": "I think it is important to speak a lot.",
+    "marked": "Ich finde es **wichtig**, → dass man **viel** spricht. ↘"
    },
    {
     "de": "Mir hilft es, wenn ich Lieder auf Deutsch höre.",
-    "en": "It helps me when I listen to German songs."
+    "en": "It helps me when I listen to German songs.",
+    "marked": "Mir **hilft** es, → wenn ich **Lieder** auf Deutsch höre. ↘"
    },
    {
     "de": "Grammatikaufgaben finde ich manchmal schwer.",
-    "en": "I sometimes find grammar exercises hard."
+    "en": "I sometimes find grammar exercises hard.",
+    "marked": "Grammatikaufgaben finde ich manchmal **schwer**. ↘"
    },
    {
     "de": "Können Sie bitte meine Fehler korrigieren?",
-    "en": "Could you please correct my mistakes?"
+    "en": "Could you please correct my mistakes?",
+    "marked": "Können Sie bitte meine **Fehler** korrigieren? ↗"
    },
    {
     "de": "Ich möchte so viel wie möglich üben.",
-    "en": "I want to practise as much as possible."
+    "en": "I want to practise as much as possible.",
+    "marked": "Ich möchte so **viel** wie möglich üben. ↘"
    }
   ],
   "dialogues": [
@@ -1638,47 +1800,58 @@
   "sentences": [
    {
     "de": "Wollen wir am Samstag zusammen weggehen?",
-    "en": "Shall we go out together on Saturday?"
+    "en": "Shall we go out together on Saturday?",
+    "marked": "Wollen wir am Samstag zusammen **weggehen**? ↗"
    },
    {
     "de": "Ich habe da einen Vorschlag.",
-    "en": "I have a suggestion."
+    "en": "I have a suggestion.",
+    "marked": "Ich habe da einen **Vorschlag**. ↘"
    },
    {
     "de": "Im Club gibt es heute ein Konzert.",
-    "en": "There is a concert at the club today."
+    "en": "There is a concert at the club today.",
+    "marked": "Im Club gibt es heute ein **Konzert**. ↘"
    },
    {
     "de": "Das klingt nicht so spannend.",
-    "en": "That doesn't sound very exciting."
+    "en": "That doesn't sound very exciting.",
+    "marked": "Das klingt **nicht** so spannend. ↘"
    },
    {
     "de": "Also, ich weiß nicht.",
-    "en": "Well, I don't know."
+    "en": "Well, I don't know.",
+    "marked": "Also, → ich weiß **nicht**. ↘"
    },
    {
     "de": "Probier es doch einmal!",
-    "en": "Just give it a try!"
+    "en": "Just give it a try!",
+    "marked": "Probier es doch **einmal**! ↘"
    },
    {
     "de": "Das lohnt sich bestimmt.",
-    "en": "It's sure to be worth it."
+    "en": "It's sure to be worth it.",
+    "marked": "Das lohnt sich **bestimmt**. ↘"
    },
    {
     "de": "Der Eintritt ist kostenlos.",
-    "en": "Admission is free."
+    "en": "Admission is free.",
+    "marked": "Der Eintritt ist **kostenlos**. ↘"
    },
    {
     "de": "Bist du gar nicht neugierig?",
-    "en": "Aren't you curious at all?"
+    "en": "Aren't you curious at all?",
+    "marked": "Bist du gar nicht **neugierig**? ↗"
    },
    {
     "de": "Du hast recht, das ist mal etwas anderes.",
-    "en": "You're right, that is something different for a change."
+    "en": "You're right, that is something different for a change.",
+    "marked": "Du hast **recht**, → das ist mal etwas **anderes**. ↘"
    },
    {
     "de": "Die Vorstellung dürfen wir nicht verpassen.",
-    "en": "We mustn't miss the performance."
+    "en": "We mustn't miss the performance.",
+    "marked": "Die Vorstellung dürfen wir nicht **verpassen**. ↘"
    }
   ],
   "dialogues": [
