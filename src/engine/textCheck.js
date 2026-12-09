@@ -606,6 +606,8 @@ const TIME_NOUNS = new Set([
 // next und/oder/aber („… in einem Café und fahren zurück“ are two parts)
 const wantedTwoWay = (prep, nounLo, clauseWords, lex) => {
   if (nounLo === "ferien" || nounLo === "urlaub") return null; // in den Ferien (time) / in die Ferien (fahren): both right
+  // „An deiner Stelle würde ich mitkommen“ (if I were you) is a fixed phrase, Dativ whatever the verb
+  if (prep === "an" && nounLo === "stelle") return null;
   // an … vorbei (past something) is always Dativ: Wir fahren am Dom vorbei
   if (prep === "an" && clauseWords.some((w) => w.lo === "vorbei")) return { want: "dat", sure: true };
   // verbs only: a capital word inside the clause is a noun (das Essen, die Reise)
