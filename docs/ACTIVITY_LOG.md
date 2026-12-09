@@ -39,9 +39,6 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **Einheit 1–2 follow-ups (2026-12-09):** grammar, 📌 links and 🧱 Sätze are in (see the log).
-  Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none).
-
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
   in. Still open: 👄 pronunciation drills for L21–24 (drills exist for L13–20; L20 = Satzmelodie; 🧱 Sätze sets for L20–24 done 2026-12-09),
   if the learner wants them.
@@ -226,6 +223,23 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-09 – 👄 Pronunciation drills for Einheit 1 and 2
+- The learner asked for them. The photographed pages had no Aussprache box, so the sounds are
+  our own choice, picked to fit the chapter words (not from the book – if the book's Arbeitsbuch
+  trains other sounds for Einheit 1–2, swap them):
+  - `aussprache-1` (🧸 Familie & Kindheit) **lange und kurze Vokale**: Opa – Onkel, Vater – Tante,
+    Spiel – Witz, Staat – Stadt, + 5 sentences with the chapter's words.
+  - `aussprache-2` (🪑 Einrichtung & Umzug) **st und sp** ("scht"/"schp" at the start of a word or
+    word part, s-t in the middle/end): Stuhl, stellen, Spiegel, verstecken, Fenster, + 5 sentences.
+- No `marked` lines (word drills, like L13–19). Fehler-Check false alarm on "Du stellst – er steht."
+  (read as one clause) avoided by writing "Du stellst. Er steht."
+- Checked at 360/390px.
+
+| Drill | In the app |
+|---|---|
+| Lange und kurze Vokale | 🃏 Lernen → 🧱 Sätze (chapter L1 · 🧸 Familie & Kindheit) → 👄 Aussprache: lange und kurze Vokale |
+| st und sp | 🃏 Lernen → 🧱 Sätze (chapter L2 · 🪑 Einrichtung & Umzug) → 👄 Aussprache: st und sp |
 
 ### 2026-12-09 – Einheit 1 + 2 grammar boxes (Menschen A2 S. 12, 14, 16, 18)
 - From the learner's 4 photos (Einheit 1: S. 12 + 14, Einheit 2: S. 16 + 18). Compared with the
