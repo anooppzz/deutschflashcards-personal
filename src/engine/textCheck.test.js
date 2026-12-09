@@ -91,6 +91,9 @@ describe("noun subjects, Perfekt, articles, cases, endings", () => {
   it("Perfekt needs the Partizip; zu + infinitive is fine", () => {
     expect(fixes("Ich bin gestern nach Hause gehen.", "verb-konjugiert")).toEqual(["gegangen"]);
     expect(fixes("Ich habe heute viel zu tun. Das hat mir gefallen.", "verb-konjugiert")).toEqual([]);
+    // Perfekt with a second infinitive (Ersatzinfinitiv): lassen, not gelassen
+    expect(fixes("Ich habe die Karte sperren lassen.", "verb-konjugiert")).toEqual([]);
+    expect(fixes("Ich habe die Karte im Büro lassen.", "verb-konjugiert")).toEqual(["gelassen"]);
   });
   it("article gender", () => {
     expect(fixes("Die Tisch ist neu.", "artikel")).toEqual(["Der Tisch"]);
@@ -125,6 +128,10 @@ describe("two-way prepositions and endings without an article", () => {
     // a time noun after a verb with a fixed preposition: erinnern an + Akk.
     expect(fixes("Ich erinnere mich gern an den Anfang.", "kasus")).toEqual([]);
     expect(fixes("Wir treffen uns an den Anfang der Woche.", "kasus").length).toBe(1);
+    // n-Deklination: für meinen Neffen is Akkusativ singular
+    expect(fixes("Ich suche ein Geschenk für meinen Neffen.", "kasus")).toEqual([]);
+    // an unknown participle at the end: no Wo?/Wohin? guess
+    expect(fixes("Jemand ist in unsere Wohnung eingebrochen.", "kasus")).toEqual([]);
     // adjectives with a fixed preposition: eifersüchtig auf + Akk.
     expect(fixes("Mein Bruder ist eifersüchtig auf das Baby.", "kasus")).toEqual([]);
   });

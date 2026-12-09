@@ -2156,6 +2156,620 @@
   ]
  },
  {
+  "key": "buecher-presse",
+  "deck": "buecher-presse",
+  "icon": "📚",
+  "title": "Über Bücher sprechen",
+  "en": "Talking about books",
+  "sentences": [
+   {
+    "de": "Was liest du gerade?",
+    "en": "What are you reading at the moment?",
+    "marked": "Was liest du **gerade**? ↘"
+   },
+   {
+    "de": "Ich lese gerade einen spannenden Roman.",
+    "en": "I'm reading an exciting novel.",
+    "marked": "Ich lese gerade einen spannenden **Roman**. ↘"
+   },
+   {
+    "de": "Der Autor kommt aus Österreich.",
+    "en": "The author is from Austria.",
+    "marked": "Der Autor kommt aus **Österreich**. ↘"
+   },
+   {
+    "de": "Krimis lese ich am liebsten.",
+    "en": "I like crime novels best.",
+    "marked": "**Krimis** lese ich am liebsten. ↘"
+   },
+   {
+    "de": "Gedichte finde ich ehrlich gesagt langweilig.",
+    "en": "To be honest, I find poems boring.",
+    "marked": "Gedichte finde ich ehrlich gesagt **langweilig**. ↘"
+   },
+   {
+    "de": "Abends lese ich meiner Tochter ein Märchen vor.",
+    "en": "In the evening I read my daughter a fairy tale.",
+    "marked": "Abends lese ich meiner Tochter ein **Märchen** vor. ↘"
+   },
+   {
+    "de": "Im Auto höre ich gern Hörbücher.",
+    "en": "In the car I like listening to audiobooks.",
+    "marked": "Im Auto höre ich gern **Hörbücher**. ↘"
+   },
+   {
+    "de": "Interessierst du dich für Comics?",
+    "en": "Are you interested in comics?",
+    "marked": "Interessierst du dich für **Comics**? ↗"
+   },
+   {
+    "de": "Und wie!",
+    "en": "You bet!",
+    "marked": "Und **wie**! ↘"
+   },
+   {
+    "de": "Das Buch kann ich dir empfehlen.",
+    "en": "I can recommend the book to you.",
+    "marked": "Das Buch kann ich dir **empfehlen**. ↘"
+   },
+   {
+    "de": "In der Buchhandlung gibt es einen Ratgeber zum Deutschlernen.",
+    "en": "The bookshop has a guide to learning German.",
+    "marked": "In der Buchhandlung gibt es einen **Ratgeber** zum Deutschlernen. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "In der Buchhandlung",
+    "en": "At the bookshop",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Kann ich Ihnen helfen?",
+      "en": "Can I help you?",
+      "marked": "Kann ich Ihnen **helfen**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, ich suche ein Geschenk für meinen Neffen.",
+      "en": "Yes, I'm looking for a present for my nephew.",
+      "marked": "Ja, → ich suche ein Geschenk für meinen **Neffen**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Wie alt ist er denn?",
+      "en": "How old is he?",
+      "marked": "Wie **alt** ist er denn? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Er ist sechs. Er mag Tiere und Fußball.",
+      "en": "He's six. He likes animals and football.",
+      "marked": "Er ist **sechs**. ↘ Er mag **Tiere** und **Fußball**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Dann nehmen Sie doch dieses Bilderbuch. Das ist sehr beliebt.",
+      "en": "Then why not take this picture book? It's very popular.",
+      "marked": "Dann nehmen Sie doch dieses **Bilderbuch**. ↘ Das ist sehr **beliebt**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Das sieht schön aus. Ich nehme es.",
+      "en": "That looks nice. I'll take it.",
+      "marked": "Das sieht **schön** aus. ↘ Ich **nehme** es. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Soll ich es als Geschenk einpacken?",
+      "en": "Shall I gift-wrap it?",
+      "marked": "Soll ich es als Geschenk **einpacken**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, gern. Vielen Dank!",
+      "en": "Yes, please. Thank you very much!",
+      "marked": "Ja, → **gern**. ↘ Vielen **Dank**! ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "staat-verwaltung",
+  "deck": "staat-verwaltung",
+  "icon": "🪪",
+  "title": "Ausweis, Karten und Polizei",
+  "en": "ID, cards and the police",
+  "sentences": [
+   {
+    "de": "Ich habe meinen Ausweis verloren.",
+    "en": "I've lost my ID card.",
+    "marked": "Ich habe meinen **Ausweis** verloren. ↘"
+   },
+   {
+    "de": "Mir hat jemand die Tasche gestohlen.",
+    "en": "Someone has stolen my bag.",
+    "marked": "Mir hat jemand die Tasche **gestohlen**. ↘"
+   },
+   {
+    "de": "Meine EC-Karte war auch in der Tasche.",
+    "en": "My bank card was in the bag too.",
+    "marked": "Meine **EC-Karte** war auch in der Tasche. ↘"
+   },
+   {
+    "de": "Ich muss die Karte sofort sperren lassen.",
+    "en": "I have to get the card blocked immediately.",
+    "marked": "Ich muss die Karte sofort **sperren** lassen. ↘"
+   },
+   {
+    "de": "Kann ich auch bar bezahlen?",
+    "en": "Can I pay in cash too?",
+    "marked": "Kann ich auch **bar** bezahlen? ↗"
+   },
+   {
+    "de": "Jemand ist in unsere Wohnung eingebrochen.",
+    "en": "Someone broke into our flat.",
+    "marked": "Jemand ist in unsere Wohnung **eingebrochen**. ↘"
+   },
+   {
+    "de": "Rufen Sie bitte die Polizei!",
+    "en": "Please call the police!",
+    "marked": "Rufen Sie bitte die **Polizei**! ↘"
+   },
+   {
+    "de": "Haben Sie den Täter gesehen?",
+    "en": "Did you see the offender?",
+    "marked": "Haben Sie den **Täter** gesehen? ↗"
+   },
+   {
+    "de": "Ich habe alles gesehen.",
+    "en": "I saw everything.",
+    "marked": "Ich habe **alles** gesehen. ↘"
+   },
+   {
+    "de": "Hast du die Tür abgesperrt?",
+    "en": "Did you lock the door?",
+    "marked": "Hast du die Tür **abgesperrt**? ↗"
+   },
+   {
+    "de": "Ich lasse meine Jacke reinigen.",
+    "en": "I'm having my jacket cleaned.",
+    "marked": "Ich lasse meine Jacke **reinigen**. ↘"
+   },
+   {
+    "de": "Welcher Schlüssel ist für die Haustür?",
+    "en": "Which key is for the front door?",
+    "marked": "Welcher Schlüssel ist für die **Haustür**? ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Bei der Polizei",
+    "en": "At the police station",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Guten Tag, was ist passiert?",
+      "en": "Hello, what has happened?",
+      "marked": "Guten **Tag**, → was ist **passiert**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Mir hat jemand in der U-Bahn die Tasche gestohlen.",
+      "en": "Someone stole my bag on the underground.",
+      "marked": "Mir hat jemand in der U-Bahn die Tasche **gestohlen**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Was war denn alles in der Tasche?",
+      "en": "What was in the bag?",
+      "marked": "Was war denn **alles** in der Tasche? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Mein Ausweis, meine EC-Karte und etwas Bargeld.",
+      "en": "My ID card, my bank card and some cash.",
+      "marked": "Mein **Ausweis**, → meine **EC-Karte** und etwas **Bargeld**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Haben Sie die Karte schon sperren lassen?",
+      "en": "Have you had the card blocked yet?",
+      "marked": "Haben Sie die Karte schon **sperren** lassen? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, das habe ich sofort gemacht.",
+      "en": "Yes, I did that straight away.",
+      "marked": "Ja, → das habe ich **sofort** gemacht. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Gut. Füllen Sie bitte dieses Formular aus.",
+      "en": "Good. Please fill in this form.",
+      "marked": "**Gut**. ↘ Füllen Sie bitte dieses **Formular** aus. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Vielen Dank für Ihre Hilfe.",
+      "en": "Thank you for your help.",
+      "marked": "Vielen **Dank** für Ihre Hilfe. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "mobilitaet",
+  "deck": "mobilitaet",
+  "icon": "🚲",
+  "title": "Online anmelden und unterwegs",
+  "en": "Signing up online and getting around",
+  "sentences": [
+   {
+    "de": "Ich möchte mich für das Carsharing anmelden.",
+    "en": "I'd like to sign up for car sharing.",
+    "marked": "Ich möchte mich für das **Carsharing** anmelden. ↘"
+   },
+   {
+    "de": "Zuerst muss ich das Formular ausfüllen.",
+    "en": "First I have to fill in the form.",
+    "marked": "Zuerst muss ich das Formular **ausfüllen**. ↘"
+   },
+   {
+    "de": "Das Passwort braucht eine Zahl und ein Sonderzeichen.",
+    "en": "The password needs a number and a special character.",
+    "marked": "Das Passwort braucht eine **Zahl** und ein **Sonderzeichen**. ↘"
+   },
+   {
+    "de": "Ich habe meinen Benutzernamen vergessen.",
+    "en": "I've forgotten my username.",
+    "marked": "Ich habe meinen **Benutzernamen** vergessen. ↘"
+   },
+   {
+    "de": "Klicken Sie hier auf „Bestätigen“.",
+    "en": "Click on “Confirm” here.",
+    "marked": "Klicken Sie hier auf „**Bestätigen**“. ↘"
+   },
+   {
+    "de": "Kann ich mich auch mit dem Handy einloggen?",
+    "en": "Can I log in with my phone too?",
+    "marked": "Kann ich mich auch mit dem **Handy** einloggen? ↗"
+   },
+   {
+    "de": "Ich drucke die Fahrkarte aus.",
+    "en": "I'll print out the ticket.",
+    "marked": "Ich drucke die **Fahrkarte** aus. ↘"
+   },
+   {
+    "de": "Wir teilen uns ein Auto mit den Nachbarn.",
+    "en": "We share a car with the neighbours.",
+    "marked": "Wir teilen uns ein Auto mit den **Nachbarn**. ↘"
+   },
+   {
+    "de": "Mit dem Fahrrad bin ich in zehn Minuten im Büro.",
+    "en": "By bike I'm at the office in ten minutes.",
+    "marked": "Mit dem Fahrrad bin ich in **zehn** Minuten im Büro. ↘"
+   },
+   {
+    "de": "Ich besitze kein Auto. Das ist umweltfreundlicher.",
+    "en": "I don't own a car. It's better for the environment.",
+    "marked": "Ich besitze **kein** Auto. ↘ Das ist **umweltfreundlicher**. ↘"
+   },
+   {
+    "de": "Bis wann muss ich das Auto zurückbringen?",
+    "en": "By when do I have to return the car?",
+    "marked": "Bis **wann** muss ich das Auto zurückbringen? ↘"
+   },
+   {
+    "de": "Seitdem ich ein Fahrrad habe, fahre ich nie mit dem Bus.",
+    "en": "Since I've had a bike, I never take the bus.",
+    "marked": "Seitdem ich ein **Fahrrad** habe, → fahre ich **nie** mit dem Bus. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Carsharing",
+    "en": "Car sharing",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Hast du schon mal Carsharing gemacht?",
+      "en": "Have you ever used car sharing?",
+      "marked": "Hast du schon mal **Carsharing** gemacht? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, ich bin seit einem Jahr Mitglied.",
+      "en": "Yes, I've been a member for a year.",
+      "marked": "Ja, → ich bin seit einem Jahr **Mitglied**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Ist die Anmeldung kompliziert?",
+      "en": "Is signing up complicated?",
+      "marked": "Ist die Anmeldung **kompliziert**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Nein, ganz einfach. Du füllst online ein Formular aus und bestätigst deine Daten.",
+      "en": "No, it's really easy. You fill in a form online and confirm your details.",
+      "marked": "Nein, → ganz **einfach**. ↘ Du füllst online ein **Formular** aus und bestätigst deine **Daten**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Und wie viel kostet das?",
+      "en": "And how much does it cost?",
+      "marked": "Und wie viel **kostet** das? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Höchstens zwanzig Euro für einen Nachmittag.",
+      "en": "Twenty euros at most for an afternoon.",
+      "marked": "Höchstens **zwanzig** Euro für einen Nachmittag. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Super, dann melde ich mich heute noch an.",
+      "en": "Great, then I'll sign up today.",
+      "marked": "**Super**, → dann melde ich mich **heute** noch an. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Na klar! Ich schicke dir den Link.",
+      "en": "Sure! I'll send you the link.",
+      "marked": "Na **klar**! ↘ Ich schicke dir den **Link**. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "schule-beruf",
+  "deck": "schule-beruf",
+  "icon": "🏫",
+  "title": "Schule, Ausbildung und Bewerbung",
+  "en": "School, training and applying for jobs",
+  "sentences": [
+   {
+    "de": "Ich bin in Indien zur Schule gegangen.",
+    "en": "I went to school in India.",
+    "marked": "Ich bin in **Indien** zur Schule gegangen. ↘"
+   },
+   {
+    "de": "Nach der Grundschule war ich auf dem Gymnasium.",
+    "en": "After primary school I went to grammar school.",
+    "marked": "Nach der Grundschule war ich auf dem **Gymnasium**. ↘"
+   },
+   {
+    "de": "Mein Sohn macht nächstes Jahr das Abitur.",
+    "en": "My son is doing his Abitur next year.",
+    "marked": "Mein Sohn macht nächstes Jahr das **Abitur**. ↘"
+   },
+   {
+    "de": "Ich habe eine Lehre als Elektroinstallateur gemacht.",
+    "en": "I did an apprenticeship as an electrician.",
+    "marked": "Ich habe eine Lehre als **Elektroinstallateur** gemacht. ↘"
+   },
+   {
+    "de": "In Mathe hatte ich immer gute Noten.",
+    "en": "I always had good marks in maths.",
+    "marked": "In Mathe hatte ich immer **gute** Noten. ↘"
+   },
+   {
+    "de": "Die Prüfung hat einen schriftlichen und einen mündlichen Teil.",
+    "en": "The exam has a written and an oral part.",
+    "marked": "Die Prüfung hat einen **schriftlichen** und einen **mündlichen** Teil. ↘"
+   },
+   {
+    "de": "Ich schreibe gerade eine Bewerbung.",
+    "en": "I'm writing a job application.",
+    "marked": "Ich schreibe gerade eine **Bewerbung**. ↘"
+   },
+   {
+    "de": "Können Sie bitte meinen Lebenslauf korrigieren?",
+    "en": "Could you correct my CV, please?",
+    "marked": "Können Sie bitte meinen **Lebenslauf** korrigieren? ↗"
+   },
+   {
+    "de": "Ich habe vor, eine Ausbildung zu machen.",
+    "en": "I plan to do vocational training.",
+    "marked": "Ich habe vor, → eine **Ausbildung** zu machen. ↘"
+   },
+   {
+    "de": "Ich suche einen Beruf, der zu mir passt.",
+    "en": "I'm looking for a job that suits me.",
+    "marked": "Ich suche einen Beruf, → der zu **mir** passt. ↘"
+   },
+   {
+    "de": "Neulich hat meine Kollegin gekündigt.",
+    "en": "Recently my colleague quit.",
+    "marked": "Neulich hat meine Kollegin **gekündigt**. ↘"
+   },
+   {
+    "de": "Eigentlich möchte ich an der Fachhochschule studieren.",
+    "en": "Actually I'd like to study at a university of applied sciences.",
+    "marked": "Eigentlich möchte ich an der **Fachhochschule** studieren. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Pläne nach dem Kurs",
+    "en": "Plans after the course",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Was hast du nach dem Kurs vor?",
+      "en": "What are you planning to do after the course?",
+      "marked": "Was hast du nach dem Kurs **vor**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich möchte eine Ausbildung als Elektroinstallateur machen.",
+      "en": "I'd like to train as an electrician.",
+      "marked": "Ich möchte eine Ausbildung als **Elektroinstallateur** machen. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Toll! Hast du schon eine Bewerbung geschrieben?",
+      "en": "Great! Have you written an application yet?",
+      "marked": "**Toll**! ↘ Hast du schon eine **Bewerbung** geschrieben? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, aber ich brauche noch mein Zeugnis auf Deutsch.",
+      "en": "Yes, but I still need my certificate in German.",
+      "marked": "Ja, → aber ich brauche noch mein Zeugnis auf **Deutsch**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Das kannst du übersetzen lassen.",
+      "en": "You can have it translated.",
+      "marked": "Das kannst du **übersetzen** lassen. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Gute Idee! Kannst du auch meinen Lebenslauf lesen?",
+      "en": "Good idea! Can you read my CV too?",
+      "marked": "Gute **Idee**! ↘ Kannst du auch meinen **Lebenslauf** lesen? ↗"
+     },
+     {
+      "who": "A",
+      "de": "Klar, schick ihn mir.",
+      "en": "Sure, send it to me.",
+      "marked": "**Klar**, → schick ihn **mir**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Danke, das ist wirklich nett von dir.",
+      "en": "Thanks, that's really kind of you.",
+      "marked": "Danke, → das ist wirklich **nett** von dir. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "ausland",
+  "deck": "ausland",
+  "icon": "✈️",
+  "title": "Im Ausland arbeiten",
+  "en": "Working abroad",
+  "sentences": [
+   {
+    "de": "Ich möchte ein Jahr im Ausland arbeiten.",
+    "en": "I'd like to work abroad for a year.",
+    "marked": "Ich möchte ein Jahr im **Ausland** arbeiten. ↘"
+   },
+   {
+    "de": "Für Kanada brauche ich ein Visum.",
+    "en": "I need a visa for Canada.",
+    "marked": "Für Kanada brauche ich ein **Visum**. ↘"
+   },
+   {
+    "de": "Das Visum beantrage ich beim Konsulat.",
+    "en": "I'm applying for the visa at the consulate.",
+    "marked": "Das Visum beantrage ich beim **Konsulat**. ↘"
+   },
+   {
+    "de": "Mein Pass ist nur noch bis März gültig.",
+    "en": "My passport is only valid until March.",
+    "marked": "Mein Pass ist nur noch bis **März** gültig. ↘"
+   },
+   {
+    "de": "Ich muss meinen Pass verlängern lassen.",
+    "en": "I have to get my passport renewed.",
+    "marked": "Ich muss meinen Pass **verlängern** lassen. ↘"
+   },
+   {
+    "de": "Brauche ich für die Reise eine Impfung?",
+    "en": "Do I need a vaccination for the trip?",
+    "marked": "Brauche ich für die Reise eine **Impfung**? ↗"
+   },
+   {
+    "de": "Der Abflug ist um sechs Uhr morgens.",
+    "en": "The flight leaves at six in the morning.",
+    "marked": "Der Abflug ist um **sechs** Uhr morgens. ↘"
+   },
+   {
+    "de": "Unser Flug hatte zwei Stunden Verspätung.",
+    "en": "Our flight was two hours late.",
+    "marked": "Unser Flug hatte **zwei** Stunden Verspätung. ↘"
+   },
+   {
+    "de": "Am Zoll gab es eine lange Kontrolle.",
+    "en": "There was a long check at customs.",
+    "marked": "Am Zoll gab es eine **lange** Kontrolle. ↘"
+   },
+   {
+    "de": "Das Leben dort ist ähnlich wie hier.",
+    "en": "Life there is similar to here.",
+    "marked": "Das Leben dort ist **ähnlich** wie hier. ↘"
+   },
+   {
+    "de": "Ich habe viele schöne Erinnerungen an diese Zeit.",
+    "en": "I have lots of lovely memories of that time.",
+    "marked": "Ich habe viele schöne **Erinnerungen** an diese Zeit. ↘"
+   },
+   {
+    "de": "Jetzt ist Deutschland mein Zuhause.",
+    "en": "Now Germany is my home.",
+    "marked": "Jetzt ist **Deutschland** mein Zuhause. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Am Flughafen",
+    "en": "At the airport",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Ihren Pass, bitte.",
+      "en": "Your passport, please.",
+      "marked": "Ihren **Pass**, → bitte. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Hier, bitte.",
+      "en": "Here you are.",
+      "marked": "Hier, → **bitte**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Was ist der Grund für Ihre Reise?",
+      "en": "What is the reason for your trip?",
+      "marked": "Was ist der **Grund** für Ihre Reise? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich arbeite ein Jahr in einem Hotel in Toronto.",
+      "en": "I'm working in a hotel in Toronto for a year.",
+      "marked": "Ich arbeite ein Jahr in einem Hotel in **Toronto**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Haben Sie ein Visum?",
+      "en": "Do you have a visa?",
+      "marked": "Haben Sie ein **Visum**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, hier ist mein Visum. Es ist zwei Jahre gültig.",
+      "en": "Yes, here's my visa. It's valid for two years.",
+      "marked": "Ja, → hier ist mein **Visum**. ↘ Es ist **zwei** Jahre gültig. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Danke. Willkommen in Kanada!",
+      "en": "Thank you. Welcome to Canada!",
+      "marked": "**Danke**. ↘ Willkommen in **Kanada**! ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "key": "aussprache-13",
   "deck": "sprachen-lernen",
   "icon": "👄",

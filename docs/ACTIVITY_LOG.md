@@ -40,11 +40,10 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 ## Pending
 
 - [ ] **Einheit 1–2 follow-ups (2026-12-09):** grammar, 📌 links and 🧱 Sätze are in (see the log).
-  Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none), and
-  Einheit 2's Kommunikation page numbers if the learner wants them (S. 18 box only seen).
+  Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none).
 
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
-  in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (drills exist for L13–20; L20 = Satzmelodie),
+  in. Still open: 👄 pronunciation drills for L21–24 (drills exist for L13–20; L20 = Satzmelodie; 🧱 Sätze sets for L20–24 done 2026-12-09),
   if the learner wants them.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
@@ -265,6 +264,37 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 | E1 S. 14 Reihenfolge angeben | 📖 Grammatik → deshalb, sonst, dann, danach → Reihenfolge angeben |
 | E2 S. 16/18 Wechselpräpositionen mit Dativ und Akkusativ | 📖 Grammatik → Wechselpräpositionen, 2nd box (📌 in L2 · 🪑 Einrichtung & Umzug) |
 | E2 S. 18 Einrichtungstipps geben | 🃏 Lernen → 🧱 Sätze → 🪑 Einrichtungstipps geben |
+
+### 2026-12-09 – 🧱 Sätze sets for Lektion 20–24
+- Five new sets (own sentences from each chapter's words, ~12 sentences + one dialogue, every line
+  with a hand-picked stressed word in `marked`):
+  `buecher-presse` 📚 "Über Bücher sprechen" (dialogue: In der Buchhandlung) ·
+  `staat-verwaltung` 🪪 "Ausweis, Karten und Polizei" (Bei der Polizei) ·
+  `mobilitaet` 🚲 "Online anmelden und unterwegs" (Carsharing) ·
+  `schule-beruf` 🏫 "Schule, Ausbildung und Bewerbung" (Pläne nach dem Kurs) ·
+  `ausland` ✈️ "Im Ausland arbeiten" (Am Flughafen).
+- 🔍 Fehler-Check, three false alarms on the new sentences fixed (tests added): n-Deklination
+  (für meinen Neffen / den Polizisten = singular), Perfekt with a second infinitive (Ich habe die
+  Karte sperren lassen – lassen/müssen/können … stay infinitives), and an unknown participle at the
+  end of a clause (… in unsere Wohnung eingebrochen) is no longer guessed as Wo? → Dativ.
+- Still open from the L20–24 follow-ups: 👄 pronunciation drills for L21–24.
+
+### 2026-12-09 – Grammatik aktiv Kap. 20 (welcher/dieser) for Einheit 21
+- The learner sent Grammatik aktiv S. 52 ("Welcher? – Dieser! Artikel: interrogativ und
+  demonstrativ") plus Menschen A2 S. 116 and 118 (Einheit 21 grammar boxes, already in the app).
+- Topic `welcher-dieser` got three new parts after the Dativ table: a table
+  "Artikel: interrogativ und demonstrativ (Grammatik aktiv, Kap. 20)" (id
+  `artikel-interrogativ-demonstrativ`: dieser + noun in Nom/Akk/Dat for m/n/f/Pl, incl. diesen
+  Leute**n**), bullets "Die Endung kommt vom Artikel" (id `endung-wie-artikel`) and a ⚠ warning
+  (mit diesen Leuten ✅ vs mit denen Leuten ❌). Own example sentences; the book's exercises not copied.
+- 6 new ✏️ Üben questions (16 now). Chapter `staat-verwaltung` → 📌 shows the new table.
+- Fixed `book` labels: the Einheit 21 sections (3 welcher-dieser tables + "Verb lassen") said
+  "S. 52" (the Grammatik aktiv page); the photos show Menschen A2 S. 116 and 118.
+- Learner's own answers on the photos (S. 52 ex. 1 + 2, S. 116 box): all correct.
+- No new cards (grammar page, no word list).
+- 📍 Where to find it: Grammatik aktiv S. 52 table → 📖 Grammatik → "Welcher? – Dieser. / Der da."
+  → "Artikel: interrogativ und demonstrativ" (also 📌 in 🏛️ Staat & Verwaltung; 🔍 "interrogativ").
+- Checked at 360/390px.
 
 ### 2026-12-09 – 🧱 Sätze single sentences: the stressed word too
 - The 173 single sentences of the 15 🧱 Sätze sets got a hand-picked `marked` line (one stressed

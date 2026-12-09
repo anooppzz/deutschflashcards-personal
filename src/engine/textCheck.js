@@ -441,12 +441,22 @@ const detFor = (d, slot, orig) => {
 const MIXED = { "nom-m": "er", "nom-f": "e", "nom-n": "es", "acc-f": "e", "acc-n": "es" };
 const adjEnding = (d, slot) => (d.kind === "def" ? (/^(nom-[mfn]|acc-[fn])$/.test(slot) ? "e" : "en") : MIXED[slot] || "en");
 
-// a noun word's gender and number: ["m"], ["pl"], ["m", "pl"] (der Lehrer / die Lehrer)
+// n-Deklination: der Neffe → den/dem Neffen, der Polizist → den Polizisten,
+// der Herr → den Herrn. Such a form is also a masculine singular, but not nominative.
+const isWeakForm = (lex, lo) => {
+  const masc = (sgLo) => { const sg = lex.nounInfo.get(sgLo); return sg && GENDER[sg.gender] === "m"; };
+  if (lo.endsWith("en") && lo.slice(0, -1).endsWith("e") && masc(lo.slice(0, -1))) return true; // Neffe → Neffen
+  if (/^(herrn|nachbarn|bauern)$/.test(lo)) return masc(lo.slice(0, -1));
+  return lo.endsWith("en") && /(ist|ant|ent|at|og|graf|mensch)$/.test(lo.slice(0, -2)) && masc(lo.slice(0, -2)); // Polizist → Polizisten
+};
+// a noun word's gender and number: ["m"], ["pl"], ["m", "pl"] (der Lehrer / die Lehrer);
+// "mw": a masculine singular of the n-Deklination (Akkusativ/Dativ only)
 const readingsOf = (lex, lo) => {
   const r = [];
   const sg = lex.nounInfo.get(lo);
   if (sg) r.push(GENDER[sg.gender]);
   if (lex.plurals.has(lo)) r.push("pl");
+  if (r.length && isWeakForm(lex, lo)) r.push("mw");
   return r;
 };
 // a determiner at i, adjectives, then a known noun – all in one clause
@@ -461,7 +471,10 @@ const phraseAt = (text, words, lex, i) => {
   const readings = readingsOf(lex, words[j].lo);
   return readings.length ? { i, d, adjs, noun: j, readings } : null;
 };
-const fitting = (p) => slotsOf(p.d).filter((sl) => p.readings.includes(sl.split("-")[1]));
+const fitting = (p) => slotsOf(p.d).filter((sl) => {
+  const [cs, g] = sl.split("-");
+  return p.readings.includes(g) || (g === "m" && cs !== "nom" && p.readings.includes("mw"));
+});
 const phraseText = (text, words, p) => text.slice(words[p.i].start, words[p.noun].end);
 const withDet = (text, words, p, det) => det + text.slice(words[p.i].end, words[p.noun].end);
 // words that start a clause after a comma: der/die/das there is a relative pronoun
@@ -521,6 +534,7 @@ const nounSubjects = (text, words, clauses, lex) => {
 
 // round 2, Perfekt: „hat … gefällt“ → „hat … gefallen“
 const AUX = new Set(["habe", "hast", "hat", "haben", "habt", "hatte", "hattest", "hatten", "hattet", "bin", "bist", "ist", "sind", "seid", "war", "warst", "waren", "wart"]);
+const ERSATZ = new Set(["lassen", "können", "müssen", "dürfen", "wollen", "sollen", "mögen", "sehen", "hören", "helfen"]);
 const participleErrors = (words, clauses, lex) => {
   const out = [];
   for (const c of clauses.flat()) {
@@ -531,6 +545,8 @@ const participleErrors = (words, clauses, lex) => {
     if (aux == null || aux === lastIdx || !/^\p{Ll}/u.test(last.t) || lex.participles.has(last.lo) || lex.adjectives.has(last.lo)) continue; // „Der Schnee ist weiß“
     const part = lex.participle.get(last.lo);
     if (!part || words[c[c.length - 2]].lo === "zu") continue;
+    // Perfekt with a second infinitive: „Ich habe die Karte sperren lassen / arbeiten müssen“
+    if (ERSATZ.has(last.lo) && /^\p{Ll}+e?n$/u.test(words[c[c.length - 2]].t)) continue;
     out.push(mark(words, lastIdx, lastIdx, "error", `${last.t} → ${part}`, `Perfekt: ${words[aux].t} … + Partizip II at the end (${part}).`, part));
   }
   return out;
@@ -596,6 +612,9 @@ const wantedTwoWay = (prep, nounLo, clauseWords, lex) => {
   let lemmas = clauseWords.filter((w, k) => k === 0 || !/^\p{Lu}/u.test(w.t)).map((w) => lex.lemma.get(w.lo)).filter(Boolean);
   // „ist … gelaufen“: sein/haben next to another verb is only the helper verb
   if (lemmas.some((l) => l !== "sein" && l !== "haben")) lemmas = lemmas.filter((l) => l !== "sein" && l !== "haben");
+  // „… ist in unsere Wohnung eingebrochen“: an unknown participle at the end – the verb is unknown
+  const end = clauseWords[clauseWords.length - 1];
+  if (end && /^\p{Ll}/u.test(end.t) && !lex.lemma.has(end.lo) && /ge\p{Ll}+(en|t)$/u.test(end.lo)) return null;
   if (["an", "auf", "über", "vor"].includes(prep)
     && (lemmas.some((l) => FIXED_PREP.has(l)) || clauseWords.some((w) => FIXED_PREP_ADJ.has(w.lo)))) return null;
   // after the fixed-preposition verbs: „Ich erinnere mich an den Anfang“ is Akkusativ
@@ -724,7 +743,7 @@ const strongAdjectiveErrors = (text, words, clauses, lex) => {
     const cases = prev && DAT_PREPS.has(prev.lo) ? ["dat"]
       : prev && ACC_PREPS.has(prev.lo) ? ["acc"]
         : prev && TWO_WAY.has(prev.lo) ? ["dat", "acc"] : ["nom", "acc"];
-    const wanted = [...new Set(cases.flatMap((cs) => readings.map((g) => STRONG[`${cs}-${g}`])))];
+    const wanted = [...new Set(cases.flatMap((cs) => readings.map((g) => STRONG[`${cs}-${g === "mw" ? "m" : g}`])))];
     // a bare adjective is often an adverb („Ich mache regelmäßig Sport“): only
     // after a preposition or ist/sind is it surely missing its ending
     const surelyAttributive = prev && (ALL_PREPS.has(prev.lo) || /^(ist|sind|war|waren)$/.test(prev.lo));

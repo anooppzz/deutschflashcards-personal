@@ -1000,7 +1000,7 @@
       {
         "type": "table",
         "id": "welcher-dieser",
-        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "book": "Menschen A2 · Einheit 21 · S. 116, 118",
         "title": {
           "de": "Frageartikel welch- – Demonstrativpronomen dieser, der",
           "en": "Question word welch- – demonstrative pronoun dieser, der"
@@ -1031,7 +1031,7 @@
       },
       {
         "type": "table",
-        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "book": "Menschen A2 · Einheit 21 · S. 116, 118",
         "title": {"de": "Akkusativ", "en": "Accusative"},
         "head": ["", {"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
         "rows": [
@@ -1059,7 +1059,7 @@
       },
       {
         "type": "table",
-        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "book": "Menschen A2 · Einheit 21 · S. 116, 118",
         "title": {"de": "Dativ", "en": "Dative"},
         "head": ["", {"de": "Frage", "en": "Question"}, {"de": "Antwort", "en": "Answer"}],
         "rows": [
@@ -1084,6 +1084,49 @@
             {"t": "Dies**en**. / **Denen** dort.", "en": "These. / Those over there."}
           ]
         ]
+      },
+      {
+        "type": "table",
+        "id": "artikel-interrogativ-demonstrativ",
+        "book": "Grammatik aktiv · Kap. 20 · S. 52",
+        "title": {"de": "Artikel: interrogativ und demonstrativ (Grammatik aktiv, Kap. 20)", "en": "Articles: asking and pointing (Grammatik aktiv, ch. 20)"},
+        "head": ["", "Nominativ", "Akkusativ", "Dativ"],
+        "rows": [
+          ["m", "dies**er** Mann", "dies**en** Mann", "dies**em** Mann"],
+          ["n", "dies**es** Kind", "dies**es** Kind", "dies**em** Kind"],
+          ["f", "dies**e** Frau", "dies**e** Frau", "dies**er** Frau"],
+          ["Pl.", "dies**e** Leute", "dies**e** Leute", "dies**en** Leute**n**"]
+        ]
+      },
+      {
+        "type": "points",
+        "id": "endung-wie-artikel",
+        "book": "Grammatik aktiv · Kap. 20 · S. 52",
+        "title": {"de": "Die Endung kommt vom Artikel", "en": "The ending comes from the article"},
+        "items": [
+          {
+            "de": "Der letzte Buchstabe vom Artikel ist die Endung: de**r** → welch**er**, dies**er** · da**s** → welch**es**, dies**es** · di**e** → welch**e**, dies**e** · de**n** → welch**en**, dies**en** · de**m** → welch**em**, dies**em**.",
+            "en": "The article's last letter is the ending: de**r** → welch**er**, dies**er** · da**s** → welch**es**, dies**es** · di**e** → welch**e**, dies**e** · de**n** → welch**en**, dies**en** · de**m** → welch**em**, dies**em**."
+          },
+          {
+            "de": "**welch-** und **dies-** haben immer dieselbe Endung. Lernst du eins, kannst du beide.",
+            "en": "**welch-** (which) and **dies-** (this) always have the same ending. Learn one and you know both."
+          },
+          {
+            "de": "Dativ Plural: Auch das Nomen bekommt **-n**: mit dies**en** Leute**n**, mit welch**en** Kinder**n**.",
+            "en": "Dative plural: the noun gets **-n** too: mit dies**en** Leute**n** (with these people), mit welch**en** Kinder**n** (with which children)."
+          },
+          {"t": "Welch**es** Auto meinen Sie? – Dies**es** Auto!", "en": "Which car do you mean? – This car!"},
+          {"t": "Welch**en** Mantel nimmst du? – Dies**en** hier.", "en": "Which coat are you taking? – This one here."},
+          {"t": "Mit welch**en** Leute**n** hast du gesprochen? – Mit dies**en** Leute**n** dort.", "en": "Which people did you talk to? – To those people over there."}
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "Mit Nomen im Dativ Plural: ❌ mit denen Leuten ✅ mit **diesen** Leuten. **denen** steht nur allein, ohne Nomen: Mit **denen** dort.",
+          "en": "With a noun in the dative plural: ❌ mit denen Leuten ✅ mit **diesen** Leuten (with these people). **denen** stands only on its own, without a noun: Mit **denen** dort (with those over there)."
+        }
       },
       {
         "type": "table",
@@ -1956,7 +1999,7 @@
       {
         "type": "table",
         "id": "verb-lassen",
-        "book": "Menschen A2 · Einheit 21 · S. 52",
+        "book": "Menschen A2 · Einheit 21 · S. 116, 118",
         "title": {"de": "Verb lassen", "en": "The verb lassen"},
         "head": ["", {"de": "Präsens", "en": "Present"}, {"de": "Präteritum", "en": "Simple past"}],
         "rows": [
