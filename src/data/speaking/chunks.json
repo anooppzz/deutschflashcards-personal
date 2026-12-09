@@ -2063,5 +2063,141 @@
    }
   ],
   "dialogues": []
+ },
+ {
+  "key": "aussprache-20",
+  "deck": "buecher-presse",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Satzmelodie und Satzakzent",
+  "en": "Pronunciation: sentence melody and stress",
+  "rules": [
+   {
+    "de": "↘ Aussagen, W-Fragen und Ausrufe: Die Stimme geht am Ende nach unten.",
+    "en": "↘ Statements, W-questions and exclamations: your voice goes down at the end."
+   },
+   {
+    "de": "↗ Ja/Nein-Fragen und Nachfragen (Und du? Wie bitte?): Die Stimme geht nach oben.",
+    "en": "↗ Yes/no questions and follow-up questions: your voice goes up."
+   },
+   {
+    "de": "→ Der Satz geht noch weiter (oft beim Komma): Die Stimme bleibt gleich.",
+    "en": "→ The sentence goes on (often at a comma): your voice stays level."
+   },
+   {
+    "de": "Das farbige Wort ist der Satzakzent: das wichtige, neue Wort. Lauter und länger sprechen!",
+    "en": "The coloured word carries the sentence stress: the important, new word. Say it louder and longer."
+   },
+   {
+    "de": "Achtung: W-Fragen gehen nach unten. Wo wohnst du? ↘",
+    "en": "Watch out: W-questions go down – English speakers often let them rise."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Ich lese gern Romane.",
+    "en": "I like reading novels.",
+    "marked": "Ich lese gern **Romane**. ↘"
+   },
+   {
+    "de": "Wo kaufst du deine Bücher?",
+    "en": "Where do you buy your books?",
+    "marked": "Wo kaufst du deine **Bücher**? ↘"
+   },
+   {
+    "de": "Warum liest du keine Zeitung?",
+    "en": "Why don't you read a newspaper?",
+    "marked": "Warum liest du keine **Zeitung**? ↘"
+   },
+   {
+    "de": "Das ist ja super!",
+    "en": "That's great!",
+    "marked": "Das ist ja **super**! ↘"
+   },
+   {
+    "de": "Liest du gern Krimis?",
+    "en": "Do you like reading crime novels?",
+    "marked": "Liest du gern **Krimis**? ↗"
+   },
+   {
+    "de": "Hast du das Gedicht verstanden?",
+    "en": "Did you understand the poem?",
+    "marked": "Hast du das **Gedicht** verstanden? ↗"
+   },
+   {
+    "de": "Kommst du mit in die Bibliothek?",
+    "en": "Are you coming to the library?",
+    "marked": "Kommst du mit in die **Bibliothek**? ↗"
+   },
+   {
+    "de": "Und du?",
+    "en": "And you?",
+    "marked": "Und **du**? ↗"
+   },
+   {
+    "de": "Wie bitte?",
+    "en": "Pardon?",
+    "marked": "Wie **bitte**? ↗"
+   },
+   {
+    "de": "Ich glaube, das Buch ist zu lang.",
+    "en": "I think the book is too long.",
+    "marked": "Ich **glaube**, → das Buch ist zu **lang**. ↘"
+   },
+   {
+    "de": "Wenn ich Zeit habe, lese ich abends.",
+    "en": "When I have time, I read in the evening.",
+    "marked": "Wenn ich **Zeit** habe, → lese ich **abends**. ↘"
+   },
+   {
+    "de": "Na ja, das Ende war nicht so gut.",
+    "en": "Well, the ending wasn't that good.",
+    "marked": "Na ja, → das **Ende** war nicht so gut. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Was liest du gerade?",
+    "en": "What are you reading at the moment?",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Was liest du gerade?",
+      "en": "What are you reading at the moment?",
+      "marked": "Was liest du **gerade**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Einen Krimi. Er ist total spannend!",
+      "en": "A crime novel. It's really exciting!",
+      "marked": "Einen **Krimi**. ↘ Er ist total **spannend**! ↘"
+     },
+     {
+      "who": "A",
+      "de": "Echt? Kann ich ihn danach lesen?",
+      "en": "Really? Can I read it afterwards?",
+      "marked": "**Echt**? ↗ Kann ich ihn **danach** lesen? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Klar, aber ich bin erst auf Seite zwanzig.",
+      "en": "Sure, but I'm only on page twenty.",
+      "marked": "**Klar**, → aber ich bin erst auf Seite **zwanzig**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Und wie lange brauchst du noch?",
+      "en": "And how much longer do you need?",
+      "marked": "Und wie **lange** brauchst du noch? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich weiß nicht, vielleicht eine Woche.",
+      "en": "I don't know, maybe a week.",
+      "marked": "Ich weiß **nicht**, → vielleicht eine **Woche**. ↘"
+     }
+    ]
+   }
+  ]
  }
 ]

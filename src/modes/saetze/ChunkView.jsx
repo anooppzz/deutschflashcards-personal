@@ -8,6 +8,7 @@ import {
 } from "../../engine";
 import { speak, stopSpeaking } from "../../engine/speech";
 import { useRecorder, recorderSupported } from "../exam/speakingMedia";
+import { parseHighlights } from "../grammar/richText";
 
 // 🧱 Sätze: ready-made sentences and dialogues per chapter (engine/chunks.js)
 // to learn as whole chunks: 🔊 listen, say along, 🙈 say it from the English,
@@ -62,6 +63,14 @@ function HowTo() {
 
 const fmt = (s) => `0:${String(s).padStart(2, "0")}`;
 
+// 👄 melody drills: `marked` is the line with ↘ ↗ → and the stressed word in **…**;
+// it is shown, the phone speaks the plain `de`
+function Marked({ text }) {
+  return parseHighlights(text).map((p, i) => (p.hl
+    ? <span key={i} style={{ color: "#f5a25d", textDecoration: "underline", textUnderlineOffset: 3 }}>{p.text}</span>
+    : <span key={i}>{p.text}</span>));
+}
+
 function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPlayMine, onCompare, onDelete, canRecord }) {
   const isMe = line.who === "B";
   const showDe = !hidden || revealed;
@@ -74,7 +83,7 @@ function LineRow({ line, hidden, revealed, onReveal, hasRec, rec, onRecord, onPl
         </div>
       )}
       {showDe ? (
-        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.de}</div>
+        <div lang="de" style={{ fontSize: 16, lineHeight: 1.5, color: "#f2f5f8", fontWeight: 600 }}>{line.marked ? <Marked text={line.marked} /> : line.de}</div>
       ) : (
         <button type="button" onClick={onReveal} style={{ ...small(), color: "#9ab0c2", fontWeight: 600 }}>👀 Deutsch zeigen</button>
       )}
@@ -291,7 +300,7 @@ function ChunkView({ sets, allSets, openKey, onOpen }) {
   );
 }
 
-const lineShape = PropTypes.shape({ de: PropTypes.string.isRequired, en: PropTypes.string.isRequired, who: PropTypes.string });
+const lineShape = PropTypes.shape({ de: PropTypes.string.isRequired, en: PropTypes.string.isRequired, who: PropTypes.string, marked: PropTypes.string });
 const setShape = PropTypes.shape({
   key: PropTypes.string.isRequired,
   deck: PropTypes.string,
@@ -305,7 +314,7 @@ const setShape = PropTypes.shape({
 });
 
 LineRow.propTypes = {
-  line: PropTypes.shape({ id: PropTypes.string.isRequired, de: PropTypes.string.isRequired, en: PropTypes.string.isRequired, who: PropTypes.string }).isRequired,
+  line: PropTypes.shape({ id: PropTypes.string.isRequired, de: PropTypes.string.isRequired, en: PropTypes.string.isRequired, who: PropTypes.string, marked: PropTypes.string }).isRequired,
   hidden: PropTypes.bool, revealed: PropTypes.bool, onReveal: PropTypes.func.isRequired, hasRec: PropTypes.bool,
   rec: PropTypes.shape({ recording: PropTypes.bool, seconds: PropTypes.number, lineId: PropTypes.string }).isRequired,
   onRecord: PropTypes.func.isRequired, onPlayMine: PropTypes.func.isRequired, onCompare: PropTypes.func.isRequired,

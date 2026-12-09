@@ -59,6 +59,18 @@ describe("real sets (src/data/speaking/chunks.json)", () => {
     }
   });
 
+  it("a marked line (↘ ↗ →, **stress**) is the same sentence as its German", () => {
+    const plain = (m) => m.replace(/\*\*/g, "").replace(/\s*[↘↗→]/g, "").replace(/\s+/g, " ").trim();
+    for (const s of CHUNK_SETS) {
+      for (const l of [...s.sentences, ...s.dialogues.flatMap((d) => d.lines)]) {
+        if (l.marked == null) continue;
+        expect(plain(l.marked), `${s.key}: ${l.marked}`).toBe(l.de);
+        expect(/[↘↗]$/.test(l.marked), `${s.key}: melody at the end: ${l.marked}`).toBe(true);
+        expect(/\*\*[^*]+\*\*/.test(l.marked), `${s.key}: no stressed word: ${l.marked}`).toBe(true);
+      }
+    }
+  });
+
   it("linesOf gives every line an id", () => {
     for (const s of CHUNK_SETS) {
       const lines = linesOf(s);

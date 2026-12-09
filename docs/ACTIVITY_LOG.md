@@ -43,7 +43,7 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   `grammarTopics`, 🧱 Sätze and 👄 drills wait for the learner's photos of the grammar pages.
 
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
-  in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (the drills exist for L13–19),
+  in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (drills exist for L13–20; L20 = Satzmelodie),
   if the learner wants them.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
@@ -226,6 +226,18 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-09 – 👄 Satzmelodie und Satzakzent (Arbeitsbuch Modul 7, S. 161)
+- The learner sent the Arbeitsbuch page "Training: Aussprache – Satzmelodie, Satzakzent" and
+  asked what the rule means (explained in chat; their answers were right except "Nein." → ↘).
+- New 👄 set `aussprache-20` in 🧱 Sätze (chapter 📙 Bücher & Presse, Einheit 20): the rule
+  (↘ Aussagen/W-Fragen/Ausrufe, ↗ Ja/Nein-Fragen/Nachfragen, → the sentence goes on, stressed
+  word), 12 own sentences and a 6-line dialogue "Was liest du gerade?".
+- New optional `marked` field on a 🧱 Sätze line: the sentence with ↘ ↗ → and the stressed word
+  in `**…**`. It is shown instead of `de`; 🔊 still speaks `de`, and recordings keep their id.
+  `chunks.test.js` checks that `marked` minus the marks equals `de`, ends in ↘/↗ and has a
+  stressed word.
+- Discussed, not built: melody marks on more sentences (see the reply of 2026-12-09).
 
 ### 2026-12-08 – KI-Eingang 2026-12-08 (12 searched words)
 - Per-entry result in `docs/ai-inbox/done/ki-eingang-2026-12-08.md`. 11 new cards
