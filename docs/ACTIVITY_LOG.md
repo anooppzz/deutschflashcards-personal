@@ -239,6 +239,40 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 | neu einsetzen vor Vokalen | 🃏 Lernen → 🧱 Sätze (L11 · 🏢 Firma & Produkte) → 👄 Aussprache: neu einsetzen vor Vokalen |
 | Zahlen deutlich sprechen | 🃏 Lernen → 🧱 Sätze (L12 · 🥗 Essen & Mengen) → 👄 Aussprache: Zahlen deutlich sprechen |
 
+### 2026-12-09 – 🧱 Sätze: second set for Einheit 21 (berichten, beschreiben, zeigen)
+- The learner asked for 🧱 Sätze for chapter 21. One set already existed (`staat-verwaltung`,
+  "Ausweis, Karten und Polizei", added earlier today), so this is a second one for what it
+  leaves out: `staat-verwaltung-bericht` 🕵️ "Berichten, beschreiben, zeigen" – the Kommunikation
+  boxes (Wo waren Sie? Gibt es dafür Zeugen? Können Sie … näher beschreiben? Ich kann dazu nur
+  sagen, dass … Daran kann ich mich nicht mehr erinnern.) and welcher/dieser/der da.
+  12 sentences + dialogue "Als Zeuge bei der Polizei" (8 lines, B = learner), own sentences,
+  every line with a `marked` stressed word (arrows from engine/melody.js).
+- 📍 Where to find it: 🃏 Lernen → 🧱 Sätze with 🏛️ Staat & Verwaltung selected → "Berichten,
+  beschreiben, zeigen" (next to "Ausweis, Karten und Polizei").
+- Checked at 360/390px.
+
+### 2026-12-09 – 🧱 Sätze sets for Einheit 3–12
+- The learner asked for them. Einheit 4, 8, 9, 10 already had sets (einkaufen, arzt, arbeit,
+  restaurant). Six new sets (own sentences from each chapter's words, 12 sentences + one dialogue,
+  every line `marked` with stress + melody from `engine/melody.js`):
+  `natur-ausflug` 🏞️ "Ausflug in die Natur" (E3, dialogue: Im Reisebüro) ·
+  `tourismus-besichtigen` 🧳 "Sightseeing und Meinungen" (E5, dafür/dagegen/einverstanden;
+  dialogue: Was machen wir heute?) · `veranstaltungen-verabreden` 🎭 "Sich verabreden" (E6,
+  Vorschlag, Was hältst du von …?, Ermäßigung; dialogue: Eine Verabredung am Telefon) ·
+  `gesundheit-fit` 💪 "Fit und gesund" (E7, montags/abends, An deiner Stelle …; dialogue: Was
+  machst du für deine Gesundheit?) · `firma-produkte-sprechen` 🏭 "In der Firma: Meinung und
+  Glückwünsche" (E11, Meiner Meinung nach, Ich bin froh, dass …, Herzlichen Glückwunsch; dialogue:
+  Ein Rundgang durch die Werkstatt) · `essen-gewohnheiten` 🍽️ "Was isst du gern?" (E12, wenn …
+  dann, preiswert, Komisch!; dialogue: Gäste zum Essen).
+- 🔍 Fehler-Check: "An deiner Stelle würde ich mitkommen" was flagged (mitkommen → Wohin? → Akk.).
+  "an … Stelle" is now never checked for Wo?/Wohin? (fixed phrase; "an die richtige Stelle legen"
+  is right too). Test added.
+- Every Einheit 1–24 chapter now has at least one 🧱 Sätze set. Checked at 360/390px.
+
+| Set | In the app |
+|---|---|
+| all six | 🃏 Lernen → 🧱 Sätze, with the chapter selected (L3 Natur & Tourismus, L5 Tourismus 2, L6 Veranstaltungen, L7 Gesundheit & Fitness, L11 Firma & Produkte, L12 Essen & Mengen) – or "Alle … Sets zeigen" |
+
 ### 2026-12-09 – 👄 Pronunciation drills for Lektion 21–24
 - New 🧱 Sätze sets `aussprache-21` … `aussprache-24` (own words and sentences, rules in de/en):
   z = ts (Staat & Verwaltung) · das r (Mobilität – not st/sp, the Einheit 2 drill has that) · ü und ö (Schule & Beruf) ·

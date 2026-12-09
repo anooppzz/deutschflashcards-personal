@@ -134,6 +134,8 @@ describe("two-way prepositions and endings without an article", () => {
     expect(fixes("Jemand ist in unsere Wohnung eingebrochen.", "kasus")).toEqual([]);
     // adjectives with a fixed preposition: eifersüchtig auf + Akk.
     expect(fixes("Mein Bruder ist eifersüchtig auf das Baby.", "kasus")).toEqual([]);
+    // „an deiner Stelle“ (if I were you) is a fixed phrase
+    expect(fixes("An deiner Stelle würde ich mitkommen.", "kasus")).toEqual([]);
   });
   it("adjective endings without an article", () => {
     expect(fixes("Heute ist schön Wetter.", "adj-endung")).toEqual(["schönes"]);
