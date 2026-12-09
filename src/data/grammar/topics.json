@@ -463,6 +463,33 @@
         ]
       },
       {
+        "type": "table",
+        "id": "unser-euer-ihr",
+        "book": "Menschen A2 · Einheit 1 · S. 14",
+        "title": {"de": "Possessivartikel unser/euer/ihr/Ihr", "en": "Possessive articles our / your (pl.) / their / your (formal)"},
+        "head": ["wir", "ihr", {"de": "sie (Plural)", "en": "sie (plural)"}, {"de": "Sie (höflich)", "en": "Sie (formal)"}],
+        "rows": [
+          ["unser", "euer", "ihr", "Ihr Opa"],
+          ["unser", "euer", "ihr", "Ihr Baby"],
+          ["unser**e**", "eur**e**", "ihr**e**", "Ihr**e** Tante"],
+          ["unser**e**", "eur**e**", "ihr**e**", "Ihr**e** Neffen"]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "unser, euer, ihr, Ihr im Satz", "en": "unser, euer, ihr, Ihr in a sentence"},
+        "items": [
+          {"t": "Das ist **unser** Opa. Er ist schon 90.", "en": "That's our grandpa. He's already 90."},
+          {"t": "Kinder, ist das **eure** Tante?", "en": "Children, is that your aunt?"},
+          {"t": "Die Kinder besuchen **ihre** Cousine in Hamburg.", "en": "The children are visiting their cousin in Hamburg."},
+          {"t": "Frau Berger, ist das **Ihr** Baby?", "en": "Mrs Berger, is that your baby?"},
+          {
+            "de": "**euer** verliert sein zweites e, sobald eine Endung kommt: euer Opa, aber eur**e** Tante, eur**en** Opa (darum schreibt das Buch „eu(e)r-“).",
+            "en": "**euer** loses its second e as soon as an ending comes: euer Opa, but eur**e** Tante, eur**en** Opa (that's why the book writes \"eu(e)r-\")."
+          }
+        ]
+      },
+      {
         "type": "points",
         "title": {"de": "Schritt 2: Welcher Fall?", "en": "Step 2: Which case?"},
         "items": [
@@ -486,13 +513,29 @@
       },
       {
         "type": "table",
-        "title": {"de": "Schritt 3: Die Endung (Genus + Fall)", "en": "Step 3: The ending (gender + case)"},
+        "id": "nom-akk-dat",
+        "book": "Menschen A2 · Einheit 1 · S. 12 und 14",
+        "title": {"de": "Schritt 3: Possessivartikel im Nominativ, Akkusativ und Dativ", "en": "Step 3: Possessive articles in the nominative, accusative and dative"},
         "head": ["", "Nom.", "Akk.", "Dat."],
         "rows": [
           [{"de": "der (m)", "en": "der (m)"}, "mein", "mein**en**", "mein**em**"],
           [{"de": "die (f)", "en": "die (f)"}, "mein**e**", "mein**e**", "mein**er**"],
           [{"de": "das (n)", "en": "das (n)"}, "mein", "mein", "mein**em**"],
           [{"de": "die (Pl.)", "en": "die (pl.)"}, "mein**e**", "mein**e**", "mein**en** + -n"]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "Das ist – Siehst du? – mit: die drei Fälle im Satz", "en": "That is – Do you see? – with: the three cases in a sentence"},
+        "items": [
+          {"t": "Das ist **mein** Opa. Siehst du **meinen** Opa? Ich spiele oft mit **meinem** Opa Karten.", "en": "That's my grandpa. Do you see my grandpa? I often play cards with my grandpa."},
+          {"t": "Das ist **mein** Baby. Siehst du **mein** Baby? Ich gehe mit **meinem** Baby spazieren.", "en": "That's my baby. Do you see my baby? I go for a walk with my baby."},
+          {"t": "Das ist **meine** Tante. Siehst du **meine** Tante? Ich telefoniere oft mit **meiner** Tante.", "en": "That's my aunt. Do you see my aunt? I often talk on the phone with my aunt."},
+          {"t": "Das sind **meine** Neffen. Siehst du **meine** Neffen? Ich gehe mit **meinen** Neffen ins Kino.", "en": "Those are my nephews. Do you see my nephews? I'm going to the cinema with my nephews."},
+          {
+            "de": "Auch so: dein-, sein-, ihr-, unser-, eu(e)r-, ihr-, Ihr-. Nur **mein**, **dein**, **sein** … wechseln, die Endung bleibt.",
+            "en": "The same for: dein-, sein-, ihr-, unser-, eu(e)r-, ihr-, Ihr-. Only **mein**, **dein**, **sein** … change, the ending stays."
+          }
         ]
       },
       {
@@ -4965,7 +5008,9 @@
       },
       {
         "type": "table",
-        "title": {"de": "Der Reihe nach erzählen", "en": "Telling things in order"},
+        "id": "reihenfolge",
+        "book": "Menschen A2 · Einheit 1 · S. 14",
+        "title": {"de": "Reihenfolge angeben: zuerst – dann – danach – zum Schluss", "en": "Saying the order: first – then – after that – finally"},
         "head": [{"de": "Wort", "en": "Word"}, {"de": "Englisch", "en": "English"}, {"de": "Beispiel", "en": "Example"}],
         "rows": [
           ["zuerst", "first", "Zuerst **frühstücke** ich."],
@@ -5530,6 +5575,35 @@
       },
       {
         "type": "table",
+        "id": "mit-dativ-und-akkusativ",
+        "book": "Menschen A2 · Einheit 2 · S. 16 und 18",
+        "title": {"de": "Wechselpräpositionen mit Dativ und Akkusativ", "en": "Two-way prepositions with dative and accusative"},
+        "head": [
+          "",
+          {"de": "Wohin stellen / legen / hängen? + Akk.", "en": "Where to? put / lay / hang + acc."},
+          {"de": "Wo steht / liegt / hängt? + Dat.", "en": "Where? stands / lies / hangs + dat."}
+        ],
+        "rows": [
+          [{"de": "der Tisch", "en": "der Tisch (table)"}, "auf **den** / **einen** Tisch", "auf **dem** / **einem** Tisch"],
+          [{"de": "das Regal", "en": "das Regal (shelf)"}, "auf **das** / **ein** Regal", "auf **dem** / **einem** Regal"],
+          [{"de": "die Wand", "en": "die Wand (wall)"}, "vor **die** / **eine** Wand", "vor **der** / **einer** Wand"],
+          [{"de": "die Türen (Pl.)", "en": "die Türen (doors, pl.)"}, "zwischen **die** / zwei Türen", "zwischen **den** / zwei Türen"]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "Auch so bei: an, neben, hinter, über, unter, in", "en": "The same with: an, neben, hinter, über, unter, in"},
+        "items": [
+          {"t": "Ich stelle die Vase auf **den** Tisch. – Jetzt steht die Vase auf **dem** Tisch.", "en": "I put the vase on the table. – Now the vase is standing on the table."},
+          {"t": "Sie legt ein Kissen auf **ein** Regal. – Das Kissen liegt auf **einem** Regal.", "en": "She puts a cushion on a shelf. – The cushion is lying on a shelf."},
+          {"t": "Wir hängen den Spiegel an **die** Wand. – Der Spiegel hängt an **der** Wand.", "en": "We hang the mirror on the wall. – The mirror is hanging on the wall."},
+          {"t": "Er stellt den Schrank zwischen **die** Fenster. – Der Schrank steht zwischen **den** Fenstern.", "en": "He puts the wardrobe between the windows. – The wardrobe is standing between the windows."},
+          {"de": "Im Plural ohne Artikel: zwischen zwei Türen (Wohin? und Wo? sehen gleich aus).", "en": "In the plural without an article: zwischen zwei Türen (between two doors – where to? and where? look the same)."},
+          {"de": "Kurzformen: in dem = **im**, an dem = **am** (und in das = **ins**, an das = **ans**).", "en": "Kurzformen (short forms): in dem = **im**, an dem = **am** (and in das = **ins**, an das = **ans**)."}
+        ]
+      },
+      {
+        "type": "table",
         "head": [{"de": "Frage", "en": "Question"}, {"de": "Fall", "en": "Case"}, {"de": "Beispiel", "en": "Example"}],
         "rows": [
           [
@@ -5557,6 +5631,7 @@
       },
       {
         "type": "table",
+        "id": "verbpaare",
         "title": {"de": "Verbpaare", "en": "Verb pairs"},
         "head": [{"de": "Wo? + Dativ", "en": "Wo? + dative"}, {"de": "Wohin? + Akkusativ", "en": "Wohin? + accusative"}],
         "rows": [

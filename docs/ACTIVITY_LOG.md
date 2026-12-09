@@ -39,8 +39,9 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **Einheit 1–2 grammar (2026-12-08):** the chapters exist (words + Lesen). Their 📌
-  `grammarTopics`, 🧱 Sätze and 👄 drills wait for the learner's photos of the grammar pages.
+- [ ] **Einheit 1–2 follow-ups (2026-12-09):** grammar, 📌 links and 🧱 Sätze are in (see the log).
+  Still open: 👄 pronunciation drills for Einheit 1–2 (the photographed pages had none), and
+  Einheit 2's Kommunikation page numbers if the learner wants them (S. 18 box only seen).
 
 - [ ] **Lektion 20–24 follow-ups (2026-12-02):** the chapters, grammar and Lesen texts are
   in. Still open: 🧱 Sätze sets and 👄 pronunciation drills for L20–24 (drills exist for L13–20; L20 = Satzmelodie),
@@ -226,6 +227,44 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-09 – Einheit 1 + 2 grammar boxes (Menschen A2 S. 12, 14, 16, 18)
+- From the learner's 4 photos (Einheit 1: S. 12 + 14, Einheit 2: S. 16 + 18). Compared with the
+  app: both topics existed, so the book boxes went **into** them with `id` + 📗 `book` labels:
+  - **Possessivartikel** (`possessivartikel`): new table **"Possessivartikel unser/euer/ihr/Ihr"**
+    (`#unser-euer-ihr`, S. 14: wir/ihr/sie/Sie × Opa, Baby, Tante, Neffen) + bullets with own
+    sentences and the eu(e)r- note; "Schritt 3" renamed to the book's **"Possessivartikel im
+    Nominativ, Akkusativ und Dativ"** (`#nom-akk-dat`, S. 12 und 14) + a bullet list "Das ist –
+    Siehst du? – mit" (one row per gender, like the book's Das ist/Siehst du/mit … columns).
+  - **Wechselpräpositionen** (`wechselpraepositionen`): new table **"Wechselpräpositionen mit Dativ
+    und Akkusativ"** (`#mit-dativ-und-akkusativ`, S. 16 und 18: definite **and** indefinite
+    article, Tisch/Regal/Wand/Türen) + bullets "Auch so bei: an, neben, hinter, über, unter, in"
+    (own Wohin/Wo pairs, zwischen zwei Türen, in dem = im, an dem = am). "Verbpaare" got `#verbpaare`.
+  - **Reihenfolge angeben** (Kommunikation S. 14): the "Der Reihe nach erzählen" table in
+    `konnektoren-adverbien` now carries the book title (`#reihenfolge`).
+- 📌 `grammarTopics`: kindheit → possessivartikel#unser-euer-ihr, #nom-akk-dat,
+  konnektoren-adverbien#reihenfolge; einrichtung → wechselpraepositionen#mit-dativ-und-akkusativ,
+  #verbpaare.
+- ✏️ Üben: possessivartikel +4 (euer, unsere, ihrem, meinen → 24), wechselpraepositionen +5
+  (indefinite article and plural: eine, einem, die, den, die → 15).
+- 🧱 Sätze from the Kommunikation boxes (own sentences, with `marked` stress + melody):
+  🧸 `kindheit-erzaehlen` "Familiengeschichten erzählen" (über Berufe sprechen, Familiengeschichten
+  erzählen, Reihenfolge angeben; dialogue "Ein altes Familienfoto") and 🪑 `einrichtung-tipps`
+  "Einrichtungstipps geben" (nicht/nur …, sonst …, dann sieht man …, Vorsicht mit …; dialogue
+  "Hilfe beim Umzug").
+- No new cards: the pages have no word list (Opa, Baby, Tante, Neffe, Tisch, Regal, Wand, Tür are
+  already cards). Learner's handwritten answers on the photos: all right (euer, mein, seine,
+  seinem; den, ein, eine, die; the crossed-out den/ein/eine).
+- Checked at 360/390px: no sideways scroll.
+
+| Book box | In the app |
+|---|---|
+| E1 S. 12/14 Possessivartikel im Nominativ, Akkusativ und Dativ | 📖 Grammatik → Possessivartikel → Schritt 3 (📌 in L1 · 🧸 Familie & Kindheit) |
+| E1 S. 14 Possessivartikel unser/euer/ihr/Ihr | 📖 Grammatik → Possessivartikel, 2nd box |
+| E1 S. 14 Kommunikation: Berufe, Familiengeschichten | 🃏 Lernen → 🧱 Sätze → 🧸 Familiengeschichten erzählen |
+| E1 S. 14 Reihenfolge angeben | 📖 Grammatik → deshalb, sonst, dann, danach → Reihenfolge angeben |
+| E2 S. 16/18 Wechselpräpositionen mit Dativ und Akkusativ | 📖 Grammatik → Wechselpräpositionen, 2nd box (📌 in L2 · 🪑 Einrichtung & Umzug) |
+| E2 S. 18 Einrichtungstipps geben | 🃏 Lernen → 🧱 Sätze → 🪑 Einrichtungstipps geben |
 
 ### 2026-12-09 – 🧱 Sätze single sentences: the stressed word too
 - The 173 single sentences of the 15 🧱 Sätze sets got a hand-picked `marked` line (one stressed

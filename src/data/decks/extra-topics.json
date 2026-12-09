@@ -8222,6 +8222,11 @@
     "label": "Familie & Kindheit",
     "added": "2026-12-08",
     "note": "Verwandte, Kindheit und Jugend · am Anfang, am Ende, zum Schluss",
+    "grammarTopics": [
+      "possessivartikel#unser-euer-ihr",
+      "possessivartikel#nom-akk-dat",
+      "konnektoren-adverbien#reihenfolge"
+    ],
     "alsoCards": [
       "ki-eingang::die Geschichte",
       "ki-eingang::die Sache",
@@ -8640,6 +8645,10 @@
     "label": "Einrichtung & Umzug",
     "added": "2026-12-08",
     "note": "Möbel, Geräte, Zimmer · stellen/stehen, legen/liegen, hängen",
+    "grammarTopics": [
+      "wechselpraepositionen#mit-dativ-und-akkusativ",
+      "wechselpraepositionen#verbpaare"
+    ],
     "alsoCards": [
       "hotel::der Fernseher",
       "irregular::hängen",

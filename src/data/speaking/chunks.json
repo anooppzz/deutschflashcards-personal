@@ -915,6 +915,262 @@
   ]
  },
  {
+  "key": "kindheit-erzaehlen",
+  "deck": "kindheit",
+  "icon": "🧸",
+  "title": "Familiengeschichten erzählen",
+  "en": "Telling family stories",
+  "sentences": [
+   {
+    "de": "Habe ich euch schon von meinem Onkel erzählt?",
+    "en": "Have I told you about my uncle yet?",
+    "marked": "Habe ich euch schon von meinem **Onkel** erzählt? ↗"
+   },
+   {
+    "de": "Mein Großvater war Bäcker, und mein Vater ist auch Bäcker.",
+    "en": "My grandfather was a baker, and my father is a baker too.",
+    "marked": "Mein Großvater war Bäcker, → und mein Vater ist **auch** Bäcker. ↘"
+   },
+   {
+    "de": "Ich möchte auf keinen Fall Bäcker werden.",
+    "en": "I definitely don't want to become a baker.",
+    "marked": "Ich möchte auf **keinen** Fall Bäcker werden. ↘"
+   },
+   {
+    "de": "Mir dauert die Ausbildung zu lange.",
+    "en": "The training takes too long for me.",
+    "marked": "Mir dauert die Ausbildung zu **lange**. ↘"
+   },
+   {
+    "de": "Meine Tante war schon verrückt, aber sehr nett.",
+    "en": "My aunt was really crazy, but very nice.",
+    "marked": "Meine Tante war schon verrückt, → aber sehr **nett**. ↘"
+   },
+   {
+    "de": "Als Kind ist mein Bruder immer auf Bäume geklettert.",
+    "en": "As a child my brother always climbed trees.",
+    "marked": "Als Kind ist mein Bruder immer auf **Bäume** geklettert. ↘"
+   },
+   {
+    "de": "In den Ferien habe ich oft bei meiner Oma übernachtet.",
+    "en": "In the holidays I often stayed the night at my grandma's.",
+    "marked": "In den Ferien habe ich oft bei meiner **Oma** übernachtet. ↘"
+   },
+   {
+    "de": "Mein Cousin hat immer lustige Witze erzählt.",
+    "en": "My cousin always told funny jokes.",
+    "marked": "Mein Cousin hat immer lustige **Witze** erzählt. ↘"
+   },
+   {
+    "de": "Und wisst ihr, was mein Onkel dann gemacht hat?",
+    "en": "And do you know what my uncle did then?",
+    "marked": "Und wisst ihr, → was mein **Onkel** dann gemacht hat? ↗"
+   },
+   {
+    "de": "Zuerst haben wir im Garten Fußball gespielt.",
+    "en": "First we played football in the garden.",
+    "marked": "Zuerst haben wir im Garten **Fußball** gespielt. ↘"
+   },
+   {
+    "de": "Danach sind wir alle zusammen ins Kino gegangen.",
+    "en": "After that we all went to the cinema together.",
+    "marked": "Danach sind wir alle zusammen ins **Kino** gegangen. ↘"
+   },
+   {
+    "de": "Zum Schluss hat uns mein Vater mit dem Auto abgeholt.",
+    "en": "In the end my father picked us up by car.",
+    "marked": "Zum Schluss hat uns mein Vater mit dem **Auto** abgeholt. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Ein altes Familienfoto",
+    "en": "An old family photo",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Wer ist das auf dem Foto?",
+      "en": "Who is that in the photo?",
+      "marked": "Wer ist **das** auf dem Foto? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Das ist mein Onkel. Habe ich dir schon von ihm erzählt?",
+      "en": "That's my uncle. Have I told you about him yet?",
+      "marked": "Das ist mein **Onkel**. ↘ Habe ich dir schon von ihm erzählt? ↗"
+     },
+     {
+      "who": "A",
+      "de": "Nein, noch nicht. Was war er von Beruf?",
+      "en": "No, not yet. What did he do for a living?",
+      "marked": "Nein, → noch nicht. ↘ Was war er von **Beruf**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Er war Lehrer, aber er war auch ein bisschen verrückt.",
+      "en": "He was a teacher, but he was also a bit crazy.",
+      "marked": "Er war Lehrer, → aber er war auch ein bisschen **verrückt**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Verrückt? Wie meinst du das?",
+      "en": "Crazy? What do you mean?",
+      "marked": "**Verrückt**? ↗ Wie meinst du das? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Also pass auf: Einmal hat er im Unterricht Gitarre gespielt.",
+      "en": "Well, listen: once he played the guitar in class.",
+      "marked": "Also pass auf: Einmal hat er im Unterricht **Gitarre** gespielt. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Und was ist dann passiert?",
+      "en": "And what happened then?",
+      "marked": "Und was ist **dann** passiert? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Zuerst waren alle still, und zum Schluss haben alle gesungen.",
+      "en": "First everyone was quiet, and in the end everyone sang.",
+      "marked": "Zuerst waren alle still, → und zum Schluss haben alle **gesungen**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Das ist ja eine schöne Geschichte!",
+      "en": "What a nice story!",
+      "marked": "Das ist ja eine **schöne** Geschichte! ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "einrichtung-tipps",
+  "deck": "einrichtung",
+  "icon": "🪑",
+  "title": "Einrichtungstipps geben",
+  "en": "Giving furnishing tips",
+  "sentences": [
+   {
+    "de": "Stell das Sofa nicht vor das Fenster.",
+    "en": "Don't put the sofa in front of the window.",
+    "marked": "Stell das Sofa nicht vor das **Fenster**. ↘"
+   },
+   {
+    "de": "Sonst wird das Zimmer zu dunkel.",
+    "en": "Otherwise the room gets too dark.",
+    "marked": "Sonst wird das Zimmer zu **dunkel**. ↘"
+   },
+   {
+    "de": "Stellen Sie nur ein kleines Regal in die Ecke.",
+    "en": "Only put a small shelf in the corner.",
+    "marked": "Stellen Sie nur ein kleines Regal in die **Ecke**. ↘"
+   },
+   {
+    "de": "Dann sieht man den schönen Boden.",
+    "en": "Then you can see the nice floor.",
+    "marked": "Dann sieht man den schönen **Boden**. ↘"
+   },
+   {
+    "de": "Seid vorsichtig mit dem Spiegel!",
+    "en": "Be careful with the mirror!",
+    "marked": "Seid vorsichtig mit dem **Spiegel**! ↘"
+   },
+   {
+    "de": "Vorsicht mit dem Fernseher, er ist sehr schwer!",
+    "en": "Careful with the TV, it's very heavy!",
+    "marked": "Vorsicht mit dem Fernseher, → er ist sehr **schwer**! ↘"
+   },
+   {
+    "de": "Schön ist ein großes Bild an der Wand.",
+    "en": "A big picture on the wall looks nice.",
+    "marked": "Schön ist ein großes **Bild** an der Wand. ↘"
+   },
+   {
+    "de": "Aber hängt keine Fotos über das Bett.",
+    "en": "But don't hang any photos above the bed.",
+    "marked": "Aber hängt **keine** Fotos über das Bett. ↘"
+   },
+   {
+    "de": "Leg den Teppich zwischen das Sofa und den Tisch.",
+    "en": "Put the rug between the sofa and the table.",
+    "marked": "Leg den **Teppich** zwischen das Sofa und den Tisch. ↘"
+   },
+   {
+    "de": "Wohin soll ich die Kissen legen?",
+    "en": "Where should I put the cushions?",
+    "marked": "Wohin soll ich die **Kissen** legen? ↘"
+   },
+   {
+    "de": "Die Kissen liegen jetzt auf dem Sofa.",
+    "en": "The cushions are on the sofa now.",
+    "marked": "Die Kissen liegen jetzt auf dem **Sofa**. ↘"
+   },
+   {
+    "de": "Der Schreibtisch steht am Fenster, da ist es schön hell.",
+    "en": "The desk is by the window, it's nice and bright there.",
+    "marked": "Der Schreibtisch steht am Fenster, → da ist es schön **hell**. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Hilfe beim Umzug",
+    "en": "Helping with the move",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Wohin soll ich den Schreibtisch stellen?",
+      "en": "Where should I put the desk?",
+      "marked": "Wohin soll ich den **Schreibtisch** stellen? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Stell ihn ans Fenster. Dann hast du viel Licht.",
+      "en": "Put it by the window. Then you'll have lots of light.",
+      "marked": "Stell ihn ans **Fenster**. ↘ Dann hast du viel Licht. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Und das Regal? Neben die Tür?",
+      "en": "And the shelf? Next to the door?",
+      "marked": "Und das **Regal**? ↗ Neben die Tür? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Nein, stell es lieber in die Ecke. Sonst geht die Tür nicht mehr auf.",
+      "en": "No, better put it in the corner. Otherwise the door won't open any more.",
+      "marked": "Nein, → stell es lieber in die **Ecke**. ↘ Sonst geht die Tür nicht mehr auf. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Gute Idee. Und wo hänge ich den Spiegel auf?",
+      "en": "Good idea. And where do I hang up the mirror?",
+      "marked": "Gute Idee. ↘ Und wo hänge ich den **Spiegel** auf? ↘"
+     },
+     {
+      "who": "B",
+      "de": "An die Wand über den Schreibtisch. Aber Vorsicht, er ist schwer!",
+      "en": "On the wall above the desk. But careful, it's heavy!",
+      "marked": "An die Wand über den Schreibtisch. ↘ Aber Vorsicht, → er ist **schwer**! ↘"
+     },
+     {
+      "who": "A",
+      "de": "Kein Problem. Jetzt sieht das Zimmer richtig schön aus!",
+      "en": "No problem. Now the room looks really nice!",
+      "marked": "Kein Problem. ↘ Jetzt sieht das Zimmer richtig **schön** aus! ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ja, wirklich. Jetzt fehlen nur noch ein paar Bilder.",
+      "en": "Yes, really. Now we're only missing a few pictures.",
+      "marked": "Ja, → wirklich. ↘ Jetzt fehlen nur noch ein paar **Bilder**. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "key": "arbeit",
   "deck": "arbeitsleben",
   "icon": "💼",
