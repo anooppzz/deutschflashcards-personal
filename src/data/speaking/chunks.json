@@ -2401,6 +2401,131 @@
   ]
  },
  {
+  "key": "staat-verwaltung-bericht",
+  "deck": "staat-verwaltung",
+  "icon": "🕵️",
+  "title": "Berichten, beschreiben, zeigen",
+  "en": "Reporting, describing, pointing",
+  "sentences": [
+   {
+    "de": "Wo waren Sie gestern Abend um neun Uhr?",
+    "en": "Where were you yesterday evening at nine o'clock?",
+    "marked": "Wo waren Sie gestern Abend um **neun** Uhr? ↘"
+   },
+   {
+    "de": "Ich war den ganzen Abend zu Hause.",
+    "en": "I was at home all evening.",
+    "marked": "Ich war den ganzen Abend zu **Hause**. ↘"
+   },
+   {
+    "de": "Gibt es dafür Zeugen?",
+    "en": "Is there anyone who can confirm that?",
+    "marked": "Gibt es dafür **Zeugen**? ↗"
+   },
+   {
+    "de": "Erzählen Sie doch mal, was passiert ist.",
+    "en": "Go on, tell me what happened.",
+    "marked": "Erzählen Sie doch mal, → was **passiert** ist. ↘"
+   },
+   {
+    "de": "Können Sie den Mann näher beschreiben?",
+    "en": "Can you describe the man in more detail?",
+    "marked": "Können Sie den Mann näher **beschreiben**? ↗"
+   },
+   {
+    "de": "Er war groß, schmal und hatte eine dunkle Jacke an.",
+    "en": "He was tall, slim and wearing a dark jacket.",
+    "marked": "Er war groß, → schmal und hatte eine **dunkle** Jacke an. ↘"
+   },
+   {
+    "de": "Ich kann dazu nur sagen, dass er sehr schnell weggelaufen ist.",
+    "en": "All I can say is that he ran away very quickly.",
+    "marked": "Ich kann dazu nur sagen, → dass er sehr **schnell** weggelaufen ist. ↘"
+   },
+   {
+    "de": "Daran kann ich mich leider nicht mehr erinnern.",
+    "en": "Unfortunately I can't remember that any more.",
+    "marked": "Daran kann ich mich leider nicht mehr **erinnern**. ↘"
+   },
+   {
+    "de": "Fassen Sie bitte nichts an!",
+    "en": "Please don't touch anything!",
+    "marked": "Fassen Sie bitte **nichts** an! ↘"
+   },
+   {
+    "de": "Welchen Mann meinen Sie?",
+    "en": "Which man do you mean?",
+    "marked": "Welchen **Mann** meinen Sie? ↘"
+   },
+   {
+    "de": "Den da, mit der blauen Mütze.",
+    "en": "That one, with the blue cap.",
+    "marked": "Den da, → mit der **blauen** Mütze. ↘"
+   },
+   {
+    "de": "Dieser Ausweis gehört mir nicht.",
+    "en": "This ID isn't mine.",
+    "marked": "Dieser Ausweis gehört **mir** nicht. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Als Zeuge bei der Polizei",
+    "en": "At the police as a witness",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Erzählen Sie doch mal, was Sie gestern gesehen haben.",
+      "en": "Tell me what you saw yesterday.",
+      "marked": "Erzählen Sie doch mal, → was Sie gestern **gesehen** haben. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Gegen zehn Uhr stand ein Mann vor dem Haus meiner Nachbarn.",
+      "en": "At about ten o'clock a man was standing in front of my neighbours' house.",
+      "marked": "Gegen zehn Uhr stand ein **Mann** vor dem Haus meiner Nachbarn. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Können Sie ihn näher beschreiben?",
+      "en": "Can you describe him in more detail?",
+      "marked": "Können Sie ihn **näher** beschreiben? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Er war ungefähr dreißig und hatte eine große Tasche dabei.",
+      "en": "He was about thirty and had a big bag with him.",
+      "marked": "Er war ungefähr dreißig und hatte eine große **Tasche** dabei. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Welchen meinen Sie? Diesen hier auf dem Foto?",
+      "en": "Which one do you mean? This one here in the photo?",
+      "marked": "Welchen meinen Sie? ↘ **Diesen** hier auf dem Foto? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, genau, den meine ich.",
+      "en": "Yes, exactly, that's the one I mean.",
+      "marked": "Ja, → genau, → **den** meine ich. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Wann ist er weggegangen?",
+      "en": "When did he leave?",
+      "marked": "Wann ist er **weggegangen**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Daran kann ich mich nicht mehr genau erinnern.",
+      "en": "I can't remember that exactly any more.",
+      "marked": "Daran kann ich mich nicht mehr **genau** erinnern. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "key": "mobilitaet",
   "deck": "mobilitaet",
   "icon": "🚲",

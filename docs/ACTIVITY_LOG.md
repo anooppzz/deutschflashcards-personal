@@ -220,6 +220,18 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 🧱 Sätze: second set for Einheit 21 (berichten, beschreiben, zeigen)
+- The learner asked for 🧱 Sätze for chapter 21. One set already existed (`staat-verwaltung`,
+  "Ausweis, Karten und Polizei", added earlier today), so this is a second one for what it
+  leaves out: `staat-verwaltung-bericht` 🕵️ "Berichten, beschreiben, zeigen" – the Kommunikation
+  boxes (Wo waren Sie? Gibt es dafür Zeugen? Können Sie … näher beschreiben? Ich kann dazu nur
+  sagen, dass … Daran kann ich mich nicht mehr erinnern.) and welcher/dieser/der da.
+  12 sentences + dialogue "Als Zeuge bei der Polizei" (8 lines, B = learner), own sentences,
+  every line with a `marked` stressed word (arrows from engine/melody.js).
+- 📍 Where to find it: 🃏 Lernen → 🧱 Sätze with 🏛️ Staat & Verwaltung selected → "Berichten,
+  beschreiben, zeigen" (next to "Ausweis, Karten und Polizei").
+- Checked at 360/390px.
+
 ### 2026-12-09 – 👄 Pronunciation drills for Lektion 21–24
 - New 🧱 Sätze sets `aussprache-21` … `aussprache-24` (own words and sentences, rules in de/en):
   z = ts (Staat & Verwaltung) · das r (Mobilität – not st/sp, the Einheit 2 drill has that) · ü und ö (Schule & Beruf) ·
