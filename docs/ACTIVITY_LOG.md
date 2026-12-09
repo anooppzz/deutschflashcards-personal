@@ -241,6 +241,23 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   end of a clause (… in unsere Wohnung eingebrochen) is no longer guessed as Wo? → Dativ.
 - Still open from the L20–24 follow-ups: 👄 pronunciation drills for L21–24.
 
+### 2026-12-09 – Grammatik aktiv Kap. 20 (welcher/dieser) for Einheit 21
+- The learner sent Grammatik aktiv S. 52 ("Welcher? – Dieser! Artikel: interrogativ und
+  demonstrativ") plus Menschen A2 S. 116 and 118 (Einheit 21 grammar boxes, already in the app).
+- Topic `welcher-dieser` got three new parts after the Dativ table: a table
+  "Artikel: interrogativ und demonstrativ (Grammatik aktiv, Kap. 20)" (id
+  `artikel-interrogativ-demonstrativ`: dieser + noun in Nom/Akk/Dat for m/n/f/Pl, incl. diesen
+  Leute**n**), bullets "Die Endung kommt vom Artikel" (id `endung-wie-artikel`) and a ⚠ warning
+  (mit diesen Leuten ✅ vs mit denen Leuten ❌). Own example sentences; the book's exercises not copied.
+- 6 new ✏️ Üben questions (16 now). Chapter `staat-verwaltung` → 📌 shows the new table.
+- Fixed `book` labels: the Einheit 21 sections (3 welcher-dieser tables + "Verb lassen") said
+  "S. 52" (the Grammatik aktiv page); the photos show Menschen A2 S. 116 and 118.
+- Learner's own answers on the photos (S. 52 ex. 1 + 2, S. 116 box): all correct.
+- No new cards (grammar page, no word list).
+- 📍 Where to find it: Grammatik aktiv S. 52 table → 📖 Grammatik → "Welcher? – Dieser. / Der da."
+  → "Artikel: interrogativ und demonstrativ" (also 📌 in 🏛️ Staat & Verwaltung; 🔍 "interrogativ").
+- Checked at 360/390px.
+
 ### 2026-12-09 – 🧱 Sätze single sentences: the stressed word too
 - The 173 single sentences of the 15 🧱 Sätze sets got a hand-picked `marked` line (one stressed
   word per sentence, arrows from the rules), like the dialogues. Every line of the 15 sets now has one (the L13–19 👄 word drills have none – they train other sounds).
