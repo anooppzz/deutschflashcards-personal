@@ -2912,6 +2912,696 @@
   "dialogues": []
  },
  {
+  "key": "aussprache-3",
+  "deck": "natur-tourismus",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: pf und f",
+  "en": "Pronunciation: pf and f",
+  "rules": [
+   {
+    "de": "pf: Erst p, dann sofort f – beide hört man: Pflanze, Pferd, Kopf.",
+    "en": "pf: first p, then straight into f – you hear both."
+   },
+   {
+    "de": "f, v und ph klingen gleich wie f: Fahrt, Vogel, Foto.",
+    "en": "f, v and ph all sound like f."
+   },
+   {
+    "de": "Achtung: Pferd ist nicht fährt! Mit p: das Tier – ohne p: Der Zug fährt.",
+    "en": "Watch out: Pferd (horse) is not fährt (goes) – the p makes the difference."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Pflanze.",
+    "en": "The plant."
+   },
+   {
+    "de": "Das Pferd.",
+    "en": "The horse."
+   },
+   {
+    "de": "Das Dorf.",
+    "en": "The village."
+   },
+   {
+    "de": "Die Luft.",
+    "en": "The air."
+   },
+   {
+    "de": "Der Vogel.",
+    "en": "The bird."
+   },
+   {
+    "de": "Pferd – fährt.",
+    "en": "horse – goes (pf – f)"
+   },
+   {
+    "de": "Pfund – Fund.",
+    "en": "pound – find (pf – f)"
+   },
+   {
+    "de": "Im Dorf gibt es viele Pferde.",
+    "en": "There are lots of horses in the village."
+   },
+   {
+    "de": "Die Luft auf dem Land ist frisch.",
+    "en": "The air in the country is fresh."
+   },
+   {
+    "de": "Auf dem Fensterbrett stehen viele Pflanzen.",
+    "en": "There are lots of plants on the windowsill."
+   },
+   {
+    "de": "Der Ausflug mit den Pferden hat viel Spaß gemacht.",
+    "en": "The trip with the horses was great fun."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-4",
+  "deck": "lebensmittel-einkaufen",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: ei und ie",
+  "en": "Pronunciation: ei and ie",
+  "rules": [
+   {
+    "de": "ei (auch ai) klingt wie das englische „eye“: Ei, drei, Mai.",
+    "en": "ei (also ai) sounds like English „eye“."
+   },
+   {
+    "de": "ie ist ein langes i, wie englisch „bee“: Bier, vier, lieber.",
+    "en": "ie is a long i, like English „bee“."
+   },
+   {
+    "de": "Tipp: Man spricht den zweiten Buchstaben – ei = „ai“, ie = „ii“.",
+    "en": "Tip: say the second letter – ei sounds like English i, ie like English e."
+   },
+   {
+    "de": "Achtung: Die Bedeutung ändert sich: Wein – Wien.",
+    "en": "Watch out: mixing them changes the word: Wein (wine) – Wien (Vienna)."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Das Ei.",
+    "en": "The egg."
+   },
+   {
+    "de": "Das Bier.",
+    "en": "The beer."
+   },
+   {
+    "de": "Der Einkaufszettel.",
+    "en": "The shopping list."
+   },
+   {
+    "de": "Wein – Wien.",
+    "en": "wine – Vienna (ei – ie)"
+   },
+   {
+    "de": "Drei – vier.",
+    "en": "three – four (ei – ie)"
+   },
+   {
+    "de": "Leider – lieber.",
+    "en": "unfortunately – rather (ei – ie)"
+   },
+   {
+    "de": "Ich brauche zwei Eier und vier Bananen.",
+    "en": "I need two eggs and four bananas."
+   },
+   {
+    "de": "Schreib bitte Reis auf den Einkaufszettel!",
+    "en": "Please put rice on the shopping list!"
+   },
+   {
+    "de": "Der Quark hier ist leider nicht fettarm.",
+    "en": "Unfortunately the quark here isn't low-fat."
+   },
+   {
+    "de": "Trinkst du lieber Bier oder Wein?",
+    "en": "Do you prefer beer or wine?"
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-5",
+  "deck": "tourismus2",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: au, eu und äu",
+  "en": "Pronunciation: au, eu and äu",
+  "rules": [
+   {
+    "de": "au klingt wie englisch „how“: Mauer, Haus, Auto.",
+    "en": "au sounds like English „how“."
+   },
+   {
+    "de": "eu und äu klingen gleich, wie englisch „boy“: Euro, freuen, Häuser.",
+    "en": "eu and äu sound the same, like English „boy“."
+   },
+   {
+    "de": "äu kommt oft von au: das Haus – die Häuser, der Traum – träumen.",
+    "en": "äu often comes from au: Haus – Häuser."
+   },
+   {
+    "de": "Achtung: ou in Tourist ist ein langes u: Tourist, Tour.",
+    "en": "Watch out: ou in Tourist is a long u."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Mauer.",
+    "en": "The wall."
+   },
+   {
+    "de": "Die Unterkunft.",
+    "en": "The accommodation."
+   },
+   {
+    "de": "Der Reiseführer.",
+    "en": "The guidebook."
+   },
+   {
+    "de": "Der Tourist.",
+    "en": "The tourist."
+   },
+   {
+    "de": "Haus – Häuser.",
+    "en": "house – houses (au – äu)"
+   },
+   {
+    "de": "Traum – träumen.",
+    "en": "dream – to dream (au – äu)"
+   },
+   {
+    "de": "Ich freue mich auf den Urlaub.",
+    "en": "I'm looking forward to the holiday."
+   },
+   {
+    "de": "Die alten Häuser sind wirklich schön.",
+    "en": "The old houses are really beautiful."
+   },
+   {
+    "de": "Neun Euro für eine Führung? Das ist teuer!",
+    "en": "Nine euros for a tour? That's expensive!"
+   },
+   {
+    "de": "Die Touristen laufen an der Mauer entlang.",
+    "en": "The tourists walk along the wall."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-6",
+  "deck": "veranstaltungen",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: trennbare Verben",
+  "en": "Pronunciation: stress in separable verbs",
+  "rules": [
+   {
+    "de": "Trennbare Verben: Das Präfix ist betont: MITkommen, STATTfinden, VORschlagen.",
+    "en": "Separable verbs: the prefix is stressed."
+   },
+   {
+    "de": "Untrennbare Verben (be-, er-, ver-, ent- …): Das Verb ist betont: verABreden, erLEben.",
+    "en": "Inseparable verbs (be-, er-, ver-, ent- …): the verb part is stressed."
+   },
+   {
+    "de": "Im Satz bleibt das Präfix betont, auch am Ende: Kommst du MIT?",
+    "en": "In a sentence the prefix keeps the stress, even at the end."
+   },
+   {
+    "de": "Große Buchstaben = betont (nur hier in den Regeln).",
+    "en": "Capitals show the stressed syllable (only here in the rules)."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Mitkommen.",
+    "en": "to come along"
+   },
+   {
+    "de": "Stattfinden.",
+    "en": "to take place"
+   },
+   {
+    "de": "Vorschlagen.",
+    "en": "to suggest"
+   },
+   {
+    "de": "Hinfahren.",
+    "en": "to go there"
+   },
+   {
+    "de": "Verabreden.",
+    "en": "to arrange to meet"
+   },
+   {
+    "de": "Erleben.",
+    "en": "to experience"
+   },
+   {
+    "de": "Kommst du mit?",
+    "en": "Are you coming along?"
+   },
+   {
+    "de": "Das Festival findet im Juli statt.",
+    "en": "The festival takes place in July."
+   },
+   {
+    "de": "Ich schlage vor, wir fahren zusammen hin.",
+    "en": "I suggest we go there together."
+   },
+   {
+    "de": "Wir verabreden uns für Samstag.",
+    "en": "We're arranging to meet on Saturday."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-7",
+  "deck": "gesundheit-fitness",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: das leise e",
+  "en": "Pronunciation: the weak e",
+  "rules": [
+   {
+    "de": "In -e, -en und -el am Wortende ist das e kurz und leise: Nudel, wiegen, Stelle.",
+    "en": "In -e, -en and -el at the end, the e is short and weak, like the a in English „sofa“."
+   },
+   {
+    "de": "Bei -en hört man oft fast kein e: trainier'n, wieg'n, abnehm'n.",
+    "en": "In -en you often hear almost no e."
+   },
+   {
+    "de": "Auch ge- und be- sind unbetont: Gesundheit, Gewicht, bekommen.",
+    "en": "ge- and be- are unstressed too."
+   },
+   {
+    "de": "Achtung: Das e nicht wie „ee“ sprechen – sonst klingt das Wort falsch betont.",
+    "en": "Watch out: don't say a full „ee“ – the word then sounds wrongly stressed."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Nudel.",
+    "en": "The noodle."
+   },
+   {
+    "de": "Das Gewicht.",
+    "en": "The weight."
+   },
+   {
+    "de": "Die Gesundheit.",
+    "en": "The health."
+   },
+   {
+    "de": "Wiegen.",
+    "en": "to weigh"
+   },
+   {
+    "de": "Trainieren.",
+    "en": "to train"
+   },
+   {
+    "de": "Abnehmen.",
+    "en": "to lose weight"
+   },
+   {
+    "de": "Ich möchte ein bisschen abnehmen.",
+    "en": "I'd like to lose a little weight."
+   },
+   {
+    "de": "Wir trainieren zweimal in der Woche.",
+    "en": "We train twice a week."
+   },
+   {
+    "de": "Morgens esse ich keine Nudeln.",
+    "en": "I don't eat pasta in the morning."
+   },
+   {
+    "de": "An deiner Stelle würde ich mich ausruhen.",
+    "en": "If I were you, I'd have a rest."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-8",
+  "deck": "unfall-notfall",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: ng und nk",
+  "en": "Pronunciation: ng and nk",
+  "rules": [
+   {
+    "de": "ng ist ein Laut, ohne g am Ende – wie englisch „singer“, nicht „finger“: Verletzung, lang.",
+    "en": "ng is one sound with no g at the end – as in English „singer“, not „finger“."
+   },
+   {
+    "de": "nk ist ng + k: krank, danke, Krankenwagen.",
+    "en": "nk is ng + k."
+   },
+   {
+    "de": "-ung am Wortende: kurzes u + ng: Untersuchung, Wohnung.",
+    "en": "-ung at the end: a short u + ng."
+   },
+   {
+    "de": "Achtung: Kein „g“ hinterher sprechen: Verletzung, nicht Verletzung-g.",
+    "en": "Watch out: don't add a hard g after ng."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Verletzung.",
+    "en": "The injury."
+   },
+   {
+    "de": "Die Untersuchung.",
+    "en": "The examination."
+   },
+   {
+    "de": "Der Krankenwagen.",
+    "en": "The ambulance."
+   },
+   {
+    "de": "Die Krankheit.",
+    "en": "The illness."
+   },
+   {
+    "de": "Lang – krank.",
+    "en": "long – ill (ng – nk)"
+   },
+   {
+    "de": "Danke – Dank.",
+    "en": "thanks – gratitude"
+   },
+   {
+    "de": "Ich bin krank und muss zur Untersuchung.",
+    "en": "I'm ill and have to go for an examination."
+   },
+   {
+    "de": "Der Krankenwagen kommt gleich.",
+    "en": "The ambulance is coming right away."
+   },
+   {
+    "de": "Die Verletzung ist nicht schlimm.",
+    "en": "The injury isn't bad."
+   },
+   {
+    "de": "Vielen Dank für die Hilfe!",
+    "en": "Thank you very much for your help!"
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-9",
+  "deck": "arbeitsleben",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Wortakzent in Komposita",
+  "en": "Pronunciation: stress in compound nouns",
+  "rules": [
+   {
+    "de": "Komposita: Das erste Wort ist betont: MITarbeiter, JAHRzehnt, KRANkenwagen.",
+    "en": "Compound nouns: the first part gets the stress."
+   },
+   {
+    "de": "Das letzte Wort bestimmt den Artikel: das Lager + die Halle = die Lagerhalle, die Arbeit + der Platz = der Arbeitsplatz.",
+    "en": "The last part decides the article."
+   },
+   {
+    "de": "Das zweite Wort spricht man trotzdem deutlich, nur leiser.",
+    "en": "Still say the second part clearly, just less strongly."
+   },
+   {
+    "de": "Große Buchstaben = betont (nur hier in den Regeln).",
+    "en": "Capitals show the stressed syllable (only here in the rules)."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Der Mitarbeiter.",
+    "en": "The employee."
+   },
+   {
+    "de": "Das Jahrzehnt.",
+    "en": "The decade."
+   },
+   {
+    "de": "Der Arbeitsplatz.",
+    "en": "The workplace."
+   },
+   {
+    "de": "Die Lagerhalle.",
+    "en": "The warehouse."
+   },
+   {
+    "de": "Der Autohersteller.",
+    "en": "The car manufacturer."
+   },
+   {
+    "de": "Die Arbeitsbedingungen.",
+    "en": "The working conditions."
+   },
+   {
+    "de": "Die Firma hat dreihundert Mitarbeiter.",
+    "en": "The company has three hundred employees."
+   },
+   {
+    "de": "Die Lkws stehen vor der Lagerhalle.",
+    "en": "The lorries are in front of the warehouse."
+   },
+   {
+    "de": "Mein Arbeitsplatz ist im Werk.",
+    "en": "My workplace is in the factory."
+   },
+   {
+    "de": "Die Arbeitsbedingungen sind gut.",
+    "en": "The working conditions are good."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-10",
+  "deck": "restaurant",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: s, ss und ß",
+  "en": "Pronunciation: s, ss and ß",
+  "rules": [
+   {
+    "de": "s vor einem Vokal ist weich (summend, wie englisch „zoo“): Soße, Salat, Gemüse. Im Süden oft auch scharf.",
+    "en": "s before a vowel is voiced (buzzing, like English „zoo“). In the south often voiceless too."
+   },
+   {
+    "de": "ss und ß sind scharf (zischend, wie englisch „bus“): Messer, Tasse, süß.",
+    "en": "ss and ß are voiceless (hissing, like English „bus“)."
+   },
+   {
+    "de": "Nach einem kurzen Vokal schreibt man ss, nach einem langen ß: Essig, aber Soße.",
+    "en": "After a short vowel you write ss, after a long one ß."
+   },
+   {
+    "de": "Am Wortende ist s auch scharf: Glas, das, was.",
+    "en": "At the end of a word s is voiceless too."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Die Soße.",
+    "en": "The sauce."
+   },
+   {
+    "de": "Das Messer.",
+    "en": "The knife."
+   },
+   {
+    "de": "Die Tasse.",
+    "en": "The cup."
+   },
+   {
+    "de": "Das Glas.",
+    "en": "The glass."
+   },
+   {
+    "de": "Der Essig.",
+    "en": "The vinegar."
+   },
+   {
+    "de": "Das Salz.",
+    "en": "The salt."
+   },
+   {
+    "de": "Die Suppe ist versalzen.",
+    "en": "The soup is too salty."
+   },
+   {
+    "de": "Könnten Sie mir ein Messer bringen?",
+    "en": "Could you bring me a knife?"
+   },
+   {
+    "de": "Eine Tasse Kaffee mit Zucker, bitte.",
+    "en": "A cup of coffee with sugar, please."
+   },
+   {
+    "de": "Der Salat mit Essig und Öl ist sehr lecker.",
+    "en": "The salad with vinegar and oil is very tasty."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-11",
+  "deck": "firma-produkte",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: neu einsetzen vor Vokalen",
+  "en": "Pronunciation: a fresh start before vowels",
+  "rules": [
+   {
+    "de": "Ein Wort mit Vokal am Anfang beginnt neu, mit einem kleinen Stopp: Viel | Erfolg, ein | Artikel.",
+    "en": "A word that starts with a vowel starts afresh, with a tiny stop in the throat."
+   },
+   {
+    "de": "Nicht verbinden wie im Englischen („an apple“ → „anapple“): Wir | arbeiten, nicht „wirarbeiten“.",
+    "en": "Don't run words together as in English („an apple“ → „anapple“)."
+   },
+   {
+    "de": "Auch im Wort, nach einem Präfix: er|innern, be|enden, Er|wachsene.",
+    "en": "Also inside a word, after a prefix: er|innern, be|enden."
+   },
+   {
+    "de": "Der senkrechte Strich | zeigt den Stopp – nur hier in den Regeln.",
+    "en": "The bar | shows the stop – only here in the rules."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Viel Erfolg!",
+    "en": "Good luck!"
+   },
+   {
+    "de": "Der Artikel.",
+    "en": "The item."
+   },
+   {
+    "de": "Die Erwachsenen.",
+    "en": "The adults."
+   },
+   {
+    "de": "Erinnern.",
+    "en": "to remember"
+   },
+   {
+    "de": "Ein alter Artikel.",
+    "en": "An old item."
+   },
+   {
+    "de": "Wir arbeiten am Abend.",
+    "en": "We work in the evening."
+   },
+   {
+    "de": "Ich erinnere mich an unser erstes Jahr.",
+    "en": "I remember our first year."
+   },
+   {
+    "de": "Herzlich willkommen in unserer Firma!",
+    "en": "A warm welcome to our company!"
+   },
+   {
+    "de": "Am Anfang war alles anders.",
+    "en": "At the beginning everything was different."
+   },
+   {
+    "de": "Erwachsene und Kinder unterhalten sich.",
+    "en": "Adults and children are chatting."
+   }
+  ],
+  "dialogues": []
+ },
+ {
+  "key": "aussprache-12",
+  "deck": "essen-mengen",
+  "icon": "👄",
+  "kind": "aussprache",
+  "title": "Aussprache: Zahlen deutlich sprechen",
+  "en": "Pronunciation: saying numbers clearly",
+  "rules": [
+   {
+    "de": "-zehn und -zig: Die Zahl vorne ist betont: VIERzehn, VIERzig.",
+    "en": "-zehn and -zig: the first part is stressed."
+   },
+   {
+    "de": "-zehn hat ein langes e, -zig klingt wie „-tsich“: vierzehn – vierzig.",
+    "en": "-zehn has a long e, -zig sounds like „-tsich“."
+   },
+   {
+    "de": "Zweistellige Zahlen: Einer zuerst, Zehner am Ende: 25 = fünfundzwanzig.",
+    "en": "Two-digit numbers: units first, tens last: 25 = five-and-twenty."
+   },
+   {
+    "de": "Achtung: dreißig mit ß, nicht dreizig; sechzehn und siebzehn ohne s und en.",
+    "en": "Watch out: dreißig (30) has ß; sechzehn (16) and siebzehn (17) drop the s and en."
+   }
+  ],
+  "sentences": [
+   {
+    "de": "Vierzehn – vierzig.",
+    "en": "fourteen – forty"
+   },
+   {
+    "de": "Dreizehn – dreißig.",
+    "en": "thirteen – thirty"
+   },
+   {
+    "de": "Sechzehn – sechzig.",
+    "en": "sixteen – sixty"
+   },
+   {
+    "de": "Siebzehn – siebzig.",
+    "en": "seventeen – seventy"
+   },
+   {
+    "de": "Die Hälfte.",
+    "en": "Half."
+   },
+   {
+    "de": "Fünfundzwanzig Prozent.",
+    "en": "Twenty-five percent."
+   },
+   {
+    "de": "Die Hälfte der Gäste isst vegetarisch.",
+    "en": "Half of the guests eat vegetarian."
+   },
+   {
+    "de": "Wir brauchen doppelt so viel Mineralwasser.",
+    "en": "We need twice as much mineral water."
+   },
+   {
+    "de": "Im Durchschnitt essen wir pro Jahr dreißig Kilo Obst.",
+    "en": "On average we eat thirty kilos of fruit a year."
+   },
+   {
+    "de": "Das Gericht kostet rund vierzehn Euro.",
+    "en": "The dish costs around fourteen euros."
+   }
+  ],
+  "dialogues": []
+ },
+ {
   "key": "aussprache-13",
   "deck": "sprachen-lernen",
   "icon": "👄",

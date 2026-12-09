@@ -220,6 +220,25 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 👄 Pronunciation drills for Einheit 3–12
+- Asked by the learner. New 🧱 Sätze sets `aussprache-3` … `aussprache-12`, so every Einheit (1–24)
+  now has a 👄 drill. Own words and sentences from each chapter; the sounds were chosen by the agent
+  (no Arbeitsbuch Aussprache pages available – swap them if the learner sends those pages), each one
+  new, not repeating L1–2 or L13–24.
+
+| Drill | Where to find it |
+|---|---|
+| pf und f | 🃏 Lernen → 🧱 Sätze (L3 · 🏞️ Natur & Tourismus) → 👄 Aussprache: pf und f |
+| ei und ie | 🃏 Lernen → 🧱 Sätze (L4 · 🛒 Lebensmittel & Einkaufen) → 👄 Aussprache: ei und ie |
+| au, eu und äu | 🃏 Lernen → 🧱 Sätze (L5 · 🧳 Tourismus 2) → 👄 Aussprache: au, eu und äu |
+| trennbare Verben | 🃏 Lernen → 🧱 Sätze (L6 · 🎭 Veranstaltungen) → 👄 Aussprache: trennbare Verben |
+| das leise e | 🃏 Lernen → 🧱 Sätze (L7 · 🏋️ Gesundheit & Fitness) → 👄 Aussprache: das leise e |
+| ng und nk | 🃏 Lernen → 🧱 Sätze (L8 · 🚑 Unfall & Notfall) → 👄 Aussprache: ng und nk |
+| Wortakzent in Komposita | 🃏 Lernen → 🧱 Sätze (L9 · 🏭 Arbeitsleben) → 👄 Aussprache: Wortakzent in Komposita |
+| s, ss und ß | 🃏 Lernen → 🧱 Sätze (L10 · 🍽️ Im Restaurant) → 👄 Aussprache: s, ss und ß |
+| neu einsetzen vor Vokalen | 🃏 Lernen → 🧱 Sätze (L11 · 🏢 Firma & Produkte) → 👄 Aussprache: neu einsetzen vor Vokalen |
+| Zahlen deutlich sprechen | 🃏 Lernen → 🧱 Sätze (L12 · 🥗 Essen & Mengen) → 👄 Aussprache: Zahlen deutlich sprechen |
+
 ### 2026-12-09 – 👄 Pronunciation drills for Lektion 21–24
 - New 🧱 Sätze sets `aussprache-21` … `aussprache-24` (own words and sentences, rules in de/en):
   z = ts (Staat & Verwaltung) · das r (Mobilität – not st/sp, the Einheit 2 drill has that) · ü und ö (Schule & Beruf) ·
