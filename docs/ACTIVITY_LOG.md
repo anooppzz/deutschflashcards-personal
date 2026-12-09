@@ -224,6 +224,28 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Log
 
+### 2026-12-09 – 🧱 Sätze sets for Einheit 3–12
+- The learner asked for them. Einheit 4, 8, 9, 10 already had sets (einkaufen, arzt, arbeit,
+  restaurant). Six new sets (own sentences from each chapter's words, 12 sentences + one dialogue,
+  every line `marked` with stress + melody from `engine/melody.js`):
+  `natur-ausflug` 🏞️ "Ausflug in die Natur" (E3, dialogue: Im Reisebüro) ·
+  `tourismus-besichtigen` 🧳 "Sightseeing und Meinungen" (E5, dafür/dagegen/einverstanden;
+  dialogue: Was machen wir heute?) · `veranstaltungen-verabreden` 🎭 "Sich verabreden" (E6,
+  Vorschlag, Was hältst du von …?, Ermäßigung; dialogue: Eine Verabredung am Telefon) ·
+  `gesundheit-fit` 💪 "Fit und gesund" (E7, montags/abends, An deiner Stelle …; dialogue: Was
+  machst du für deine Gesundheit?) · `firma-produkte-sprechen` 🏭 "In der Firma: Meinung und
+  Glückwünsche" (E11, Meiner Meinung nach, Ich bin froh, dass …, Herzlichen Glückwunsch; dialogue:
+  Ein Rundgang durch die Werkstatt) · `essen-gewohnheiten` 🍽️ "Was isst du gern?" (E12, wenn …
+  dann, preiswert, Komisch!; dialogue: Gäste zum Essen).
+- 🔍 Fehler-Check: "An deiner Stelle würde ich mitkommen" was flagged (mitkommen → Wohin? → Akk.).
+  "an … Stelle" is now never checked for Wo?/Wohin? (fixed phrase; "an die richtige Stelle legen"
+  is right too). Test added.
+- Every Einheit 1–24 chapter now has at least one 🧱 Sätze set. Checked at 360/390px.
+
+| Set | In the app |
+|---|---|
+| all six | 🃏 Lernen → 🧱 Sätze, with the chapter selected (L3 Natur & Tourismus, L5 Tourismus 2, L6 Veranstaltungen, L7 Gesundheit & Fitness, L11 Firma & Produkte, L12 Essen & Mengen) – or "Alle … Sets zeigen" |
+
 ### 2026-12-09 – 📌 Einheit 21: Grammatik aktiv lassen parts pinned
 - The learner asked to add the Grammatik aktiv "Verb lassen" page: it was already in (2026-12-08,
   Kap. 66 · S. 154). Now 🏛️ Staat & Verwaltung's 📌 box also lists `lassen#drei-bedeutungen`

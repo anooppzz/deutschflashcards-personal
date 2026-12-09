@@ -1171,6 +1171,744 @@
   ]
  },
  {
+  "key": "natur-ausflug",
+  "deck": "natur-tourismus",
+  "icon": "🏞️",
+  "title": "Ausflug in die Natur",
+  "en": "A trip into nature",
+  "sentences": [
+   {
+    "de": "Am Wochenende fahren wir aufs Land.",
+    "en": "At the weekend we're going to the countryside.",
+    "marked": "Am Wochenende fahren wir aufs **Land**. ↘"
+   },
+   {
+    "de": "Im Dorf ist die Luft viel besser als in der Stadt.",
+    "en": "In the village the air is much better than in the city.",
+    "marked": "Im Dorf ist die **Luft** viel besser als in der Stadt. ↘"
+   },
+   {
+    "de": "Ich brauche einfach mal Ruhe.",
+    "en": "I just need some peace and quiet.",
+    "marked": "Ich brauche einfach mal **Ruhe**. ↘"
+   },
+   {
+    "de": "Wir wandern am Ufer entlang.",
+    "en": "We're hiking along the shore.",
+    "marked": "Wir wandern am **Ufer** entlang. ↘"
+   },
+   {
+    "de": "Hast du die Vögel gehört?",
+    "en": "Did you hear the birds?",
+    "marked": "Hast du die **Vögel** gehört? ↗"
+   },
+   {
+    "de": "Wandern liegt gerade voll im Trend.",
+    "en": "Hiking is really trendy right now.",
+    "marked": "Wandern liegt gerade voll im **Trend**. ↘"
+   },
+   {
+    "de": "Das Reisebüro bietet auch Reitkurse an.",
+    "en": "The travel agency also offers riding courses.",
+    "marked": "Das Reisebüro bietet auch **Reitkurse** an. ↘"
+   },
+   {
+    "de": "Kann ich die Fahrt online buchen?",
+    "en": "Can I book the trip online?",
+    "marked": "Kann ich die Fahrt **online** buchen? ↗"
+   },
+   {
+    "de": "Die Gruppe trifft sich um acht Uhr am Bahnhof.",
+    "en": "The group meets at eight o'clock at the station.",
+    "marked": "Die Gruppe trifft sich um **acht** Uhr am Bahnhof. ↘"
+   },
+   {
+    "de": "Ich bin überhaupt nicht sportlich.",
+    "en": "I'm not sporty at all.",
+    "marked": "Ich bin **überhaupt** nicht sportlich. ↘"
+   },
+   {
+    "de": "Außerdem ist die Landschaft wunderschön.",
+    "en": "Besides, the landscape is beautiful.",
+    "marked": "Außerdem ist die Landschaft **wunderschön**. ↘"
+   },
+   {
+    "de": "Das war eine tolle Erfahrung.",
+    "en": "That was a great experience.",
+    "marked": "Das war eine **tolle** Erfahrung. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Im Reisebüro",
+    "en": "At the travel agency",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Guten Tag, kann ich Ihnen helfen?",
+      "en": "Hello, can I help you?",
+      "marked": "Guten Tag, → kann ich Ihnen **helfen**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, ich suche einen Urlaub in der Natur.",
+      "en": "Yes, I'm looking for a holiday in nature.",
+      "marked": "Ja, → ich suche einen Urlaub in der **Natur**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Wie wäre es mit einer Woche auf einem Bauernhof?",
+      "en": "How about a week on a farm?",
+      "marked": "Wie wäre es mit einer Woche auf einem **Bauernhof**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Gibt es dort auch Tiere?",
+      "en": "Are there animals there too?",
+      "marked": "Gibt es dort auch **Tiere**? ↗"
+     },
+     {
+      "who": "A",
+      "de": "Ja, Pferde, Katzen und Hühner. Sie können dort auch reiten.",
+      "en": "Yes, horses, cats and chickens. You can also go riding there.",
+      "marked": "Ja, → Pferde, → Katzen und Hühner. ↘ Sie können dort auch **reiten**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Super! Ist der Reitunterricht im Preis dabei?",
+      "en": "Great! Are the riding lessons included in the price?",
+      "marked": "Super! ↘ Ist der Reitunterricht im **Preis** dabei? ↗"
+     },
+     {
+      "who": "A",
+      "de": "Nein, der kostet zwanzig Euro pro Stunde.",
+      "en": "No, they cost twenty euros an hour.",
+      "marked": "Nein, → der kostet **zwanzig** Euro pro Stunde. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Gut, dann buche ich die Fahrt gleich.",
+      "en": "Fine, then I'll book the trip right away.",
+      "marked": "Gut, → dann **buche** ich die Fahrt gleich. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "tourismus-besichtigen",
+  "deck": "tourismus2",
+  "icon": "🧳",
+  "title": "Sightseeing und Meinungen",
+  "en": "Sightseeing and opinions",
+  "sentences": [
+   {
+    "de": "Wann beginnt die Führung?",
+    "en": "When does the guided tour start?",
+    "marked": "Wann beginnt die **Führung**? ↘"
+   },
+   {
+    "de": "Ich interessiere mich sehr für Geschichte.",
+    "en": "I'm very interested in history.",
+    "marked": "Ich interessiere mich sehr für **Geschichte**. ↘"
+   },
+   {
+    "de": "Haben Sie einen Prospekt auf Englisch?",
+    "en": "Do you have a brochure in English?",
+    "marked": "Haben Sie einen Prospekt auf **Englisch**? ↗"
+   },
+   {
+    "de": "Die alte Stadtmauer ist sehr berühmt.",
+    "en": "The old city wall is very famous.",
+    "marked": "Die alte Stadtmauer ist sehr **berühmt**. ↘"
+   },
+   {
+    "de": "Ist das Museum am Montag geöffnet?",
+    "en": "Is the museum open on Monday?",
+    "marked": "Ist das Museum am **Montag** geöffnet? ↗"
+   },
+   {
+    "de": "Wo kann ich hier Geld wechseln?",
+    "en": "Where can I change money here?",
+    "marked": "Wo kann ich hier **Geld** wechseln? ↘"
+   },
+   {
+    "de": "Können Sie ein Foto von uns machen?",
+    "en": "Can you take a photo of us?",
+    "marked": "Können Sie ein **Foto** von uns machen? ↗"
+   },
+   {
+    "de": "Ich bin dafür, dass wir zuerst den Rundgang machen.",
+    "en": "I'm in favour of doing the walking tour first.",
+    "marked": "Ich bin **dafür**, → dass wir zuerst den Rundgang machen. ↘"
+   },
+   {
+    "de": "Ich bin dagegen, das ist mir zu teuer.",
+    "en": "I'm against it, it's too expensive for me.",
+    "marked": "Ich bin **dagegen**, → das ist mir zu teuer. ↘"
+   },
+   {
+    "de": "Einverstanden, das machen wir!",
+    "en": "Agreed, let's do that!",
+    "marked": "**Einverstanden**, → das machen wir! ↘"
+   },
+   {
+    "de": "Ich habe mich über das Hotel geärgert.",
+    "en": "I was annoyed about the hotel.",
+    "marked": "Ich habe mich über das **Hotel** geärgert. ↘"
+   },
+   {
+    "de": "Später schreibe ich noch ein paar Postkarten.",
+    "en": "Later I'll write a few postcards.",
+    "marked": "Später schreibe ich noch ein paar **Postkarten**. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Was machen wir heute?",
+    "en": "What shall we do today?",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Was wollen wir heute besichtigen?",
+      "en": "What shall we visit today?",
+      "marked": "Was wollen wir heute **besichtigen**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich möchte gern die alte Mauer sehen.",
+      "en": "I'd like to see the old wall.",
+      "marked": "Ich möchte gern die alte **Mauer** sehen. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Gute Idee. Um elf Uhr gibt es dort eine Führung.",
+      "en": "Good idea. There's a guided tour there at eleven.",
+      "marked": "Gute Idee. ↘ Um elf Uhr gibt es dort eine **Führung**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Super, ich bin dafür. Was kostet sie?",
+      "en": "Great, I'm for it. How much does it cost?",
+      "marked": "Super, → ich bin dafür. ↘ Was **kostet** sie? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Zwölf Euro pro Person, mit Reiseführer.",
+      "en": "Twelve euros per person, with a guide.",
+      "marked": "**Zwölf** Euro pro Person, → mit Reiseführer. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Das ist okay. Und danach gehen wir etwas essen.",
+      "en": "That's fine. And afterwards we'll go and eat something.",
+      "marked": "Das ist okay. ↘ Und danach gehen wir etwas **essen**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Einverstanden! Ich freue mich schon.",
+      "en": "Agreed! I'm already looking forward to it.",
+      "marked": "Einverstanden! ↘ Ich **freue** mich schon. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "veranstaltungen-verabreden",
+  "deck": "veranstaltungen",
+  "icon": "🎭",
+  "title": "Sich verabreden",
+  "en": "Making plans to meet",
+  "sentences": [
+   {
+    "de": "Hast du am Samstag schon etwas vor?",
+    "en": "Do you have any plans for Saturday yet?",
+    "marked": "Hast du am **Samstag** schon etwas vor? ↗"
+   },
+   {
+    "de": "Lass uns ins Konzert gehen!",
+    "en": "Let's go to the concert!",
+    "marked": "Lass uns ins **Konzert** gehen! ↘"
+   },
+   {
+    "de": "Das Festival findet im Juli statt.",
+    "en": "The festival takes place in July.",
+    "marked": "Das Festival findet im **Juli** statt. ↘"
+   },
+   {
+    "de": "Ich habe einen Vorschlag.",
+    "en": "I have a suggestion.",
+    "marked": "Ich habe einen **Vorschlag**. ↘"
+   },
+   {
+    "de": "Was hältst du von einem Theaterbesuch?",
+    "en": "What do you think of going to the theatre?",
+    "marked": "Was hältst du von einem **Theaterbesuch**? ↘"
+   },
+   {
+    "de": "Gibt es eine Ermäßigung für Studenten?",
+    "en": "Is there a discount for students?",
+    "marked": "Gibt es eine Ermäßigung für **Studenten**? ↗"
+   },
+   {
+    "de": "Der Eintritt kostet zehn Euro.",
+    "en": "Admission costs ten euros.",
+    "marked": "Der Eintritt kostet **zehn** Euro. ↘"
+   },
+   {
+    "de": "Kommst du mit?",
+    "en": "Are you coming along?",
+    "marked": "Kommst du **mit**? ↗"
+   },
+   {
+    "de": "Wo treffen wir uns?",
+    "en": "Where shall we meet?",
+    "marked": "Wo **treffen** wir uns? ↘"
+   },
+   {
+    "de": "Wir treffen uns um sieben vor dem Kino.",
+    "en": "We'll meet at seven in front of the cinema.",
+    "marked": "Wir treffen uns um **sieben** vor dem Kino. ↘"
+   },
+   {
+    "de": "Der Vortrag war ziemlich spannend.",
+    "en": "The talk was quite exciting.",
+    "marked": "Der Vortrag war ziemlich **spannend**. ↘"
+   },
+   {
+    "de": "Das war das erste Mal, dass ich auf einem Festival war.",
+    "en": "That was the first time I'd been to a festival.",
+    "marked": "Das war das **erste** Mal, → dass ich auf einem Festival war. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Eine Verabredung am Telefon",
+    "en": "Making a date on the phone",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Hallo! Hast du am Freitag Zeit?",
+      "en": "Hi! Are you free on Friday?",
+      "marked": "Hallo! ↘ Hast du am **Freitag** Zeit? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, am Abend schon. Was schlägst du vor?",
+      "en": "Yes, in the evening I am. What do you suggest?",
+      "marked": "Ja, → am Abend schon. ↘ Was **schlägst** du vor? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Im Park ist ein Konzert. Kommst du mit?",
+      "en": "There's a concert in the park. Are you coming along?",
+      "marked": "Im **Park** ist ein Konzert. ↘ Kommst du mit? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Prima! Was kostet der Eintritt?",
+      "en": "Great! How much is admission?",
+      "marked": "Prima! ↘ Was kostet der **Eintritt**? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Nichts, das Konzert ist kostenlos.",
+      "en": "Nothing, the concert is free.",
+      "marked": "Nichts, → das Konzert ist **kostenlos**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Super. Wann und wo treffen wir uns?",
+      "en": "Great. When and where shall we meet?",
+      "marked": "Super. ↘ Wann und **wo** treffen wir uns? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Um halb acht am Eingang.",
+      "en": "At half past seven at the entrance.",
+      "marked": "Um **halb** acht am Eingang. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Gut, abgemacht. Bis Freitag!",
+      "en": "Fine, it's a deal. See you on Friday!",
+      "marked": "Gut, → abgemacht. ↘ Bis **Freitag**! ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "gesundheit-fit",
+  "deck": "gesundheit-fitness",
+  "icon": "💪",
+  "title": "Fit und gesund",
+  "en": "Fit and healthy",
+  "sentences": [
+   {
+    "de": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+    "en": "I go to the gym twice a week.",
+    "marked": "Ich gehe **zweimal** pro Woche ins Fitnessstudio. ↘"
+   },
+   {
+    "de": "Treibst du regelmäßig Sport?",
+    "en": "Do you do sport regularly?",
+    "marked": "Treibst du **regelmäßig** Sport? ↗"
+   },
+   {
+    "de": "Montags und mittwochs spiele ich Fußball im Verein.",
+    "en": "On Mondays and Wednesdays I play football at a club.",
+    "marked": "Montags und mittwochs spiele ich Fußball im **Verein**. ↘"
+   },
+   {
+    "de": "Ich möchte ein paar Kilo abnehmen.",
+    "en": "I'd like to lose a few kilos.",
+    "marked": "Ich möchte ein paar Kilo **abnehmen**. ↘"
+   },
+   {
+    "de": "Ich mache gerade eine Diät.",
+    "en": "I'm on a diet at the moment.",
+    "marked": "Ich mache gerade eine **Diät**. ↘"
+   },
+   {
+    "de": "An deiner Stelle würde ich mehr schlafen.",
+    "en": "If I were you, I'd sleep more.",
+    "marked": "An deiner Stelle würde ich mehr **schlafen**. ↘"
+   },
+   {
+    "de": "Ich empfehle dir, jeden Tag mindestens dreißig Minuten zu laufen.",
+    "en": "I recommend you walk for at least thirty minutes every day.",
+    "marked": "Ich empfehle dir, → jeden Tag mindestens **dreißig** Minuten zu laufen. ↘"
+   },
+   {
+    "de": "Am Wochenende ruhe ich mich aus.",
+    "en": "At the weekend I rest.",
+    "marked": "Am Wochenende ruhe ich mich **aus**. ↘"
+   },
+   {
+    "de": "Abends entspanne ich mich mit Musik.",
+    "en": "In the evenings I relax with music.",
+    "marked": "Abends entspanne ich mich mit **Musik**. ↘"
+   },
+   {
+    "de": "Ich esse viel frisches Obst und Gemüse.",
+    "en": "I eat lots of fresh fruit and vegetables.",
+    "marked": "Ich esse viel frisches **Obst** und Gemüse. ↘"
+   },
+   {
+    "de": "Ich gehe nur selten spazieren.",
+    "en": "I only rarely go for a walk.",
+    "marked": "Ich gehe nur **selten** spazieren. ↘"
+   },
+   {
+    "de": "Welche Sportart machst du am liebsten?",
+    "en": "Which sport do you like doing best?",
+    "marked": "Welche Sportart machst du am **liebsten**? ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Was machst du für deine Gesundheit?",
+    "en": "What do you do for your health?",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Du siehst so fit aus! Was machst du?",
+      "en": "You look so fit! What do you do?",
+      "marked": "Du siehst so **fit** aus! ↘ Was machst du? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich trainiere dreimal pro Woche im Verein.",
+      "en": "I train three times a week at a club.",
+      "marked": "Ich trainiere **dreimal** pro Woche im Verein. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Wann trainierst du denn?",
+      "en": "So when do you train?",
+      "marked": "**Wann** trainierst du denn? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Dienstags und donnerstags abends und samstags vormittags.",
+      "en": "Tuesday and Thursday evenings and Saturday mornings.",
+      "marked": "Dienstags und donnerstags abends und **samstags** vormittags. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Ich bin leider gar nicht sportlich.",
+      "en": "Unfortunately I'm not sporty at all.",
+      "marked": "Ich bin leider gar nicht **sportlich**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "An deiner Stelle würde ich einfach mal mitkommen.",
+      "en": "If I were you, I'd just come along some time.",
+      "marked": "An deiner Stelle würde ich einfach mal **mitkommen**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Okay, ich probiere es mal.",
+      "en": "OK, I'll give it a try.",
+      "marked": "Okay, → ich **probiere** es mal. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "firma-produkte-sprechen",
+  "deck": "firma-produkte",
+  "icon": "🏭",
+  "title": "In der Firma: Meinung und Glückwünsche",
+  "en": "At the company: opinions and congratulations",
+  "sentences": [
+   {
+    "de": "Unsere Firma stellt Taschen und Schmuck her.",
+    "en": "Our company makes bags and jewellery.",
+    "marked": "Unsere Firma stellt Taschen und **Schmuck** her. ↘"
+   },
+   {
+    "de": "Wir verwenden nur alte Stoffe.",
+    "en": "We only use old fabrics.",
+    "marked": "Wir verwenden nur **alte** Stoffe. ↘"
+   },
+   {
+    "de": "Man soll nicht so viel wegwerfen.",
+    "en": "You shouldn't throw so much away.",
+    "marked": "Man soll nicht so viel **wegwerfen**. ↘"
+   },
+   {
+    "de": "Ich organisiere die Feier zum Firmenjubiläum.",
+    "en": "I'm organising the party for the company anniversary.",
+    "marked": "Ich organisiere die **Feier** zum Firmenjubiläum. ↘"
+   },
+   {
+    "de": "Meiner Meinung nach ist das eine gute Idee.",
+    "en": "In my opinion that's a good idea.",
+    "marked": "Meiner Meinung nach ist das eine **gute** Idee. ↘"
+   },
+   {
+    "de": "Am besten gefällt mir, dass die Produkte so bunt sind.",
+    "en": "What I like best is that the products are so colourful.",
+    "marked": "Am besten gefällt mir, → dass die Produkte so **bunt** sind. ↘"
+   },
+   {
+    "de": "Ich finde es schön, dass wir so viele Kunden haben.",
+    "en": "I think it's nice that we have so many customers.",
+    "marked": "Ich finde es schön, → dass wir so viele **Kunden** haben. ↘"
+   },
+   {
+    "de": "Ich bin froh, dass alles geklappt hat.",
+    "en": "I'm glad that everything worked out.",
+    "marked": "Ich bin froh, → dass alles **geklappt** hat. ↘"
+   },
+   {
+    "de": "Diese Handtasche würde ich gern kaufen.",
+    "en": "I'd like to buy this handbag.",
+    "marked": "Diese **Handtasche** würde ich gern kaufen. ↘"
+   },
+   {
+    "de": "Herzlichen Glückwunsch zum Jubiläum!",
+    "en": "Congratulations on your anniversary!",
+    "marked": "Herzlichen Glückwunsch zum **Jubiläum**! ↘"
+   },
+   {
+    "de": "Wir wünschen Ihnen viel Erfolg!",
+    "en": "We wish you every success!",
+    "marked": "Wir wünschen Ihnen viel **Erfolg**! ↘"
+   },
+   {
+    "de": "Wir danken Ihnen für Ihre Hilfe.",
+    "en": "We thank you for your help.",
+    "marked": "Wir danken Ihnen für Ihre **Hilfe**. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Ein Rundgang durch die Werkstatt",
+    "en": "A tour of the workshop",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Willkommen in unserer Werkstatt!",
+      "en": "Welcome to our workshop!",
+      "marked": "Willkommen in unserer **Werkstatt**! ↘"
+     },
+     {
+      "who": "B",
+      "de": "Vielen Dank. Was stellen Sie hier her?",
+      "en": "Thank you. What do you make here?",
+      "marked": "Vielen Dank. ↘ Was stellen Sie **hier** her? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Wir machen Taschen aus alten Stoffen.",
+      "en": "We make bags out of old fabrics.",
+      "marked": "Wir machen **Taschen** aus alten Stoffen. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Das finde ich toll. Woher bekommen Sie die Stoffe?",
+      "en": "I think that's great. Where do you get the fabrics from?",
+      "marked": "Das finde ich toll. ↘ **Woher** bekommen Sie die Stoffe? ↘"
+     },
+     {
+      "who": "A",
+      "de": "Viele Kunden bringen uns ihre alten Kleider.",
+      "en": "Lots of customers bring us their old clothes.",
+      "marked": "Viele Kunden bringen uns ihre alten **Kleider**. ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ich finde es super, dass Sie nichts wegwerfen.",
+      "en": "I think it's great that you don't throw anything away.",
+      "marked": "Ich finde es super, → dass Sie **nichts** wegwerfen. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Danke! Möchten Sie auch eine Tasche sehen?",
+      "en": "Thank you! Would you like to see a bag too?",
+      "marked": "Danke! ↘ Möchten Sie auch eine **Tasche** sehen? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, gern. Die rote würde ich gern kaufen.",
+      "en": "Yes, please. I'd like to buy the red one.",
+      "marked": "Ja, → gern. ↘ Die **rote** würde ich gern kaufen. ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "essen-gewohnheiten",
+  "deck": "essen-mengen",
+  "icon": "🍽️",
+  "title": "Was isst du gern?",
+  "en": "What do you like to eat?",
+  "sentences": [
+   {
+    "de": "Ich esse kein Fleisch, ich bin Vegetarier.",
+    "en": "I don't eat meat, I'm a vegetarian.",
+    "marked": "Ich esse kein Fleisch, → ich bin **Vegetarier**. ↘"
+   },
+   {
+    "de": "Isst du gern Hühnerfleisch?",
+    "en": "Do you like chicken?",
+    "marked": "Isst du gern **Hühnerfleisch**? ↗"
+   },
+   {
+    "de": "Das Gericht ist mir zu scharf.",
+    "en": "The dish is too spicy for me.",
+    "marked": "Das Gericht ist mir zu **scharf**. ↘"
+   },
+   {
+    "de": "Das Fleisch brate ich in der Pfanne.",
+    "en": "I fry the meat in the pan.",
+    "marked": "Das Fleisch brate ich in der **Pfanne**. ↘"
+   },
+   {
+    "de": "Die Deutschen trinken viel Mineralwasser.",
+    "en": "Germans drink a lot of mineral water.",
+    "marked": "Die Deutschen trinken viel **Mineralwasser**. ↘"
+   },
+   {
+    "de": "Die Hälfte der Kinder trinkt zu viel Limonade.",
+    "en": "Half of the children drink too much lemonade.",
+    "marked": "Die Hälfte der Kinder trinkt zu viel **Limonade**. ↘"
+   },
+   {
+    "de": "Wenn ich Hunger habe, dann koche ich Nudeln.",
+    "en": "When I'm hungry, I cook pasta.",
+    "marked": "Wenn ich Hunger habe, → dann koche ich **Nudeln**. ↘"
+   },
+   {
+    "de": "Ich trinke fast keinen Alkohol.",
+    "en": "I hardly drink any alcohol.",
+    "marked": "Ich trinke fast **keinen** Alkohol. ↘"
+   },
+   {
+    "de": "Der Supermarkt hier ist sehr preiswert.",
+    "en": "The supermarket here is very good value.",
+    "marked": "Der Supermarkt hier ist sehr **preiswert**. ↘"
+   },
+   {
+    "de": "Das Essen aus meiner Heimat vermisse ich sehr.",
+    "en": "I really miss the food from back home.",
+    "marked": "Das Essen aus meiner **Heimat** vermisse ich sehr. ↘"
+   },
+   {
+    "de": "Wahrscheinlich gibt es heute Reis.",
+    "en": "There will probably be rice today.",
+    "marked": "Wahrscheinlich gibt es heute **Reis**. ↘"
+   },
+   {
+    "de": "Komisch, ich habe gar keinen Hunger.",
+    "en": "Strange, I'm not hungry at all.",
+    "marked": "Komisch, → ich habe gar keinen **Hunger**. ↘"
+   }
+  ],
+  "dialogues": [
+   {
+    "title": "Gäste zum Essen",
+    "en": "Guests for dinner",
+    "lines": [
+     {
+      "who": "A",
+      "de": "Was kochst du heute Abend für deine Gäste?",
+      "en": "What are you cooking for your guests tonight?",
+      "marked": "Was kochst du heute Abend für deine **Gäste**? ↘"
+     },
+     {
+      "who": "B",
+      "de": "Ein Gericht aus meiner Heimat.",
+      "en": "A dish from back home.",
+      "marked": "Ein Gericht aus meiner **Heimat**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Ist es scharf?",
+      "en": "Is it spicy?",
+      "marked": "Ist es **scharf**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ein bisschen. Ich mache aber auch etwas Vegetarisches.",
+      "en": "A little. But I'm also making something vegetarian.",
+      "marked": "Ein bisschen. ↘ Ich mache aber auch etwas **Vegetarisches**. ↘"
+     },
+     {
+      "who": "A",
+      "de": "Hast du genug Zeit für die Vorbereitung?",
+      "en": "Do you have enough time for the preparation?",
+      "marked": "Hast du genug Zeit für die **Vorbereitung**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ich glaube schon. Kannst du noch Getränke holen?",
+      "en": "I think so. Can you get some drinks?",
+      "marked": "Ich glaube schon. ↘ Kannst du noch **Getränke** holen? ↗"
+     },
+     {
+      "who": "A",
+      "de": "Klar. Mineralwasser und Limonade?",
+      "en": "Sure. Mineral water and lemonade?",
+      "marked": "Klar. ↘ Mineralwasser und **Limonade**? ↗"
+     },
+     {
+      "who": "B",
+      "de": "Ja, bitte. Die Gäste werden sich wundern, wie gut es schmeckt!",
+      "en": "Yes, please. The guests will be amazed how good it tastes!",
+      "marked": "Ja, → bitte. ↘ Die Gäste werden sich wundern, → wie gut es **schmeckt**! ↘"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "key": "arbeit",
   "deck": "arbeitsleben",
   "icon": "💼",
