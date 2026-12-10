@@ -36,7 +36,7 @@ import {
 import {
   IRREGULAR_VERBS, INSEPARABLE_VERBS, HAUSHALT, VERKEHR, KLEIDUNG,
   EXTRA_TOPICS, DECK_META, GRAMMAR_TOPICS,
-  DECK_SOURCE, EXTRA_BY_KEY, LESSON_BY_KEY, ALL_CARDS, WORD_LISTS, VERB_FORMS, LIST_BY_KEY, sourcesOf, alsoCardsOf, GRAMMAR_EXERCISES, READING_TEXTS, DTZ_SETS, DTZ_WRITING, DTZ_SPEAKING, CHUNK_SETS,
+  DECK_SOURCE, EXTRA_BY_KEY, LESSON_BY_KEY, ALL_CARDS, WORD_LISTS, VERB_FORMS, LIST_BY_KEY, VERB_FAMILIES, FAMILY_BY_KEY, familyCardIds, sourcesOf, alsoCardsOf, GRAMMAR_EXERCISES, READING_TEXTS, DTZ_SETS, DTZ_WRITING, DTZ_SPEAKING, CHUNK_SETS,
 } from "./data";
 import {
   storage,
@@ -80,7 +80,7 @@ import {
   ClozeTrainer, ClozeSummary, buildClozePool, buildClozeRound, saveClozeSizePref, resolveClozeRoundSize, isClozeCorrect,
   WordSearchTrainer, WordSearchSummary, buildWordSearchPool, buildWordSearchRound, resolveWordSearchSize,
   GrammarView, SearchResults, SearchOverlay, SearchStart, ReviewSession, FormsTrainer, buildFormsPool, FORM_KINDS, MistakeBook,
-  SatzbauTrainer, buildSatzbauPool, ReadingView, DtzTrainer, ChunkView, ListView,
+  SatzbauTrainer, buildSatzbauPool, ReadingView, DtzTrainer, ChunkView, ListView, FamilyView,
 } from "./modes";
 
 /* ============================================================
@@ -116,13 +116,18 @@ EXTRA_TOPICS.forEach((t) => {
 // 📋 word lists (data/lists): selectable like a topic; their label in the
 // topic summaries comes from DECK_META too
 WORD_LISTS.forEach((l) => { DECK_META[l.key] = { label: l.label, icon: l.icon }; });
+// 🌳 verb families (data/families) are picked the same way, from their page
+VERB_FAMILIES.forEach((f) => { DECK_META[f.key] = { label: `${f.verb} + Präfixe`, icon: "🌳" }; });
+// a word list or a verb family: a set of card ids from other decks
+const isCollection = (key) => key in LIST_BY_KEY || key in FAMILY_BY_KEY;
+const collectionIds = (key) => (key in LIST_BY_KEY ? LIST_BY_KEY[key].rows.map((r) => r.cards[0]) : familyCardIds(FAMILY_BY_KEY[key]));
 // every card's raw entry by id, to build a list's cards from their own decks
 const RAW_BY_ID = new Map(Object.entries(DECK_SOURCE).flatMap(([deck, cards]) =>
   cards.map((c) => [`${deck}::${c.front || c.infinitiv}`, { deck, raw: c }])));
 // a list's cards: the first card of each row, normalized in its own deck so
 // its id - and so its progress - is the chapter card's
-const listCards = (key) => LIST_BY_KEY[key].rows
-  .map((r) => RAW_BY_ID.get(r.cards[0]))
+const listCards = (key) => collectionIds(key)
+  .map((id) => RAW_BY_ID.get(id))
   .filter(Boolean)
   .map(({ deck, raw }) => normalizeCard(deck, raw));
 
@@ -138,7 +143,7 @@ const readSaved = (key) => {
 };
 const savedTabs = () => {
   const v = readSaved(STORAGE_KEYS.TABS);
-  const valid = Array.isArray(v) ? v.filter((k) => k in DECK_SOURCE || k in LIST_BY_KEY) : [];
+  const valid = Array.isArray(v) ? v.filter((k) => k in DECK_SOURCE || isCollection(k)) : [];
   return valid.length ? valid : ["kleidung"];
 };
 const savedMode = () => {
@@ -306,14 +311,14 @@ function App() {
     setExtra((prev) => ({ ...prev, [key]: { ...prev[key], ...patch } }));
 
   // one deck on its own (DeckView); a 📋 word list shows like a mix of decks
-  const single = tabs.length === 1 && !(tabs[0] in LIST_BY_KEY);
+  const single = tabs.length === 1 && !isCollection(tabs[0]);
   const onlyTab = single ? tabs[0] : null;
 
   // base combined deck (natural order) from selected topics - each card once,
   // even when a list and the chapter it names are both selected
   const comboBase = useMemo(() => {
     const seen = new Set();
-    return tabs.flatMap((k) => (k in LIST_BY_KEY ? listCards(k) : [
+    return tabs.flatMap((k) => (isCollection(k) ? listCards(k) : [
       ...DECK_SOURCE[k].map((c) => normalizeCard(k, c)),
       ...alsoCardsOf(k).map(({ deck, raw }) => normalizeCard(deck, raw)),
     ]))
@@ -510,6 +515,7 @@ function App() {
   const [showMistakes, setShowMistakes] = useState(false);
   // 📋 Wortlisten layer (modes/lists): null = closed, else { key } (key null: the lists)
   const [listsView, setListsView] = useState(null);
+  const [familyView, setFamilyView] = useState(null); // 🌳 Verbfamilien: { key } (null key = the list)
   const [textCheckOpen, setTextCheckOpen] = useState(false); // ✍️ Text prüfen (☰ Mehr)
   // 🎓 DTZ trainer (modes/exam): null = closed, else { kind: "home" | "teil" | "sim", … }
   const [dtzView, setDtzView] = useState(null);
@@ -677,9 +683,10 @@ function App() {
     fromCardRef.current = fromCard;
     const layer = scrollLayer();
     scrollBackRef.current = { win: window.scrollY, layer: layer ? layer.scrollTop : null };
-    const inGrammar = mode === MODE.GRAMMAR && !home && !showMistakes && !listsView && !textCheckOpen;
-    setGrammarFrom(inGrammar ? null : { mode, home, mistakes: showMistakes, lists: listsView, textCheck: textCheckOpen });
+    const inGrammar = mode === MODE.GRAMMAR && !home && !showMistakes && !listsView && !familyView && !textCheckOpen;
+    setGrammarFrom(inGrammar ? null : { mode, home, mistakes: showMistakes, lists: listsView, families: familyView, textCheck: textCheckOpen });
     setListsView(null);
+    setFamilyView(null);
     setTextCheckOpen(false);
     setShowMistakes(false);
     setHome(false);
@@ -688,7 +695,7 @@ function App() {
     setMode(MODE.GRAMMAR);
     setGrammarFromSearch(searchOpen);
     setSearchOpen(false);
-  }, [mode, home, showMistakes, searchOpen, listsView, textCheckOpen]);
+  }, [mode, home, showMistakes, searchOpen, listsView, familyView, textCheckOpen]);
   const grammarNav = useMemo(() => ({ openGrammar, linksFor: grammarLinksById, returnCard }), [openGrammar, returnCard]);
   // 📊 Alle Formen: the verbs opened, the top one shown ("Geht wie …" opens
   // another on top; back returns to the one before)
@@ -710,6 +717,7 @@ function App() {
       setHome(grammarFrom.home);
       setShowMistakes(grammarFrom.mistakes);
       if (grammarFrom.lists) setListsView(grammarFrom.lists);
+      if (grammarFrom.families) setFamilyView(grammarFrom.families);
       if (grammarFrom.textCheck) setTextCheckOpen(true);
     }
     setGrammarFrom(null);
@@ -1146,6 +1154,7 @@ function App() {
   const studyList = (key) => {
     setTabs([key]);
     setListsView(null);
+    setFamilyView(null);
     goSection("lernen");
     showContent("tabs");
   };
@@ -1257,6 +1266,7 @@ function App() {
     : langOpen ? () => setLangOpen(false)
     : searchOpen ? closeSearch
     : listsView ? () => setListsView(listsView.key ? { key: null } : null)
+    : familyView ? () => setFamilyView(familyView.key ? { key: null } : null)
     : textCheckOpen ? () => setTextCheckOpen(false)
     : mode === MODE.GRAMMAR && (grammarFrom || grammarFromSearch) ? backFromGrammar
     : mode === MODE.GRAMMAR && grammarTopic ? () => { setGrammarTopic(null); setGrammarFocus(null); }
@@ -1301,7 +1311,7 @@ function App() {
   ];
   // 📋 the word lists, picked like topics (their own row in 📚 Themen)
   const LIST_TABS = WORD_LISTS.map((l) => [l.key, `${l.icon} ${l.label}`]);
-  const labelOf = (k) => ([...TABS, ...LIST_TABS].find(([key]) => key === k) || [k, k])[1];
+  const labelOf = (k) => ([...TABS, ...LIST_TABS].find(([key]) => key === k) || [k, k in DECK_META ? `${DECK_META[k].icon} ${DECK_META[k].label}` : k])[1];
   // textbook chapters are named by their Lektion too ("L13 · 🔤 Sprachen lernen")
   const withLesson = (k, lbl) => (k in LESSON_BY_KEY ? `L${LESSON_BY_KEY[k]} · ${lbl}` : lbl);
   const LESSON_TABS = TABS.filter(([k]) => k in LESSON_BY_KEY).sort((a, b) => LESSON_BY_KEY[a[0]] - LESSON_BY_KEY[b[0]]);
@@ -1351,6 +1361,7 @@ function App() {
   const moreItems = [
     { key: "lesen", icon: "📰", label: "Lesen", detail: "Ein kurzer Text pro Kapitel", onClick: fromMore(() => goSection("lesen")) },
     { key: "lists", icon: "📋", label: "Wortlisten", detail: WORD_LISTS.map((l) => l.label).join(" · "), onClick: fromMore(() => setListsView({ key: null })) },
+    { key: "families", icon: "🌳", label: "Verbfamilien", detail: "machen → auf·machen, zu·machen …", onClick: fromMore(() => setFamilyView({ key: null })) },
     { key: "textcheck", icon: "✍️", label: "Text prüfen", detail: "Fehler in eigenen Texten finden", onClick: fromMore(() => setTextCheckOpen(true)) },
     { key: "dtz", icon: "🎓", label: "DTZ-Prüfungstraining", detail: "Hören · Lesen · Schreiben · Sprechen", onClick: fromMore(() => { goSection("heute"); setDtzView({ kind: "home" }); }) },
     { key: "backup", icon: "💾", label: "Fortschritt sichern & App", detail: lastBackupAt ? `Zuletzt gesichert vor ${Math.floor((Date.now() - lastBackupAt) / DAY_MS)} Tagen` : "Noch nie gesichert", accent: backupDue ? "#e0833b" : undefined, onClick: fromMore(() => setShowBackup(true)) },
@@ -1411,6 +1422,21 @@ function App() {
             onOpen={(key) => setListsView({ key })}
             onStudy={studyList}
             onClose={() => setListsView(null)}
+            cardById={CARD_BY_ID}
+            deckMeta={DECK_META}
+            lang={lang}
+          />
+        </ErrorBoundary>
+      )}
+      {familyView && (
+        <ErrorBoundary resetKey={familyView.key || "families"} label="families">
+          <FamilyView
+            families={VERB_FAMILIES}
+            openKey={familyView.key}
+            onOpen={(key) => setFamilyView({ key })}
+            onStudy={studyList}
+            onClose={() => setFamilyView(null)}
+            onRule={(section) => openGrammar("praefixverben", null, section)}
             cardById={CARD_BY_ID}
             deckMeta={DECK_META}
             lang={lang}
@@ -1779,7 +1805,7 @@ function App() {
                     active={levelFilter}
                     onChange={setLevelFilter}
                     setIdx={resetDeckPositions}
-                    colorFor={(l) => (l === "A1" ? "#5fa85f" : "#e0833b")}
+                    colorFor={(l) => ({ A1: "#5fa85f", B1: "#a98bd8" }[l] || "#e0833b")}
                   />
                 )}
                 {availableSources.length > 1 && (
@@ -2024,10 +2050,14 @@ function App() {
           <>
             {tabs.length === 1 ? (
               <div style={{ display: "flex", alignItems: "center", gap: 10, background: "#16202a", borderRadius: 12, padding: "8px 8px 8px 16px", marginBottom: 16, fontSize: 12, color: "#8fb8d8" }}>
-                <span style={{ flex: 1, minWidth: 0 }}>📋 {DECK_META[tabs[0]].label} · 📖 {LIST_BY_KEY[tabs[0]].source} · {comboBase.length} Karten</span>
+                <span style={{ flex: 1, minWidth: 0 }}>
+                  {tabs[0] in LIST_BY_KEY
+                    ? `📋 ${DECK_META[tabs[0]].label} · 📖 ${LIST_BY_KEY[tabs[0]].source} · ${comboBase.length} Karten`
+                    : `🌳 ${DECK_META[tabs[0]].label} · ${comboBase.length} Karten`}
+                </span>
                 <button
                   type="button"
-                  onClick={() => setListsView({ key: tabs[0] })}
+                  onClick={() => (tabs[0] in LIST_BY_KEY ? setListsView({ key: tabs[0] }) : setFamilyView({ key: tabs[0] }))}
                   style={{ flexShrink: 0, minHeight: 36, padding: "0 12px", borderRadius: 10, border: "1px solid #3a5670", background: "none", color: "#8fb8d8", fontSize: 12, fontWeight: 700, cursor: "pointer" }}
                 >Tabelle →</button>
               </div>

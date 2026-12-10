@@ -18273,6 +18273,850 @@
     ]
   },
   {
+    "key": "verbfamilien",
+    "icon": "🌳",
+    "label": "Verbfamilien",
+    "added": "2026-12-10",
+    "note": "Ein Verb, viele Präfixe: auf·machen, zu·machen, bekommen … Die Tabellen: ☰ Mehr → 🌳 Verbfamilien",
+    "grammarTopics": [
+      "praefixverben",
+      "trennbare-verben"
+    ],
+    "alsoCards": [
+      "kindheit::auf·machen",
+      "weg::anmachen",
+      "hotel::ausmachen",
+      "veranstaltungen::aus·machen",
+      "natur-tourismus::mit·machen",
+      "arbeit::machen",
+      "unfall-notfall::hin·fallen",
+      "inseparable::gefallen",
+      "irregular::einfallen",
+      "irregular::fallen",
+      "reisen::ankommen",
+      "veranstaltungen::mit·kommen",
+      "irregular::zurückkommen",
+      "inseparable::bekommen",
+      "irregular::zurechtkommen",
+      "irregular::kommen",
+      "verkehr::auf·stehen",
+      "inseparable::verstehen",
+      "feste-glueckwuensche::bestehen",
+      "irregular::stehen",
+      "jahr::aufhören",
+      "andere-quellen::zuhören",
+      "inseparable::gehören",
+      "hotel::mitnehmen",
+      "medien::weg·nehmen",
+      "gesundheit-fitness::ab·nehmen",
+      "gesundheit-fitness::teil·nehmen",
+      "irregular::unternehmen",
+      "irregular::nehmen",
+      "tourismus2::ab·geben",
+      "irregular::ausgeben",
+      "irregular::geben",
+      "lebensmittel-einkaufen::bestellen",
+      "persoenlich::vor·stellen (sich)",
+      "medien::ab·stellen",
+      "firma-produkte::her·stellen",
+      "einrichtung::stellen",
+      "kleidung::an·ziehen",
+      "irregular::ausziehen",
+      "feste-glueckwuensche::um·ziehen",
+      "irregular::einziehen",
+      "irregular::ziehen",
+      "reisen::abfahren",
+      "irregular::losfahren",
+      "weg::weiterfahren",
+      "weg::zurückfahren",
+      "veranstaltungen::hin·fahren",
+      "buecher-presse::erfahren",
+      "irregular::fahren",
+      "essen-mengen::an·sehen",
+      "haus::aussehen",
+      "reisen::fernsehen",
+      "irregular::sehen",
+      "freizeit::besuchen",
+      "kultur::versuchen",
+      "unfall-notfall::untersuchen",
+      "essen-mengen::aus·suchen",
+      "buero::suchen",
+      "sprachen-lernen::auf·schreiben",
+      "weg::beschreiben",
+      "post-pakete::unterschreiben",
+      "irregular::schreiben",
+      "irregular::behalten",
+      "firma-produkte::unterhalten (sich)",
+      "irregular::halten",
+      "persoenlich::belegen",
+      "post-pakete::legen",
+      "reisen::einsteigen",
+      "reisen::aussteigen",
+      "reisen::umsteigen",
+      "irregular::steigen",
+      "reisen::mitbringen",
+      "mobilitaet::zurück·bringen",
+      "irregular::verbringen",
+      "hotel::bringen",
+      "kleidung::erzählen",
+      "reisen::einkaufen",
+      "andere-quellen::verkaufen",
+      "meintag::kaufen",
+      "meintag::einladen",
+      "irregular::laden"
+    ],
+    "cards": [
+      {
+        "type": "v",
+        "front": "zu·machen",
+        "sub": "hat zugemacht",
+        "english": "to close, to shut",
+        "example": "Kannst du bitte die Tür zumachen? Es zieht.",
+        "exampleEn": "Can you close the door, please? There's a draught.",
+        "note": "↔ aufmachen",
+        "level": "A2",
+        "forms": {
+          "praes": "macht zu",
+          "praet": "machte zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·machen",
+        "sub": "hat nachgemacht",
+        "english": "to copy, to imitate",
+        "example": "Die Kinder wollen immer alles nachmachen.",
+        "exampleEn": "The children always want to copy everything.",
+        "level": "B1",
+        "forms": {
+          "praes": "macht nach",
+          "praet": "machte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·fallen",
+        "sub": "ist umgefallen",
+        "english": "to fall over",
+        "example": "Pass auf, die Vase kann umfallen!",
+        "exampleEn": "Careful, the vase can fall over!",
+        "level": "A2",
+        "forms": {
+          "praes": "fällt um",
+          "praet": "fiel um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·fallen",
+        "sub": "ist ausgefallen",
+        "english": "to be cancelled",
+        "example": "Heute muss der Deutschkurs leider ausfallen.",
+        "exampleEn": "Unfortunately, the German course has to be cancelled today.",
+        "note": "Der Zug fällt aus. = The train is cancelled.",
+        "level": "A2",
+        "forms": {
+          "praes": "fällt aus",
+          "praet": "fiel aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·fallen",
+        "sub": "ist aufgefallen",
+        "english": "to be noticed, to stand out",
+        "example": "Ist dir etwas aufgefallen?",
+        "exampleEn": "Did you notice anything?",
+        "note": "+ Dativ: Mir ist aufgefallen, dass … = I noticed that …",
+        "level": "B1",
+        "forms": {
+          "praes": "fällt auf",
+          "praet": "fiel auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vorbei·kommen",
+        "sub": "ist vorbeigekommen",
+        "english": "to drop by, to come round",
+        "example": "Kannst du morgen kurz vorbeikommen?",
+        "exampleEn": "Can you drop by briefly tomorrow?",
+        "level": "A2",
+        "forms": {
+          "praes": "kommt vorbei",
+          "praet": "kam vorbei"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·kommen",
+        "sub": "ist vorgekommen",
+        "english": "to happen, to occur",
+        "example": "So ein Fehler darf nicht wieder vorkommen.",
+        "exampleEn": "A mistake like that must not happen again.",
+        "note": "Das kommt mir bekannt vor. = That seems familiar to me.",
+        "level": "B1",
+        "forms": {
+          "praes": "kommt vor",
+          "praet": "kam vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "entstehen",
+        "sub": "ist entstanden",
+        "english": "to arise, to be created",
+        "example": "Hier soll ein neuer Park entstehen.",
+        "exampleEn": "A new park is to be created here.",
+        "level": "B1",
+        "forms": {
+          "praes": "entsteht",
+          "praet": "entstand"
+        }
+      },
+      {
+        "type": "v",
+        "front": "hören",
+        "sub": "hat gehört",
+        "english": "to hear, to listen",
+        "example": "Hörst du die Musik von nebenan?",
+        "exampleEn": "Can you hear the music next door?",
+        "level": "A1",
+        "forms": {
+          "praes": "hört",
+          "praet": "hörte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·hören",
+        "sub": "hat angehört",
+        "english": "to listen to",
+        "example": "Ich möchte mir das neue Album anhören.",
+        "exampleEn": "I'd like to listen to the new album.",
+        "note": "Das hört sich gut an. = That sounds good.",
+        "level": "A2",
+        "forms": {
+          "praes": "hört an",
+          "praet": "hörte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·hören (sich)",
+        "sub": "hat sich umgehört",
+        "english": "to ask around",
+        "example": "Ich kann mich ja mal umhören.",
+        "exampleEn": "I can ask around.",
+        "level": "B1",
+        "forms": {
+          "praes": "hört sich um",
+          "praet": "hörte sich um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·nehmen",
+        "sub": "hat zugenommen",
+        "english": "to put on weight; to increase",
+        "example": "Im Urlaub habe ich drei Kilo zugenommen.",
+        "exampleEn": "I put on three kilos on holiday.",
+        "note": "↔ abnehmen",
+        "level": "A2",
+        "forms": {
+          "praes": "nimmt zu",
+          "praet": "nahm zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·nehmen",
+        "sub": "hat angenommen",
+        "english": "to accept; to assume",
+        "example": "Sie hat die neue Stelle angenommen.",
+        "exampleEn": "She accepted the new job.",
+        "level": "B1",
+        "forms": {
+          "praes": "nimmt an",
+          "praet": "nahm an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "benehmen (sich)",
+        "sub": "hat sich benommen",
+        "english": "to behave",
+        "example": "Die Kinder haben sich gut benommen.",
+        "exampleEn": "The children behaved well.",
+        "level": "B1",
+        "forms": {
+          "praes": "benimmt sich",
+          "praet": "benahm sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "übernehmen",
+        "sub": "hat übernommen",
+        "english": "to take over",
+        "example": "Kannst du morgen meine Schicht übernehmen?",
+        "exampleEn": "Can you take over my shift tomorrow?",
+        "level": "B1",
+        "forms": {
+          "praes": "übernimmt",
+          "praet": "übernahm"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·geben",
+        "sub": "hat aufgegeben",
+        "english": "to give up; to post (a parcel)",
+        "example": "Du darfst jetzt nicht aufgeben!",
+        "exampleEn": "You mustn't give up now!",
+        "note": "ein Paket aufgeben = to post a parcel",
+        "level": "A2",
+        "forms": {
+          "praes": "gibt auf",
+          "praet": "gab auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·geben",
+        "sub": "hat zurückgegeben",
+        "english": "to give back, to return",
+        "example": "Ich muss die Bücher morgen zurückgeben.",
+        "exampleEn": "I have to return the books tomorrow.",
+        "level": "A2",
+        "forms": {
+          "praes": "gibt zurück",
+          "praet": "gab zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·geben",
+        "sub": "hat angegeben",
+        "english": "to state, to give (details); to show off",
+        "example": "Hier müssen Sie Ihre Adresse angeben.",
+        "exampleEn": "Here you have to give your address.",
+        "note": "Er gibt immer an. = He always shows off.",
+        "level": "B1",
+        "forms": {
+          "praes": "gibt an",
+          "praet": "gab an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·geben",
+        "sub": "hat zugegeben",
+        "english": "to admit",
+        "example": "Er hat seinen Fehler zugegeben.",
+        "exampleEn": "He admitted his mistake.",
+        "level": "B1",
+        "forms": {
+          "praes": "gibt zu",
+          "praet": "gab zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vergeben",
+        "sub": "hat vergeben",
+        "english": "to forgive",
+        "example": "Kannst du mir vergeben?",
+        "exampleEn": "Can you forgive me?",
+        "level": "B1",
+        "forms": {
+          "praes": "vergibt",
+          "praet": "vergab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·stellen",
+        "sub": "hat eingestellt",
+        "english": "to hire; to set, to adjust",
+        "example": "Die Firma will zwei neue Mitarbeiter einstellen.",
+        "exampleEn": "The company wants to hire two new employees.",
+        "level": "B1",
+        "forms": {
+          "praes": "stellt ein",
+          "praet": "stellte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·stellen",
+        "sub": "hat ausgestellt",
+        "english": "to exhibit; to issue (a document)",
+        "example": "Das Amt hat mir einen neuen Pass ausgestellt.",
+        "exampleEn": "The office issued me a new passport.",
+        "level": "B1",
+        "forms": {
+          "praes": "stellt aus",
+          "praet": "stellte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "fest·stellen",
+        "sub": "hat festgestellt",
+        "english": "to notice, to find out",
+        "example": "Ich habe festgestellt, dass mein Fahrrad weg ist.",
+        "exampleEn": "I noticed that my bike was gone.",
+        "level": "B1",
+        "forms": {
+          "praes": "stellt fest",
+          "praet": "stellte fest"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erziehen",
+        "sub": "hat erzogen",
+        "english": "to bring up, to raise (children)",
+        "example": "Sie hat drei Kinder allein erzogen.",
+        "exampleEn": "She brought up three children on her own.",
+        "level": "B1",
+        "forms": {
+          "praes": "erzieht",
+          "praet": "erzog"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·ziehen",
+        "sub": "hat vorgezogen",
+        "english": "to prefer",
+        "example": "Ich würde den Zug vorziehen.",
+        "exampleEn": "I would prefer the train.",
+        "note": "Ich ziehe Tee dem Kaffee vor. = I prefer tea to coffee.",
+        "level": "B1",
+        "forms": {
+          "praes": "zieht vor",
+          "praet": "zog vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·fahren",
+        "sub": "ist mitgefahren",
+        "english": "to get a lift, to ride along",
+        "example": "Darf ich bei dir mitfahren?",
+        "exampleEn": "Can I get a lift with you?",
+        "level": "A2",
+        "forms": {
+          "praes": "fährt mit",
+          "praet": "fuhr mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verfahren (sich)",
+        "sub": "hat sich verfahren",
+        "english": "to get lost (driving)",
+        "example": "Ohne Navi habe ich mich total verfahren.",
+        "exampleEn": "Without the satnav I got completely lost.",
+        "level": "B1",
+        "forms": {
+          "praes": "verfährt sich",
+          "praet": "verfuhr sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·fahren",
+        "sub": "hat umgefahren",
+        "english": "to knock down, to run over",
+        "example": "Der Bus hat ein Verkehrsschild umgefahren.",
+        "exampleEn": "The bus knocked down a road sign.",
+        "note": "stress on UM · ↔ umFAHren = to drive around",
+        "level": "B1",
+        "forms": {
+          "praes": "fährt um",
+          "praet": "fuhr um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "umfahren",
+        "sub": "hat umfahren",
+        "english": "to drive around, to bypass",
+        "example": "Wir haben den Stau umfahren.",
+        "exampleEn": "We drove around the traffic jam.",
+        "note": "stress on FAH · ↔ UMfahren = to knock down",
+        "level": "B1",
+        "forms": {
+          "praes": "umfährt",
+          "praet": "umfuhr"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·sehen",
+        "sub": "hat nachgesehen",
+        "english": "to check, to look up",
+        "example": "Ich muss im Kalender nachsehen.",
+        "exampleEn": "I have to check in the calendar.",
+        "level": "A2",
+        "forms": {
+          "praes": "sieht nach",
+          "praet": "sah nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "wieder·sehen",
+        "sub": "hat wiedergesehen",
+        "english": "to see again",
+        "example": "Wann können wir uns wiedersehen?",
+        "exampleEn": "When can we see each other again?",
+        "note": "Auf Wiedersehen! = Goodbye!",
+        "level": "A2",
+        "forms": {
+          "praes": "sieht wieder",
+          "praet": "sah wieder"
+        }
+      },
+      {
+        "type": "v",
+        "front": "übersehen",
+        "sub": "hat übersehen",
+        "english": "to overlook, to miss",
+        "example": "Entschuldigung, ich habe das Schild übersehen.",
+        "exampleEn": "Sorry, I didn't see the sign.",
+        "level": "B1",
+        "forms": {
+          "praes": "übersieht",
+          "praet": "übersah"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·suchen",
+        "sub": "hat aufgesucht",
+        "english": "to go and see (a doctor, a place)",
+        "example": "Sie sollten einen Arzt aufsuchen.",
+        "exampleEn": "You should see a doctor.",
+        "level": "B1",
+        "forms": {
+          "praes": "sucht auf",
+          "praet": "suchte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·schreiben",
+        "sub": "hat abgeschrieben",
+        "english": "to copy (writing); to cheat",
+        "example": "Du darfst im Test nicht abschreiben!",
+        "exampleEn": "You mustn't copy in the test!",
+        "level": "A2",
+        "forms": {
+          "praes": "schreibt ab",
+          "praet": "schrieb ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verschreiben",
+        "sub": "hat verschrieben",
+        "english": "to prescribe",
+        "example": "Die Ärztin hat mir Tabletten verschrieben.",
+        "exampleEn": "The doctor prescribed me tablets.",
+        "level": "B1",
+        "forms": {
+          "praes": "verschreibt",
+          "praet": "verschrieb"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·halten",
+        "sub": "hat angehalten",
+        "english": "to stop (a vehicle)",
+        "example": "Können Sie bitte hier anhalten?",
+        "exampleEn": "Can you stop here, please?",
+        "level": "A2",
+        "forms": {
+          "praes": "hält an",
+          "praet": "hielt an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "fest·halten",
+        "sub": "hat festgehalten",
+        "english": "to hold (tight)",
+        "example": "Kannst du bitte die Leiter festhalten?",
+        "exampleEn": "Can you hold the ladder, please?",
+        "note": "sich festhalten = to hold on",
+        "level": "A2",
+        "forms": {
+          "praes": "hält fest",
+          "praet": "hielt fest"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erhalten",
+        "sub": "hat erhalten",
+        "english": "to receive (formal)",
+        "example": "Wir haben Ihren Brief erhalten.",
+        "exampleEn": "We have received your letter.",
+        "note": "= bekommen, but formal (letters, offices)",
+        "level": "B1",
+        "forms": {
+          "praes": "erhält",
+          "praet": "erhielt"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·halten",
+        "sub": "hat ausgehalten",
+        "english": "to bear, to stand",
+        "example": "Diese Hitze kann ich nicht aushalten.",
+        "exampleEn": "I can't stand this heat.",
+        "level": "B1",
+        "forms": {
+          "praes": "hält aus",
+          "praet": "hielt aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verhalten (sich)",
+        "sub": "hat sich verhalten",
+        "english": "to behave, to act",
+        "example": "Wie soll ich mich bei einem Unfall verhalten?",
+        "exampleEn": "How should I act in an accident?",
+        "level": "B1",
+        "forms": {
+          "praes": "verhält sich",
+          "praet": "verhielt sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "hin·legen (sich)",
+        "sub": "hat sich hingelegt",
+        "english": "to lie down",
+        "example": "Ich möchte mich kurz hinlegen.",
+        "exampleEn": "I'd like to lie down for a bit.",
+        "level": "A2",
+        "forms": {
+          "praes": "legt sich hin",
+          "praet": "legte sich hin"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überlegen",
+        "sub": "hat überlegt",
+        "english": "to think about, to consider",
+        "example": "Ich muss das noch überlegen.",
+        "exampleEn": "I still have to think about it.",
+        "note": "Das überlege ich mir. = I'll think about it.",
+        "level": "A2",
+        "forms": {
+          "praes": "überlegt",
+          "praet": "überlegte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·legen",
+        "sub": "hat abgelegt",
+        "english": "to take off (a coat); to take (an exam)",
+        "example": "Möchten Sie Ihren Mantel ablegen?",
+        "exampleEn": "Would you like to take off your coat?",
+        "note": "eine Prüfung ablegen = to take an exam",
+        "level": "B1",
+        "forms": {
+          "praes": "legt ab",
+          "praet": "legte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "fest·legen",
+        "sub": "hat festgelegt",
+        "english": "to fix, to set (a date)",
+        "example": "Wir müssen noch einen Termin festlegen.",
+        "exampleEn": "We still have to set a date.",
+        "level": "B1",
+        "forms": {
+          "praes": "legt fest",
+          "praet": "legte fest"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·steigen",
+        "sub": "ist aufgestiegen",
+        "english": "to climb up; to be promoted",
+        "example": "Unser Verein ist in die erste Liga aufgestiegen.",
+        "exampleEn": "Our club has been promoted to the first division.",
+        "level": "B1",
+        "forms": {
+          "praes": "steigt auf",
+          "praet": "stieg auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bei·bringen",
+        "sub": "hat beigebracht",
+        "english": "to teach (sb sth)",
+        "example": "Mein Vater hat mir das Schwimmen beigebracht.",
+        "exampleEn": "My father taught me to swim.",
+        "note": "jemandem (Dat.) etwas beibringen",
+        "level": "B1",
+        "forms": {
+          "praes": "bringt bei",
+          "praet": "brachte bei"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·bringen",
+        "sub": "hat umgebracht",
+        "english": "to kill",
+        "example": "Wer hat den Mann umgebracht?",
+        "exampleEn": "Who killed the man?",
+        "note": "⚠ not \"bring around\"",
+        "level": "B1",
+        "forms": {
+          "praes": "bringt um",
+          "praet": "brachte um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zählen",
+        "sub": "hat gezählt",
+        "english": "to count",
+        "example": "Das Kind kann schon bis zehn zählen.",
+        "exampleEn": "The child can already count to ten.",
+        "note": "↔ zahlen = to pay",
+        "level": "A1",
+        "forms": {
+          "praes": "zählt",
+          "praet": "zählte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·zählen",
+        "sub": "hat nachgezählt",
+        "english": "to count again, to check",
+        "example": "Sie müssen das Wechselgeld immer nachzählen.",
+        "exampleEn": "You should always count your change.",
+        "level": "A2",
+        "forms": {
+          "praes": "zählt nach",
+          "praet": "zählte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·zählen",
+        "sub": "hat aufgezählt",
+        "english": "to list, to name one after another",
+        "example": "Kannst du alle Monate aufzählen?",
+        "exampleEn": "Can you list all the months?",
+        "level": "B1",
+        "forms": {
+          "praes": "zählt auf",
+          "praet": "zählte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verzählen (sich)",
+        "sub": "hat sich verzählt",
+        "english": "to miscount",
+        "example": "Moment, ich habe mich verzählt.",
+        "exampleEn": "Hang on, I miscounted.",
+        "level": "B1",
+        "forms": {
+          "praes": "verzählt sich",
+          "praet": "verzählte sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·kaufen",
+        "sub": "hat abgekauft",
+        "english": "to buy (from sb)",
+        "example": "Ich habe meinem Nachbarn sein altes Fahrrad abgekauft.",
+        "exampleEn": "I bought my neighbour's old bike from him.",
+        "note": "Das kaufe ich dir nicht ab! = I don't believe that!",
+        "level": "B1",
+        "forms": {
+          "praes": "kauft ab",
+          "praet": "kaufte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·laden",
+        "sub": "hat aufgeladen",
+        "english": "to charge (a phone, a battery)",
+        "example": "Ich muss mein Handy aufladen.",
+        "exampleEn": "I have to charge my phone.",
+        "level": "A2",
+        "forms": {
+          "praes": "lädt auf",
+          "praet": "lud auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "herunter·laden",
+        "sub": "hat heruntergeladen",
+        "english": "to download",
+        "example": "Du kannst die App kostenlos herunterladen.",
+        "exampleEn": "You can download the app for free.",
+        "level": "A2",
+        "forms": {
+          "praes": "lädt herunter",
+          "praet": "lud herunter"
+        }
+      },
+      {
+        "type": "v",
+        "front": "hoch·laden",
+        "sub": "hat hochgeladen",
+        "english": "to upload",
+        "example": "Ich habe die Fotos schon hochgeladen.",
+        "exampleEn": "I've already uploaded the photos.",
+        "level": "B1",
+        "forms": {
+          "praes": "lädt hoch",
+          "praet": "lud hoch"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·laden",
+        "sub": "hat ausgeladen",
+        "english": "to unload; to uninvite",
+        "example": "Wir müssen noch das Auto ausladen.",
+        "exampleEn": "We still have to unload the car.",
+        "level": "B1",
+        "forms": {
+          "praes": "lädt aus",
+          "praet": "lud aus"
+        }
+      }
+    ]
+  },
+  {
     "key": "andere-quellen",
     "icon": "📚",
     "label": "Andere Quellen",

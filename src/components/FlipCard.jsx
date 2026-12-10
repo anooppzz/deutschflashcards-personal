@@ -12,6 +12,10 @@ import LookupLinks from "./LookupLinks";
 import { MelodyText } from "./MelodyText";
 import { wordLinks, wordQuestion, wordSubject } from "../engine/lookup";
 
+// the CEFR tag in the corner (B1: the folded extras of 🌳 Verbfamilien)
+const LEVEL_COLOR = { A1: "#5fa85f", A2: "#e0833b", B1: "#a98bd8" };
+const LEVEL_TITLE = { A1: "CEFR A1 (beginner)", A2: "CEFR A2 (elementary)", B1: "CEFR B1 (intermediate)" };
+
 function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge, type, gender, deck, cardId, lang = "en", level, source, sources, note, showMarks = true }) {
   const { progress, mark } = useContext(ProgressCtx);
   const { openGrammar, linksFor, returnCard } = useContext(GrammarNavCtx);
@@ -127,11 +131,11 @@ function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge
           {computedBadge && <span style={badgeStyle(computedAccent)}>{computedBadge}</span>}
           {level && (
             <span
-              title={level === "A1" ? "CEFR A1 (beginner)" : "CEFR A2 (elementary)"}
+              title={LEVEL_TITLE[level]}
               style={{
                 position: "absolute", top: 14, right: 14, fontSize: 10, fontWeight: 700, letterSpacing: 0.5,
-                color: level === "A1" ? "#5fa85f" : "#e0833b",
-                border: `1px solid ${level === "A1" ? "#5fa85f" : "#e0833b"}`,
+                color: LEVEL_COLOR[level],
+                border: `1px solid ${LEVEL_COLOR[level]}`,
                 borderRadius: 6, padding: "2px 8px",
               }}
             >{level}</span>
@@ -291,7 +295,7 @@ FlipCard.propTypes = {
   deck: PropTypes.string,
   cardId: PropTypes.string,
   lang: PropTypes.string,
-  level: PropTypes.oneOf(["A1", "A2"]),
+  level: PropTypes.oneOf(["A1", "A2", "B1"]),
   source: PropTypes.string,
   sources: PropTypes.arrayOf(PropTypes.string),
   note: PropTypes.string,

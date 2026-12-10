@@ -38,3 +38,4 @@ export { default as ReadingView } from "./reading/ReadingView";
 export { default as ChunkView } from "./saetze/ChunkView";
 export { default as DtzTrainer } from "./exam/DtzTrainer";
 export { default as ListView } from "./lists/ListView";
+export { default as FamilyView } from "./families/FamilyView";

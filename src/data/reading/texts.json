@@ -1708,5 +1708,43 @@
     "answer": "falsch"
    }
   ]
+ },
+ {
+  "key": "verbfamilien",
+  "level": "A2",
+  "deck": "verbfamilien",
+  "title": "Ein chaotischer Montag",
+  "paragraphs": [
+   "Am Montag ist Tom zu spät [[aufgestanden|auf·stehen]]. Schnell [[macht er das Fenster zu|zu·machen]], [[zieht seine Jacke an|an·ziehen]] und [[macht das Licht aus|ausmachen]]. Leider ist sein Handy leer – er hat vergessen, es [[aufzuladen|auf·laden]].",
+   "Am Bahnhof [[hört|hören]] er: „Der Zug nach Köln [[fällt aus|aus·fallen]].“ Tom muss einen anderen Zug nehmen und in Bonn [[umsteigen]]. Im Zug sitzt eine alte Dame neben ihm. Sie [[erzählt|erzählen]] von ihrer Reise, und Tom [[hört ihr zu|zuhören]].",
+   "Im Büro [[bekommt|bekommen]] Tom eine E-Mail: Das Meeting ist erst morgen! Zuerst ärgert er sich, dann muss er lachen. Am Abend [[legt er sich früh hin|hin·legen (sich)]] und [[überlegt|überlegen]]: Morgen [[stehe ich früher auf|auf·stehen]]!"
+  ],
+  "en": [
+   "On Monday Tom got up too late. Quickly he closes the window, puts on his jacket and switches off the light. Unfortunately his phone is dead – he forgot to charge it.",
+   "At the station he hears: “The train to Cologne is cancelled.” Tom has to take another train and change in Bonn. On the train an old lady sits next to him. She talks about her trip, and Tom listens to her.",
+   "At the office Tom gets an e-mail: the meeting is only tomorrow! At first he's annoyed, then he has to laugh. In the evening he goes to bed early and thinks: Tomorrow I'll get up earlier!"
+  ],
+  "questions": [
+   {
+    "q": "Tom ist pünktlich aufgestanden.",
+    "en": "Tom got up on time.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Der Zug nach Köln fällt aus.",
+    "en": "The train to Cologne is cancelled.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was bekommt Tom im Büro?",
+    "en": "What does Tom get at the office?",
+    "options": [
+     "eine E-Mail",
+     "einen Brief",
+     "ein Paket"
+    ],
+    "answer": "eine E-Mail"
+   }
+  ]
  }
 ]

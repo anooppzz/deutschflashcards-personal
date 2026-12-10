@@ -18,6 +18,7 @@ import DTZ_WRITING from "./exam/dtz-schreiben.json";
 import DTZ_SPEAKING from "./exam/dtz-sprechen.json";
 import CHUNK_SETS from "./speaking/chunks.json";
 import WORD_LISTS from "./lists/lists.json";
+import VERB_FAMILIES from "./families/verb-families.json";
 
 export {
   IRREGULAR_VERBS,
@@ -36,6 +37,7 @@ export {
   DTZ_SPEAKING,
   CHUNK_SETS,
   WORD_LISTS,
+  VERB_FAMILIES,
 };
 
 // Deck registry for the multi-topic (combined) mode - maps each deck key to
@@ -81,6 +83,14 @@ const LIST_SOURCES = new Map();
 WORD_LISTS.forEach((l) => l.rows.forEach((r) => r.cards.forEach((id) => {
   LIST_SOURCES.set(id, [...new Set([...(LIST_SOURCES.get(id) || []), l.source])]);
 })));
+// 🌳 Verbfamilien (data/families/verb-families.json): a base verb and its
+// prefix verbs (machen → auf·machen, zu·machen …). Like a word list, each
+// row names existing cards by id - the verbs live in their chapters (or in
+// the 🌳 Verbfamilien chapter), so progress is shared. A family can be
+// studied like a topic: its base verb first, then every row's first card.
+export const FAMILY_BY_KEY = Object.fromEntries(VERB_FAMILIES.map((f) => [f.key, f]));
+export const familyCardIds = (f) => [f.base[0], ...f.rows.map((r) => r.cards[0])];
+
 // every source of a card: its own `source` first, then the books of its lists
 export const sourcesOf = (deck, front, source) => {
   const extra = LIST_SOURCES.get(`${deck}::${front}`);

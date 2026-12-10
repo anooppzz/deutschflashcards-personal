@@ -5,6 +5,7 @@ describe("distinctLevels", () => {
   it("returns only the levels actually present, in A1-then-A2 order", () => {
     const cards = [{ level: "A2" }, { level: "A1" }, { level: "A2" }];
     expect(distinctLevels(cards)).toEqual(["A1", "A2"]);
+    expect(distinctLevels([{ level: "B1" }, { level: "A2" }])).toEqual(["A2", "B1"]);
   });
   it("returns an empty array when nothing has a level", () => {
     expect(distinctLevels([{ front: "x" }])).toEqual([]);

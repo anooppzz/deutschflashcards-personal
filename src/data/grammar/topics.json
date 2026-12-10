@@ -1401,6 +1401,135 @@
     ]
   },
   {
+    "key": "praefixverben",
+    "level": "A2",
+    "group": {"de": "Verben", "en": "Verbs"},
+    "title": {"de": "Präfixverben: aufmachen, zumachen, bekommen", "en": "Prefix verbs: one verb, many meanings"},
+    "intro": {
+      "what": {
+        "de": "Grundverb + Präfix = ein neues Verb: machen → **auf**machen, **zu**machen, **mit**machen.",
+        "en": "Base verb + prefix = a new verb: machen (make) → **auf**machen (open), **zu**machen (close), **mit**machen (join in)."
+      },
+      "when": {
+        "de": "Ständig: Tür **zu**machen, Licht **an**machen, Geld **aus**geben, Post **be**kommen.",
+        "en": "All the time: close the door, switch on the light, spend money, get mail."
+      },
+      "english": {
+        "de": "Wie Phrasal Verbs: turn on / turn off = **an**machen / **aus**machen. Aber: **be**kommen ist nicht become!",
+        "en": "Like phrasal verbs: turn on / turn off = **an**machen / **aus**machen. But: **be**kommen is not become!"
+      },
+      "remember": {"de": "Mach bitte das Fenster zu, es ist kalt.", "en": "Please close the window, it's cold."}
+    },
+    "summary": {
+      "de": "Das Präfix ändert die Bedeutung: oft kannst du sie raten (**auf**machen = öffnen), oft nicht (**be**kommen = get).",
+      "en": "The prefix changes the meaning: often you can guess it (**auf**machen = open), often not (**be**kommen = get)."
+    },
+    "sections": [
+      {
+        "type": "table",
+        "id": "trennbare-praefixe",
+        "title": {"de": "Was bedeutet das Präfix? (trennbar)", "en": "What does the prefix mean? (separable)"},
+        "head": [{"de": "Präfix", "en": "Prefix"}, {"de": "Englisch", "en": "English"}, {"de": "Beispiele", "en": "Examples"}],
+        "rows": [
+          ["**auf**", "up, open", "aufstehen, aufmachen"],
+          ["**zu**", "closed; towards", "zumachen, zuhören"],
+          ["**an**", "on; start; arrive", "anmachen, anfangen, ankommen"],
+          ["**aus**", "out; off", "aussteigen, ausmachen"],
+          ["**ein**", "in, into", "einsteigen, einziehen"],
+          ["**ab**", "away, off, down", "abfahren, abnehmen"],
+          ["**mit**", "along, with", "mitkommen, mitnehmen"],
+          ["**nach**", "after; check", "nachsprechen, nachsehen"],
+          ["**vor**", "in front; before", "vorstellen, vorlesen"],
+          ["**zurück**", "back", "zurückgeben, zurückfahren"],
+          ["**weg**", "away", "weggehen, wegnehmen"],
+          ["**um**", "around; change", "umsteigen, umziehen"],
+          ["**fest**", "tight, fixed", "festhalten, festlegen"]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "untrennbare-praefixe",
+        "title": {"de": "Untrennbare Präfixe", "en": "Inseparable prefixes"},
+        "head": [{"de": "Präfix", "en": "Prefix"}, {"de": "Englisch", "en": "English"}, {"de": "Beispiele", "en": "Examples"}],
+        "rows": [
+          ["**be**", "needs an object (Akk.)", "besuchen, beschreiben"],
+          ["**ver**", "wrong; away; changed", "sich verfahren, verkaufen"],
+          ["**er**", "result, done", "erzählen, erfahren"],
+          ["**ent**", "away, out of", "entschuldigen, entstehen"],
+          ["**ge**", "no fixed meaning", "gefallen, gehören"],
+          ["**zer**", "to pieces", "zerbrechen"]
+        ]
+      },
+      {
+        "type": "points",
+        "title": {"de": "Raten oder neu lernen?", "en": "Guess it or learn it?"},
+        "items": [
+          {
+            "de": "🟢 Oft kannst du raten: auf + machen = öffnen, mit + kommen = mitgehen.",
+            "en": "🟢 Often you can guess: auf (open) + machen (make) = open, mit (along) + kommen (come) = come along."
+          },
+          {
+            "de": "🔴 Oft nicht: bekommen, einfallen, erfahren, verstehen – lerne sie wie neue Wörter.",
+            "en": "🔴 Often not: bekommen (get), einfallen (occur to), erfahren (find out), verstehen (understand) – learn them like new words."
+          },
+          {
+            "de": "Lerne Paare: **an** ↔ **aus**, **auf** ↔ **zu**, **ein** ↔ **aus**, **ab** ↔ **zu**nehmen.",
+            "en": "Learn pairs: **an** (on) ↔ **aus** (off), **auf** (open) ↔ **zu** (closed), **ein** (in) ↔ **aus** (out), **ab**nehmen (lose weight) ↔ **zu**nehmen (gain weight)."
+          },
+          {
+            "de": "Trennbar heißt betont: **AUF**machen. Untrennbar: ver**STE**hen, kein ge- im Perfekt.",
+            "en": "Separable means stressed: **AUF**machen. Inseparable: ver**STE**hen, and no ge- in the Perfekt."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "id": "haben-oder-sein",
+        "title": {"de": "Achtung: haben oder sein?", "en": "Watch out: haben or sein?"},
+        "head": [{"de": "Verb", "en": "Verb"}, {"de": "Perfekt", "en": "Perfekt"}],
+        "rows": [
+          ["fallen", {"t": "Ich bin **gefallen**.", "en": "I fell."}],
+          ["gefallen", {"t": "Das Buch **hat** mir **gefallen**.", "en": "I liked the book."}],
+          ["kommen", {"t": "Er **ist** spät **gekommen**.", "en": "He came late."}],
+          ["bekommen", {"t": "Er **hat** Post **bekommen**.", "en": "He got some mail."}],
+          ["stehen", {"t": "Ich **habe** lange **gestanden**.", "en": "I stood for a long time."}],
+          ["aufstehen", {"t": "Ich **bin** früh **aufgestanden**.", "en": "I got up early."}]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "doppelpraefixe",
+        "title": {"de": "B1: um, über, wieder – trennbar oder nicht", "en": "B1: um, über, wieder – separable or not"},
+        "head": [{"de": "trennbar (betont)", "en": "separable (stressed)"}, {"de": "untrennbar", "en": "inseparable"}],
+        "rows": [
+          [{"de": "**UM**fahren = umwerfen", "en": "**UM**fahren = knock down"}, {"de": "um**FAH**ren = herumfahren", "en": "um**FAH**ren = drive around"}],
+          [{"t": "Er hat das Schild **umgefahren**.", "en": "He knocked the sign down."}, {"t": "Wir haben den Stau **umfahren**.", "en": "We drove around the traffic jam."}],
+          [{"t": "Die Fähre setzt uns **über**.", "en": "The ferry takes us across."}, {"t": "Ich **übersetze** den Text.", "en": "I translate the text."}],
+          [{"t": "Ich hole mir das Buch **wieder**.", "en": "I'll fetch the book back."}, {"t": "Bitte **wiederholen** Sie das.", "en": "Please repeat that."}]
+        ]
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "**bekommen** ist nicht become! Ich bekomme einen Brief = I get a letter. become = **werden**.",
+          "en": "**bekommen** is not become! Ich bekomme einen Brief = I get a letter. become = **werden**."
+        }
+      },
+      {
+        "type": "warning",
+        "text": {
+          "de": "gefallen, gehören, zuhören, einfallen brauchen den **Dativ**: Das Kleid gefällt **mir**.",
+          "en": "gefallen (please), gehören (belong), zuhören (listen), einfallen (occur to) take the **Dativ**: Das Kleid gefällt **mir** (I like the dress)."
+        }
+      }
+    ],
+    "examples": [
+      {"de": "Mach bitte die Tür zu.", "en": "Please close the door."},
+      {"de": "Mir ist keine Idee eingefallen.", "en": "I couldn't think of an idea."},
+      {"de": "Ich habe ein Paket bekommen.", "en": "I got a parcel."}
+    ]
+  },
+  {
     "key": "imperativ",
     "level": "A1",
     "group": {"de": "Verben", "en": "Verbs"},

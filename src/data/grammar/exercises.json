@@ -122,6 +122,18 @@
     {"q": "Was ___ du am Wochenende? (machen)", "options": ["machst", "macht", "machen"], "answer": "machst", "en": "What are you doing at the weekend?", "why": {"de": "du → -st: du machst.", "en": "du → -st: du machst."}},
     {"q": "Meine Eltern ___ in Hamburg. (leben)", "options": ["leben", "lebt", "lebst"], "answer": "leben", "en": "My parents live in Hamburg.", "why": {"de": "sie (Plural) → -en: sie leben.", "en": "they → -en: sie leben."}}
   ],
+  "praefixverben": [
+    {"q": "Kannst du bitte das Radio ___? Es ist zu laut.", "options": ["ausmachen", "anmachen", "aufmachen"], "answer": "ausmachen", "en": "Can you turn off the radio, please? It's too loud.", "why": {"de": "aus = aus, an = an: ausmachen = ausschalten.", "en": "aus = off: ausmachen = switch off."}},
+    {"q": "Hast du meine E-Mail ___?", "options": ["bekommen", "gekommen", "angekommen"], "answer": "bekommen", "en": "Did you get my e-mail?", "why": {"de": "bekommen = erhalten (nicht become!).", "en": "bekommen = get (not become!)."}},
+    {"q": "Mir ___ leider kein gutes Wort ein.", "options": ["fällt", "gefällt", "fällt auf"], "answer": "fällt", "en": "Sadly, I can't think of a good word.", "why": {"de": "einfallen: fällt … ein, das Präfix steht am Ende.", "en": "einfallen: fällt … ein, the prefix goes to the end."}},
+    {"q": "Der Bus ___ heute aus, wir müssen laufen.", "options": ["fällt", "kommt", "steht"], "answer": "fällt", "en": "The bus is cancelled today, we have to walk.", "why": {"de": "ausfallen = nicht stattfinden.", "en": "ausfallen = to be cancelled."}},
+    {"q": "Ich ___ meine Freundin am Wochenende.", "options": ["besuche", "versuche", "suche aus"], "answer": "besuche", "en": "I'm visiting my girlfriend at the weekend.", "why": {"de": "besuchen = visit, versuchen = try.", "en": "besuchen = visit, versuchen = try."}},
+    {"q": "Wir sind in Frankfurt in den ICE ___.", "options": ["umgestiegen", "umgezogen", "umgefahren"], "answer": "umgestiegen", "en": "We changed to the ICE in Frankfurt.", "why": {"de": "umsteigen = den Zug wechseln.", "en": "umsteigen = to change trains."}},
+    {"q": "Ich ___ heute um sechs Uhr aufgestanden.", "options": ["bin", "habe", "werde"], "answer": "bin", "en": "I got up at six today.", "why": {"de": "stehen → hat, aber aufstehen → ist.", "en": "stehen → hat, but aufstehen → ist."}},
+    {"q": "Das Konzert ___ mir sehr gut gefallen.", "options": ["hat", "ist", "wird"], "answer": "hat", "en": "I liked the concert very much.", "why": {"de": "gefallen → hat, fallen → ist.", "en": "gefallen → hat, fallen → ist."}},
+    {"q": "Mein Zug ___ um zehn Uhr ab.", "options": ["fährt", "kommt", "steigt"], "answer": "fährt", "en": "My train leaves at ten.", "why": {"de": "abfahren = losfahren.", "en": "abfahren = to depart."}},
+    {"q": "Hast du schon ___, wann der Kurs anfängt?", "options": ["erfahren", "gefahren", "abgefahren"], "answer": "erfahren", "en": "Have you found out yet when the course starts?", "why": {"de": "erfahren = herausfinden, mit hat.", "en": "erfahren = find out, with hat."}}
+  ],
   "trennbare-verben": [
     {"q": "Ich räume heute mein Zimmer ___.", "options": ["auf", "an", "ab"], "answer": "auf", "en": "I'm tidying my room today.", "why": {"de": "aufräumen: das Präfix auf steht am Ende.", "en": "aufräumen: the prefix auf goes to the end."}},
     {"q": "Wann kommt der Zug ___?", "options": ["an", "ab", "auf"], "answer": "an", "en": "When does the train arrive?", "why": {"de": "ankommen = arrive.", "en": "ankommen = to arrive."}},

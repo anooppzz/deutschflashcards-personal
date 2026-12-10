@@ -1,4 +1,4 @@
-// Global level (A1/A2) and source (book · chapter) filtering. These are
+// Global level (A1/A2/B1) and source (book · chapter) filtering. These are
 // crosscutting facets, not a navigation hierarchy - a card's topic, level,
 // and source are independent axes (see project conversation history for
 // the reasoning). This module intersects all three against a card.
@@ -6,7 +6,7 @@
 // All distinct levels present in a set of cards, in a fixed sensible order.
 export const distinctLevels = (cards) => {
   const present = new Set(cards.map((c) => c.level).filter(Boolean));
-  return ["A1", "A2"].filter((l) => present.has(l));
+  return ["A1", "A2", "B1"].filter((l) => present.has(l));
 };
 
 // A card's sources: its own `source` plus the books whose word lists

@@ -104,6 +104,7 @@ src/data/grammar/topics.json   grammar reference (the Grammatik tab)
 src/data/grammar/exercises.json  ✏️ Üben questions per topic (see below)
 src/data/reading/texts.json  📰 Lesen: one short A2 text per chapter (see below)
 src/data/lists/lists.json  📋 Wortlisten: lists from other books (see "Word lists" below)
+src/data/families/verb-families.json  🌳 Verbfamilien (see "Verb families" below)
 src/data/exam/dtz-sets.json  🎓 DTZ practice sets (Hören 1–20 + Lesen 21–45) – the format
                            is in docs/DTZ_FORMAT.md; follow it exactly for new sets
 src/data/index.js          exports; ALL_CARDS = every card in one flat list
@@ -256,7 +257,7 @@ learner's own single words go.
   "example": "Können wir bitte die Rechnung haben?",
   "exampleEn": "Could we have the bill, please?",
   "note": "…",                    // optional one-line tip on the back
-  "level": "A2",                  // A1 or A2
+  "level": "A2",                  // A1, A2 (B1 only for the folded 🌳 Verbfamilien extras)
   "source": "Menschen A2 · Einheit 10",   // chapter cards from the textbook
   "grammar": ["praep-dativ"],     // optional hand links to grammar topics
   "forms": {"praes": "fährt ab", "praet": "fuhr ab"},  // VERBS: er/sie/es + Präteritum (see below)
@@ -407,6 +408,22 @@ Verben, Verben mit Dativ). A list never copies cards: each row names existing ca
   (`data/index.js sourcesOf`); the source chips match any of them ("Ohne Quelle" = none).
 - Renaming a card: update its id in the lists too – `src/data/lists.test.js` fails otherwise.
 - A list key is picked like a topic in 📚 Themen (App.jsx `tabs`, `listCards`).
+
+## Verb families (`families/verb-families.json`, 🌳 Verbfamilien in ☰ Mehr)
+
+A base verb and its prefix verbs (machen → auf·machen, zu·machen, mit·machen …). Like a
+word list, rows name existing cards; verbs not in the app yet go into the 🌳 Verbfamilien
+chapter (`verbfamilien`), whose `alsoCards` must list every other family card (a test checks).
+
+`{ "key": "fam-machen", "verb": "machen", "base": ["arbeit::machen"], "note": "…", "rows":
+[{ "cards": ["kindheit::auf·machen"], "sep": true, "guess": true, "tip": "+ Dativ" }],
+"quiz": [{ "q": "… ___ …", "options": [3], "answer", "en" }] }`
+
+- `sep`: separable (a front with "·" must be true; be-/ver-/er-/ent-/ge-… must be false).
+- `guess`: 🟢 the meaning follows from prefix + verb; false = 🔴 learn it as a new word.
+- The ⚠ haben/sein mark is computed from VERB_FORMS – no field. Cards with `"level": "B1"`
+  are folded on the family page. View: `modes/families/FamilyView.jsx`; tests
+  `modes/families/families.test.js`.
 
 ## Speaking chunks (`speaking/chunks.json`, the 🧱 Sätze mode)
 

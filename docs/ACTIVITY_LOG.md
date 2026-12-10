@@ -39,6 +39,9 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
+- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 20 families on the phone;
+  more families (gehen, sprechen, rufen, setzen, schlagen …) or more quiz questions if wanted.
+
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
 
@@ -219,6 +222,37 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-10 – 🌳 Verbfamilien: base verbs and their prefix verbs
+- Asked by the learner ("machen, zumachen, aufmachen; fallen, gefallen, einfallen …"). Their
+  choices: own section in ☰ Mehr · 20 families · B1 verbs folded · new verbs in their own deck.
+- **☰ Mehr → 🌳 Verbfamilien** (`src/modes/families/FamilyView.jsx`, data
+  `src/data/families/verb-families.json`): the list of families; a family = base verb, then
+  each prefix verb with the prefix coloured (orange = separable, green = inseparable),
+  🟢 meaning you can guess / 🔴 learn as a new word, ⚠ when the Perfekt helper differs from
+  the base verb's (computed from VERB_FORMS), a short tip (+ Dativ …), B1 verbs folded,
+  🎯 3 questions per family, 📖 link to the rule. Tap a verb = its card (the same card as in
+  its chapter). "🃏 Lernen" studies one family like a 📋 list (App.jsx `isCollection`).
+- **Families:** machen, fallen, kommen, stehen, hören, nehmen, geben, stellen, ziehen, fahren,
+  sehen, suchen, schreiben, halten, legen, steigen, bringen, zählen, kaufen, laden.
+- **New chapter 🌳 Verbfamilien** (`verbfamilien`, added 2026-12-10, before 📚 Andere
+  Quellen): 56 new verb cards (21 A1/A2, 35 B1) + `alsoCards` for the 81 family verbs that
+  already existed (**already in the app → linked**, e.g. auf·machen, anmachen, ausmachen,
+  aus·machen, gefallen, einfallen, bekommen, verstehen, bestellen, erfahren, erzählen …;
+  the full list is the chapter's `alsoCards`). A test keeps alsoCards in step with the families.
+  📰 Lesen text "Ein chaotischer Montag".
+- **Grammar:** new topic `praefixverben` (Verben, after Trennbare Verben): prefix meanings
+  (separable + inseparable), 🟢/🔴, haben oder sein, B1 um/über/wieder, 10 ✏️ Üben questions.
+- **B1 level:** cards may now be `"level": "B1"` (filters.js, FlipCard tag in purple, Filter chip).
+- Tests: `src/modes/families/families.test.js` (ids, prefix + separable marks, Perfekt, quiz
+  format, chapter in sync).
+
+| What | Where to find it |
+|---|---|
+| The families | ☰ Mehr → 🌳 Verbfamilien |
+| One family as cards | 🌳 Verbfamilien → a family → 🃏 Lernen |
+| All family verbs as cards | 🃏 Lernen → 📚 Themen → Weitere Themen → 🌳 Verbfamilien |
+| The rule | 📖 Grammatik → Verben → Präfixverben (or 📖 in the family page) |
 
 ### 2026-12-09 – 👄 Pronunciation drills for Einheit 3–12
 - Asked by the learner. New 🧱 Sätze sets `aussprache-3` … `aussprache-12`, so every Einheit (1–24)
