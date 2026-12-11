@@ -39,10 +39,10 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **Goethe B1 nouns (2026-12-11):** ~640 nouns from the Goethe-Zertifikat B1 list are still not
+- [ ] **Goethe B1 nouns (2026-12-11):** ~540 nouns from the Goethe-Zertifikat B1 list are still not
   in the app (not stored: re-extract them from the Goethe-Zertifikat B1 Wortliste PDF on
-  www.goethe.de – allowed in the cloud environment – and compare with all decks). Done: Ämter & Recht, Arbeit & Beruf. Next suggested: Wohnen, Gesundheit, Verkehr,
-  Medien – one new "(B1)" chapter per theme, only when the learner asks.
+  www.goethe.de – allowed in the cloud environment – and compare with all decks). Done: Ämter & Recht, Arbeit & Beruf, Wohnen & Haushalt, Gesundheit. Next suggested:
+  Verkehr & Reisen, Medien & Technik, Natur & Umwelt, Gesellschaft – one new "(B1)" chapter per theme, only when the learner asks.
 - [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 81 families on the phone.
   gehen, sprechen, rufen, the deck-check, web-check and Goethe-list families: done 2026-12-11.
 
@@ -226,6 +226,26 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – Goethe B1 nouns, batch 2: 🏘️ Wohnen & Haushalt (B1), 🩺 Gesundheit (B1)
+- Asked by the learner ("next batch: Wohnen and Gesundheit"). Two new chapters (added
+  2026-12-11, before 📚 Andere Quellen), all B1, source `Goethe-Wortliste B1`:
+  - `b1-wohnen` 🏘️ **Wohnen & Haushalt (B1)** – 48 nouns: das Gebäude, das Grundstück, die
+    Etage, das Treppenhaus, der Hof, die Wohngemeinschaft, der Mieter, die Umgebung, der Vorort,
+    der Lärm, die Klingel, die Steckdose, die Mülltonne, die Müllabfuhr, der Fleck, die Schüssel …
+  - `b1-gesundheit` 🩺 **Gesundheit (B1)** – 50 nouns: das Knie, die Schulter, die Haut, der
+    Knochen, der Muskel, der Husten, der Schnupfen, die Erkältung, der Patient, die Salbe, die
+    Spritze, das Pflaster, das Schmerzmittel, die Besserung, die Ernährung, die Drogerie, der
+    Notruf, der Notausgang …
+- Left out (already in the app under another word): das Erdgeschoß (das Erdgeschoss), der Lift
+  (der Aufzug), der Korridor (der Flur), die Couch (das Sofa). Nothing linked.
+- 📰 Lesen: "Ärger im Treppenhaus" and "Gute Besserung!".
+
+| What | Where to find it |
+|---|---|
+| Wohnen nouns | 🃏 Lernen → 📚 Themen → 🏘️ Wohnen & Haushalt (B1) (also 🆕 on the start screen) |
+| Gesundheit nouns | 🃏 Lernen → 📚 Themen → 🩺 Gesundheit (B1) |
+| Reading texts | ☰ Mehr → 📰 Lesen → "Ärger im Treppenhaus", "Gute Besserung!" |
 
 ### 2026-12-11 – Goethe B1 nouns, batch 1: ⚖️ Ämter & Recht (B1), 🧰 Arbeit & Beruf (B1)
 - Asked by the learner ("add the B1 nouns too, start with Ämter and Arbeit"). From the ~767 B1

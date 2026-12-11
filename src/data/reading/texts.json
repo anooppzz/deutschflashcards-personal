@@ -1860,5 +1860,81 @@
     "answer": "richtig"
    }
   ]
+ },
+ {
+  "key": "b1-wohnen",
+  "level": "B1",
+  "deck": "b1-wohnen",
+  "title": "Ärger im Treppenhaus",
+  "paragraphs": [
+   "Familie Novak wohnt in einem großen [[Gebäude|das Gebäude]] in einem [[Vorort|der Vorort]] von Hamburg. Die Wohnung ist in der vierten [[Etage|die Etage]], und es gibt eine kleine [[Terrasse|die Terrasse]]. Die [[Umgebung|die Umgebung]] ist schön und ruhig – meistens.",
+   "Aber seit zwei Wochen gibt es Ärger. Die neuen [[Mieter|der Mieter]] im ersten Stock machen nachts viel [[Lärm|der Lärm]]. Außerdem stellen sie ihre Müllsäcke ins [[Treppenhaus|das Treppenhaus]], und überall ist [[Schmutz|der Schmutz]]. Die [[Mülltonnen|die Mülltonne]] im [[Hof|der Hof]] sind voll, weil die [[Müllabfuhr|die Müllabfuhr]] erst am Freitag kommt.",
+   "Frau Novak klingelt bei den Nachbarn. An der [[Klingel|die Klingel]] steht noch kein Name. Ein junger Mann öffnet und sagt: „Entschuldigung, wir sind eine [[Wohngemeinschaft|die Wohngemeinschaft]] und noch neu hier.“ Am nächsten Tag ist das Treppenhaus sauber, und alle [[Bewohner|der Bewohner]] sind zufrieden."
+  ],
+  "en": [
+   "The Novak family live in a big building in a suburb of Hamburg. The flat is on the fourth floor and there's a small terrace. The area is nice and quiet – most of the time.",
+   "But for two weeks there's been trouble. The new tenants on the first floor make a lot of noise at night. They also put their rubbish bags in the stairwell, and there's dirt everywhere. The bins in the courtyard are full because the bin men don't come until Friday.",
+   "Mrs Novak rings the neighbours' bell. There's no name on the doorbell yet. A young man opens the door and says: \"Sorry, we're a shared flat and still new here.\" The next day the stairwell is clean and all the residents are happy."
+  ],
+  "questions": [
+   {
+    "q": "Familie Novak wohnt im ersten Stock.",
+    "en": "The Novak family live on the first floor.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Warum sind die Mülltonnen voll?",
+    "en": "Why are the bins full?",
+    "options": [
+     "Die Müllabfuhr kommt erst am Freitag.",
+     "Die Mülltonnen sind zu klein.",
+     "Die Nachbarn haben eine Party gemacht."
+    ],
+    "answer": "Die Müllabfuhr kommt erst am Freitag."
+   },
+   {
+    "q": "Am Ende ist das Treppenhaus sauber.",
+    "en": "In the end the stairwell is clean.",
+    "answer": "richtig"
+   }
+  ]
+ },
+ {
+  "key": "b1-gesundheit",
+  "level": "B1",
+  "deck": "b1-gesundheit",
+  "title": "Gute Besserung!",
+  "paragraphs": [
+   "Jonas hat seit drei Tagen [[Husten|der Husten]] und [[Schnupfen|der Schnupfen]]. Seine [[Nase|die Nase]] läuft, und er hat keine [[Kraft|die Kraft]]. Zuerst kauft er in der [[Drogerie|die Drogerie]] Taschentücher und [[Vitamine|das Vitamin]], aber es wird nicht besser.",
+   "Beim Arzt warten viele [[Patienten|der Patient]]. Endlich ist Jonas dran. Die Ärztin hört seine [[Brust|die Brust]] ab und sagt: „Das ist eine starke [[Erkältung|die Erkältung]], keine [[Infektion|die Infektion]] von der Lunge. Sie brauchen kein Antibiotikum, aber viel [[Erholung|die Erholung]].“",
+   "Sie schreibt ihn eine Woche krank und gibt ihm Tipps: viel Tee trinken, eine gesunde [[Ernährung|die Ernährung]] und später wieder mehr [[Bewegung|die Bewegung]]. Zum Schluss lächelt sie und sagt: „[[Gute Besserung|die Besserung]]!“"
+  ],
+  "en": [
+   "Jonas has had a cough and a cold for three days. His nose is running and he has no strength. First he buys tissues and vitamins at the chemist's, but it doesn't get better.",
+   "There are lots of patients waiting at the doctor's. At last it's Jonas's turn. The doctor listens to his chest and says: \"It's a bad cold, not a chest infection. You don't need an antibiotic, but lots of rest.\"",
+   "She signs him off sick for a week and gives him tips: drink lots of tea, eat a healthy diet and later get more exercise again. Finally she smiles and says: \"Get well soon!\""
+  ],
+  "questions": [
+   {
+    "q": "Jonas bekommt ein Antibiotikum.",
+    "en": "Jonas gets an antibiotic.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Was kauft Jonas in der Drogerie?",
+    "en": "What does Jonas buy at the chemist's?",
+    "options": [
+     "Taschentücher und Vitamine",
+     "Tabletten und Salbe",
+     "Tee und Obst"
+    ],
+    "answer": "Taschentücher und Vitamine"
+   },
+   {
+    "q": "Jonas ist eine Woche krankgeschrieben.",
+    "en": "Jonas is signed off sick for a week.",
+    "answer": "richtig"
+   }
+  ]
  }
 ]
