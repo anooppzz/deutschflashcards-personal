@@ -39,6 +39,9 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
+- [ ] **Goethe B1 nouns (2026-12-11):** ~767 nouns from the Goethe-Zertifikat B1 list are not in
+  the app. Suggested: themed batches of ~100 (Ämter, Arbeit, Wohnen, Gesundheit first) into
+  📗 Goethe-Wortschatz – only when the learner asks.
 - [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 81 families on the phone.
   gehen, sprechen, rufen, the deck-check, web-check and Goethe-list families: done 2026-12-11.
 
@@ -222,6 +225,27 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – 📗 New chapter Goethe-Wortschatz: 128 A1/A2 nouns from the Goethe lists
+- Asked by the learner ("add A1 and A2 nouns"). The Goethe A1 (Start Deutsch 1) and A2 word
+  lists were compared with all decks: 50 A1 and 86 A2 nouns were missing (female -in forms
+  whose male form exists already left out). Removed as near-duplicates of existing cards:
+  der Ehemann / die Ehefrau (der (Ehe)Mann, die (Ehe)Frau), der Opa / die Oma (der Großvater,
+  die Großmutter), die Kollegin, die Kundin (der Kollege, der Kunde), die Disko (die Disco),
+  der Schirm (der Regenschirm). Nothing linked – none of the 128 existed.
+- **New chapter 📗 Goethe-Wortschatz** (`goethe-wortschatz`, added 2026-12-11, before 📚 Andere
+  Quellen): 128 noun cards (46 A1, 82 A2) ordered by topic – body & health, people, forms &
+  phone, exam words, school & work, money & shopping, clothes, city & travel, free time,
+  computer. Source `Goethe-Wortliste A1` / `Goethe-Wortliste A2` (source chips).
+  Plurals as the Goethe lists give them.
+- 📰 Lesen text "Ein schwieriger Dienstag" (doctor, pharmacy, voicemail, exam result).
+- Still open: the **B1 list** has ~767 nouns not in the app (plus 37 A/CH variants) – to add
+  in themed batches if the learner wants (see Pending).
+
+| What | Where to find it |
+|---|---|
+| The 128 nouns | 🃏 Lernen → 📚 Themen → 📗 Goethe-Wortschatz (also 🆕 on the start screen) |
+| Reading text | ☰ Mehr → 📰 Lesen → "Ein schwieriger Dienstag" |
 
 ### 2026-12-11 – 🌳 Verbfamilien: checked against the Goethe A1, A2 and B1 word lists (81 families)
 - Asked by the learner. www.goethe.de was added to the cloud environment's allowed hosts (the

@@ -1746,5 +1746,43 @@
     "answer": "eine E-Mail"
    }
   ]
+ },
+ {
+  "key": "goethe-wortschatz",
+  "level": "A2",
+  "deck": "goethe-wortschatz",
+  "title": "Ein schwieriger Dienstag",
+  "paragraphs": [
+   "Am Dienstag wacht Maria mit [[Schmerzen|der Schmerz]] auf. Ihr [[Kopf|der Kopf]] tut weh, ihr [[Hals|der Hals]] auch, und sie hat [[Fieber|das Fieber]]. Sie ruft in der [[Praxis|die Praxis]] an, aber sie hört nur den [[Anrufbeantworter|der Anrufbeantworter]]. Die [[Ansage|die Ansage]] sagt: „Wir öffnen um acht Uhr.“",
+   "Um neun sitzt Maria beim Arzt. Er schaut in ihren [[Mund|der Mund]] und in ihre [[Ohren|das Ohr]]. „Sie haben eine Erkältung“, sagt er. „Nehmen Sie dieses [[Medikament|das Medikament]], eine [[Tablette|die Tablette]] am Morgen und eine am Abend.“ Die Karte von der [[Krankenkasse|die Krankenkasse]] hat Maria zum Glück dabei.",
+   "In der [[Apotheke|die Apotheke]] bezahlt sie an der [[Kasse|die Kasse]]. Dann sieht sie auf dem Handy einen [[Anruf|der Anruf]] von ihrer Lehrerin und hört die [[Mailbox|die Mailbox]] ab: „Das [[Ergebnis|das Ergebnis]] von Ihrer Prüfung ist da. Sie haben bestanden!“ Maria lacht. Die Kopfschmerzen sind fast weg."
+  ],
+  "en": [
+   "On Tuesday Maria wakes up in pain. Her head hurts, her throat too, and she has a temperature. She calls the surgery, but she only hears the answering machine. The announcement says: \"We open at eight o'clock.\"",
+   "At nine Maria is sitting at the doctor's. He looks in her mouth and in her ears. \"You've got a cold,\" he says. \"Take this medicine, one tablet in the morning and one in the evening.\" Luckily Maria has her health insurance card with her.",
+   "At the pharmacy she pays at the till. Then she sees a call from her teacher on her phone and listens to her voicemail: \"The result of your exam is here. You've passed!\" Maria laughs. Her headache is almost gone."
+  ],
+  "questions": [
+   {
+    "q": "Maria spricht am Morgen direkt mit dem Arzt am Telefon.",
+    "en": "Maria speaks to the doctor directly on the phone in the morning.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Wie oft soll Maria eine Tablette nehmen?",
+    "en": "How often should Maria take a tablet?",
+    "options": [
+     "einmal am Tag",
+     "zweimal am Tag",
+     "dreimal am Tag"
+    ],
+    "answer": "zweimal am Tag"
+   },
+   {
+    "q": "Maria hat die Prüfung bestanden.",
+    "en": "Maria passed the exam.",
+    "answer": "richtig"
+   }
+  ]
  }
 ]
