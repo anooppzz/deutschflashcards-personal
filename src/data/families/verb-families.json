@@ -56,6 +56,14 @@
         ],
         "sep": true,
         "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::ab·machen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "Abgemacht!"
       }
     ],
     "quiz": [
@@ -344,6 +352,14 @@
         ],
         "sep": true,
         "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::zu·gehen"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "auf + Akkusativ"
       }
     ],
     "quiz": [
@@ -415,6 +431,13 @@
           "verbfamilien::entstehen"
         ],
         "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::fest·stehen"
+        ],
+        "sep": true,
         "guess": false
       }
     ],
@@ -603,6 +626,21 @@
         ],
         "sep": false,
         "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·nehmen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::ein·nehmen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "Medikamente einnehmen"
       }
     ],
     "quiz": [
@@ -785,6 +823,28 @@
           "verbfamilien::fest·stellen"
         ],
         "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::an·stellen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "sich anstellen = queue"
+      },
+      {
+        "cards": [
+          "verbfamilien::dar·stellen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::erstellen"
+        ],
+        "sep": false,
         "guess": false
       }
     ],
@@ -987,6 +1047,14 @@
         "sep": false,
         "guess": true,
         "tip": "stress: umFAHren"
+      },
+      {
+        "cards": [
+          "verbfamilien::überfahren"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "untrennbar!"
       }
     ],
     "quiz": [
@@ -1487,6 +1555,20 @@
       {
         "cards": [
           "verbfamilien::verhalten (sich)"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·halten (sich)"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::enthalten"
         ],
         "sep": false,
         "guess": false
@@ -2323,6 +2405,20 @@
         ],
         "sep": true,
         "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·schließen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::entschließen (sich)"
+        ],
+        "sep": false,
+        "guess": false
       }
     ],
     "quiz": [
@@ -3021,6 +3117,13 @@
         "sep": false,
         "guess": false,
         "tip": "eine Nachricht hinterlassen"
+      },
+      {
+        "cards": [
+          "verbfamilien::unterlassen"
+        ],
+        "sep": false,
+        "guess": false
       }
     ],
     "quiz": [
@@ -3127,6 +3230,13 @@
         ],
         "sep": true,
         "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::fest·setzen"
+        ],
+        "sep": true,
+        "guess": true
       }
     ],
     "quiz": [
@@ -3704,6 +3814,13 @@
       {
         "cards": [
           "verbfamilien::vor·tragen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·tragen"
         ],
         "sep": true,
         "guess": false
@@ -4632,6 +4749,13 @@
         ],
         "sep": true,
         "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·führen"
+        ],
+        "sep": true,
+        "guess": false
       }
     ],
     "quiz": [
@@ -5169,6 +5293,838 @@
         ],
         "answer": "anstecken",
         "en": "I've got a cold. I don't want to give it to you."
+      }
+    ]
+  },
+  {
+    "key": "fam-finden",
+    "verb": "finden",
+    "base": [
+      "irregular::finden",
+      "moebel::finden"
+    ],
+    "note": "statt·finden = to take place (events, not people!) · sich befinden = to be (formal).",
+    "rows": [
+      {
+        "cards": [
+          "veranstaltungen::statt·finden"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "Events only"
+      },
+      {
+        "cards": [
+          "verbfamilien::heraus·finden"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::befinden (sich)"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "= sein, liegen"
+      },
+      {
+        "cards": [
+          "verbfamilien::erfinden"
+        ],
+        "sep": false,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Das Konzert ___ am Samstag im Park statt.",
+        "options": [
+          "findet",
+          "befindet",
+          "erfindet"
+        ],
+        "answer": "findet",
+        "en": "The concert takes place in the park on Saturday."
+      },
+      {
+        "q": "Ich muss ___, wann der Kurs anfängt.",
+        "options": [
+          "herausfinden",
+          "erfinden",
+          "stattfinden"
+        ],
+        "answer": "herausfinden",
+        "en": "I have to find out when the course starts."
+      },
+      {
+        "q": "Die Kasse ___ sich im Erdgeschoss.",
+        "options": [
+          "befindet",
+          "findet",
+          "erfindet"
+        ],
+        "answer": "befindet",
+        "en": "The checkout is on the ground floor."
+      }
+    ]
+  },
+  {
+    "key": "fam-raten",
+    "verb": "raten",
+    "base": [
+      "irregular::raten"
+    ],
+    "note": "raten = guess; advise (+ Dativ) · beraten = advise (+ Akk.) · verraten = give away.",
+    "rows": [
+      {
+        "cards": [
+          "natur-tourismus::beraten"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "+ Akkusativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::verraten"
+        ],
+        "sep": false,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Der Arzt hat mir ___, mehr Sport zu machen.",
+        "options": [
+          "geraten",
+          "verraten",
+          "beraten"
+        ],
+        "answer": "geraten",
+        "en": "The doctor advised me to do more sport."
+      },
+      {
+        "q": "Das ist ein Geheimnis. Bitte ___ es niemandem!",
+        "options": [
+          "verrate",
+          "berate",
+          "rate"
+        ],
+        "answer": "verrate",
+        "en": "It's a secret. Please don't tell anyone!"
+      },
+      {
+        "q": "Die Verkäuferin hat mich sehr gut ___.",
+        "options": [
+          "beraten",
+          "verraten",
+          "geraten"
+        ],
+        "answer": "beraten",
+        "en": "The saleswoman gave me very good advice."
+      }
+    ]
+  },
+  {
+    "key": "fam-reichen",
+    "verb": "reichen",
+    "base": [
+      "verbfamilien::reichen"
+    ],
+    "note": "Das reicht! = That's enough! · erreichen = reach (a person, a train, a goal).",
+    "rows": [
+      {
+        "cards": [
+          "mobilitaet::erreichen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "+ Akkusativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·reichen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich habe dich gestern nicht ___. Warst du nicht zu Hause?",
+        "options": [
+          "erreicht",
+          "gereicht",
+          "ausgereicht"
+        ],
+        "answer": "erreicht",
+        "en": "I couldn't reach you yesterday. Weren't you at home?"
+      },
+      {
+        "q": "Zwei Kilo Kartoffeln ___ für uns vier.",
+        "options": [
+          "reichen",
+          "erreichen",
+          "reichen aus"
+        ],
+        "answer": "reichen",
+        "en": "Two kilos of potatoes are enough for the four of us."
+      },
+      {
+        "q": "Wenn wir uns beeilen, ___ wir den Zug noch.",
+        "options": [
+          "erreichen",
+          "reichen",
+          "reichen aus"
+        ],
+        "answer": "erreichen",
+        "en": "If we hurry, we'll still catch the train."
+      }
+    ]
+  },
+  {
+    "key": "fam-dienen",
+    "verb": "dienen",
+    "base": [
+      "verbfamilien::dienen"
+    ],
+    "note": "verdienen = earn · bedienen = serve; operate · die Bedienungsanleitung = user manual.",
+    "rows": [
+      {
+        "cards": [
+          "ausbildung::verdienen"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::bedienen"
+        ],
+        "sep": false,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Als Koch ___ er 2.500 Euro im Monat.",
+        "options": [
+          "verdient",
+          "bedient",
+          "dient"
+        ],
+        "answer": "verdient",
+        "en": "As a cook he earns 2,500 euros a month."
+      },
+      {
+        "q": "Entschuldigung, wir warten schon lange. Kann uns jemand ___?",
+        "options": [
+          "bedienen",
+          "verdienen",
+          "dienen"
+        ],
+        "answer": "bedienen",
+        "en": "Excuse me, we've been waiting a long time. Can somebody serve us?"
+      },
+      {
+        "q": "Weißt du, wie man diese Kaffeemaschine ___?",
+        "options": [
+          "bedient",
+          "verdient",
+          "dient"
+        ],
+        "answer": "bedient",
+        "en": "Do you know how to operate this coffee machine?"
+      }
+    ]
+  },
+  {
+    "key": "fam-brauchen",
+    "verb": "brauchen",
+    "base": [
+      "moebel::brauchen"
+    ],
+    "note": "gebrauchen = make use of (often: Das kann ich gut gebrauchen!) · verbrauchen = use up.",
+    "rows": [
+      {
+        "cards": [
+          "post-pakete::gebrauchen"
+        ],
+        "sep": false,
+        "guess": true
+      },
+      {
+        "cards": [
+          "essen-mengen::verbrauchen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "Strom, Wasser"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Unser altes Auto ___ zu viel Benzin.",
+        "options": [
+          "verbraucht",
+          "gebraucht",
+          "braucht ab"
+        ],
+        "answer": "verbraucht",
+        "en": "Our old car uses too much petrol."
+      },
+      {
+        "q": "Danke für die Tasche! Die kann ich gut ___.",
+        "options": [
+          "gebrauchen",
+          "verbrauchen",
+          "aufbrauchen"
+        ],
+        "answer": "gebrauchen",
+        "en": "Thanks for the bag! I can really use it."
+      },
+      {
+        "q": "Ich ___ einen neuen Laptop.",
+        "options": [
+          "brauche",
+          "verbrauche",
+          "gebrauche"
+        ],
+        "answer": "brauche",
+        "en": "I need a new laptop."
+      }
+    ]
+  },
+  {
+    "key": "fam-haben",
+    "verb": "haben",
+    "base": [
+      "arbeit::haben"
+    ],
+    "note": "vor·haben = to plan · an·haben = to wear. Both separable: Was hast du vor?",
+    "rows": [
+      {
+        "cards": [
+          "schule-beruf::vor·haben"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "kleidung::an·haben"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Was ___ du am Wochenende vor?",
+        "options": [
+          "hast",
+          "bist",
+          "machst"
+        ],
+        "answer": "hast",
+        "en": "What are you planning for the weekend?"
+      },
+      {
+        "q": "Sie ___ ein rotes Kleid an.",
+        "options": [
+          "hat",
+          "ist",
+          "trägt"
+        ],
+        "answer": "hat",
+        "en": "She's wearing a red dress."
+      },
+      {
+        "q": "Wir haben ___, im Sommer nach Italien zu fahren.",
+        "options": [
+          "vor",
+          "an",
+          "auf"
+        ],
+        "answer": "vor",
+        "en": "We're planning to go to Italy in the summer."
+      }
+    ]
+  },
+  {
+    "key": "fam-wenden",
+    "verb": "wenden",
+    "base": [
+      "weg::wenden"
+    ],
+    "note": "verwenden = benutzen (to use) · an·wenden = apply (a rule).",
+    "rows": [
+      {
+        "cards": [
+          "firma-produkte::verwenden"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "= benutzen"
+      },
+      {
+        "cards": [
+          "verbfamilien::an·wenden"
+        ],
+        "sep": true,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Für den Kuchen ___ ich nur frische Eier.",
+        "options": [
+          "verwende",
+          "wende an",
+          "wende"
+        ],
+        "answer": "verwende",
+        "en": "For the cake I only use fresh eggs."
+      },
+      {
+        "q": "Die Straße ist zu Ende. Ich muss das Auto ___.",
+        "options": [
+          "wenden",
+          "verwenden",
+          "anwenden"
+        ],
+        "answer": "wenden",
+        "en": "The road ends here. I have to turn the car around."
+      },
+      {
+        "q": "Jetzt kennen Sie die Regel. Können Sie sie auch ___?",
+        "options": [
+          "anwenden",
+          "wenden",
+          "verwenden"
+        ],
+        "answer": "anwenden",
+        "en": "Now you know the rule. Can you apply it too?"
+      }
+    ]
+  },
+  {
+    "key": "fam-heben",
+    "verb": "heben",
+    "base": [
+      "verbfamilien::heben"
+    ],
+    "note": "Geld ab·heben = withdraw money · auf·heben = pick up; keep.",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::ab·heben"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "Geld abheben"
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·heben"
+        ],
+        "sep": true,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich habe kein Bargeld. Ich muss am Automaten Geld ___.",
+        "options": [
+          "abheben",
+          "aufheben",
+          "heben"
+        ],
+        "answer": "abheben",
+        "en": "I've got no cash. I have to get money from the machine."
+      },
+      {
+        "q": "Die Quittung musst du gut ___.",
+        "options": [
+          "aufheben",
+          "abheben",
+          "heben"
+        ],
+        "answer": "aufheben",
+        "en": "You have to keep the receipt safe."
+      },
+      {
+        "q": "Der Koffer ist so schwer, ich kann ihn nicht ___.",
+        "options": [
+          "heben",
+          "abheben",
+          "aufheben"
+        ],
+        "answer": "heben",
+        "en": "The suitcase is so heavy, I can't lift it."
+      }
+    ]
+  },
+  {
+    "key": "fam-sorgen",
+    "verb": "sorgen",
+    "base": [
+      "verbfamilien::sorgen"
+    ],
+    "note": "besorgen = get, buy · entsorgen = throw away properly (Müll, Batterien).",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::besorgen"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::entsorgen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "ent- = away"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Alte Möbel kann man beim Wertstoffhof ___.",
+        "options": [
+          "entsorgen",
+          "besorgen",
+          "sorgen"
+        ],
+        "answer": "entsorgen",
+        "en": "You can dispose of old furniture at the recycling centre."
+      },
+      {
+        "q": "Kannst du für die Party noch Getränke ___?",
+        "options": [
+          "besorgen",
+          "entsorgen",
+          "sorgen"
+        ],
+        "answer": "besorgen",
+        "en": "Can you get some drinks for the party?"
+      },
+      {
+        "q": "Wer ___ für deine Katze, wenn du im Urlaub bist?",
+        "options": [
+          "sorgt",
+          "besorgt",
+          "entsorgt"
+        ],
+        "answer": "sorgt",
+        "en": "Who looks after your cat when you're on holiday?"
+      }
+    ]
+  },
+  {
+    "key": "fam-fordern",
+    "verb": "fordern",
+    "base": [
+      "verbfamilien::fordern"
+    ],
+    "note": "auf·fordern = ask sb to do sth · erfordern = require. All B1.",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::auf·fordern"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "zu + Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::erfordern"
+        ],
+        "sep": false,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Der Polizist hat uns ___, weiterzugehen.",
+        "options": [
+          "aufgefordert",
+          "erfordert",
+          "gefordert"
+        ],
+        "answer": "aufgefordert",
+        "en": "The police officer told us to move on."
+      },
+      {
+        "q": "Dieser Beruf ___ viel Erfahrung.",
+        "options": [
+          "erfordert",
+          "fordert auf",
+          "fordert ab"
+        ],
+        "answer": "erfordert",
+        "en": "This job requires a lot of experience."
+      },
+      {
+        "q": "Die Gewerkschaft ___ höhere Löhne.",
+        "options": [
+          "fordert",
+          "erfordert",
+          "fordert auf"
+        ],
+        "answer": "fordert",
+        "en": "The union is demanding higher wages."
+      }
+    ]
+  },
+  {
+    "key": "fam-schalten",
+    "verb": "schalten",
+    "base": [
+      "verbfamilien::schalten"
+    ],
+    "note": "ein·schalten ↔ aus·schalten = switch on ↔ off (= anmachen ↔ ausmachen).",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::ein·schalten"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·schalten"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::um·schalten"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Es ist dunkel. Kannst du das Licht ___?",
+        "options": [
+          "einschalten",
+          "ausschalten",
+          "umschalten"
+        ],
+        "answer": "einschalten",
+        "en": "It's dark. Can you switch on the light?"
+      },
+      {
+        "q": "Vor der Prüfung müssen alle ihr Handy ___.",
+        "options": [
+          "ausschalten",
+          "einschalten",
+          "umschalten"
+        ],
+        "answer": "ausschalten",
+        "en": "Before the exam everybody has to switch off their phone."
+      },
+      {
+        "q": "Der Film ist langweilig. ___ wir doch um!",
+        "options": [
+          "Schalten",
+          "Schalt",
+          "Geschaltet"
+        ],
+        "answer": "Schalten",
+        "en": "The film is boring. Let's switch over!"
+      }
+    ]
+  },
+  {
+    "key": "fam-tauschen",
+    "verb": "tauschen",
+    "base": [
+      "verbfamilien::tauschen"
+    ],
+    "note": "um·tauschen = return and exchange in a shop (mit Kassenbon!).",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::um·tauschen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "im Geschäft"
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·tauschen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Die Schuhe sind zu klein. Kann ich sie ___?",
+        "options": [
+          "umtauschen",
+          "austauschen",
+          "vertauschen"
+        ],
+        "answer": "umtauschen",
+        "en": "The shoes are too small. Can I exchange them?"
+      },
+      {
+        "q": "Nach dem Kurs haben wir unsere E-Mail-Adressen ___.",
+        "options": [
+          "ausgetauscht",
+          "umgetauscht",
+          "eingetauscht"
+        ],
+        "answer": "ausgetauscht",
+        "en": "After the course we exchanged our e-mail addresses."
+      },
+      {
+        "q": "Du sitzt am Fenster? Wollen wir die Plätze ___?",
+        "options": [
+          "tauschen",
+          "umtauschen",
+          "austauschen"
+        ],
+        "answer": "tauschen",
+        "en": "You've got the window seat? Shall we swap seats?"
+      }
+    ]
+  },
+  {
+    "key": "fam-zeigen",
+    "verb": "zeigen",
+    "base": [
+      "tourismus2::zeigen"
+    ],
+    "note": "vor·zeigen = show (a ticket, an ID) · an·zeigen = show on a display; report to the police.",
+    "rows": [
+      {
+        "cards": [
+          "verbfamilien::vor·zeigen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::an·zeigen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "Diebstahl anzeigen"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bei der Kontrolle müssen Sie Ihre Fahrkarte ___.",
+        "options": [
+          "vorzeigen",
+          "anzeigen",
+          "zeigen an"
+        ],
+        "answer": "vorzeigen",
+        "en": "At the ticket check you have to show your ticket."
+      },
+      {
+        "q": "Mein Fahrrad wurde gestohlen. Ich will den Diebstahl ___.",
+        "options": [
+          "anzeigen",
+          "vorzeigen",
+          "zeigen vor"
+        ],
+        "answer": "anzeigen",
+        "en": "My bike was stolen. I want to report the theft."
+      },
+      {
+        "q": "Kannst du mir den Weg zum Bahnhof ___?",
+        "options": [
+          "zeigen",
+          "anzeigen",
+          "vorzeigen"
+        ],
+        "answer": "zeigen",
+        "en": "Can you show me the way to the station?"
+      }
+    ]
+  },
+  {
+    "key": "fam-fliegen",
+    "verb": "fliegen",
+    "base": [
+      "irregular::fliegen"
+    ],
+    "note": "fliegen takes ist (movement): Wir sind nach Rom geflogen.",
+    "rows": [
+      {
+        "cards": [
+          "irregular::abfliegen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::weg·fliegen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::zurück·fliegen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::überfliegen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "einen Text überfliegen"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Unser Flugzeug ___ um 7 Uhr in Frankfurt ab.",
+        "options": [
+          "fliegt",
+          "überfliegt",
+          "fliegt weg"
+        ],
+        "answer": "fliegt",
+        "en": "Our plane leaves Frankfurt at 7 o'clock."
+      },
+      {
+        "q": "Lesen Sie nicht jedes Wort. ___ Sie den Text zuerst.",
+        "options": [
+          "Überfliegen",
+          "Fliegen",
+          "Fliegen ab"
+        ],
+        "answer": "Überfliegen",
+        "en": "Don't read every word. Skim the text first."
+      },
+      {
+        "q": "Nach dem Urlaub sind wir nach Hause ___.",
+        "options": [
+          "zurückgeflogen",
+          "überflogen",
+          "abgeflogen"
+        ],
+        "answer": "zurückgeflogen",
+        "en": "After the holiday we flew back home."
       }
     ]
   }

@@ -39,8 +39,8 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 67 families on the phone.
-  gehen, sprechen, rufen, the 12 deck-check families and the 32 web-check families: done 2026-12-11.
+- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 81 families on the phone.
+  gehen, sprechen, rufen, the deck-check, web-check and Goethe-list families: done 2026-12-11.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
@@ -222,6 +222,31 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – 🌳 Verbfamilien: checked against the Goethe A1, A2 and B1 word lists (81 families)
+- Asked by the learner. www.goethe.de was added to the cloud environment's allowed hosts (the
+  learner approved it). Lists used: Start Deutsch 1 (A1), Goethe-Zertifikat A2 and B1
+  Wortliste (PDFs, not stored in the repo). Verbs were read out of the PDFs by script
+  (two-column layout, so a few may be missed).
+- **Levels:** no family verb we call B1 is A2 at Goethe. About 35 we call A2 are only on
+  Goethe's B1 list – kept as A2 (Menschen A2 / DTZ), not changed.
+- **17 Goethe verbs added to existing families:** aus·tragen (A2), an·stellen, dar·stellen,
+  erstellen, auf·nehmen, ein·nehmen, sich auf·halten, enthalten, aus·schließen, sich
+  entschließen, überfahren, auf·führen, zu·gehen, unterlassen, ab·machen, fest·setzen,
+  fest·stehen (B1).
+- **14 new families:** finden, raten, reichen, dienen, brauchen, haben, wenden, heben, sorgen,
+  fordern, schalten, tauschen, zeigen, fliegen (A1 list: ab·fliegen). 3 🎯 questions each.
+- 47 new cards (14 A2, 33 B1), none in the app before. **Already in the app → linked**:
+  finden, statt·finden, raten, beraten, erreichen, verdienen, brauchen, gebrauchen,
+  verbrauchen, haben, vor·haben, an·haben, wenden, verwenden, zeigen, fliegen, abfliegen.
+- A1 list: every other A1 prefix verb was already in a family. Pairs left as plain cards (only
+  one prefix verb): benutzen, erklären, empfehlen, vermieten, anklicken, sich bedanken,
+  sich beeilen, verreisen, verschieben, besitzen, eröffnen and ~25 B1 pairs.
+
+| What | Where to find it |
+|---|---|
+| The 14 new families | ☰ Mehr → 🌳 Verbfamilien (at the end, after stecken) |
+| The 17 added verbs | in their families (mostly under the B1 fold) |
 
 ### 2026-12-11 – 🌳 Verbfamilien: 32 families from the web check (67 in all)
 - Asked by the learner ("add all of them" – the families found by searching the web for
