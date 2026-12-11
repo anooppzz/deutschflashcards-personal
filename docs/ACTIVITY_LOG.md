@@ -39,8 +39,15 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 20 families on the phone;
-  more families (gehen, sprechen, rufen, setzen, schlagen …) or more quiz questions if wanted.
+- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the families on the phone.
+  gehen, sprechen, rufen: done 2026-12-11. Candidates found in the decks (2+ prefix verbs each,
+  not in a family yet), for the learner to choose: holen (ab·holen, wiederholen + sich erholen),
+  schließen (ab·schließen, verschließen + auf·schließen), schlafen (ein·schlafen + verschlafen,
+  aus·schlafen), sagen (ab·sagen + zu·sagen), melden (an·melden + ab·melden, um·melden), kennen
+  (erkennen, kennen·lernen + sich aus·kennen), leben (erleben, zusammen·leben, ein·leben),
+  passen (auf·passen, verpassen), packen (ein·packen + aus·packen), werfen (weg·werfen +
+  ein·werfen), schauen (an·schauen + zu·schauen, nach·schauen), räumen (auf·räumen + ein·räumen,
+  aus·räumen).
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
@@ -222,6 +229,21 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – 🌳 Verbfamilien: gehen, sprechen, rufen
+- Asked by the learner. Three more families (now 23), each with 3 🎯 questions:
+  - **gehen:** aus·gehen, weg·gehen, los·gehen, vorbei·gehen, kaputt·gehen, mit·gehen ·
+    B1: um·gehen, vergehen, unter·gehen
+  - **sprechen:** nach·sprechen, aus·sprechen, versprechen, besprechen, an·sprechen ·
+    B1: entsprechen, widersprechen
+  - **rufen:** an·rufen, zurück·rufen · B1: auf·rufen, ab·rufen, aus·rufen
+- 16 new cards in the 🌳 Verbfamilien chapter (8 A2, 8 B1). **Already in the app → linked**
+  (alsoCards): gehen, ausgehen, weggehen, sprechen, nach·sprechen, versprechen, rufen, anrufen.
+- Checked the other decks for prefix verbs without a family; the candidates are listed in Pending.
+
+| What | Where to find it |
+|---|---|
+| The new families | ☰ Mehr → 🌳 Verbfamilien → gehen / sprechen / rufen |
 
 ### 2026-12-10 – 🌳 Verbfamilien: base verbs and their prefix verbs
 - Asked by the learner ("machen, zumachen, aufmachen; fallen, gefallen, einfallen …"). Their

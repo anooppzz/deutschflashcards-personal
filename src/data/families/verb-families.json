@@ -272,6 +272,114 @@
     ]
   },
   {
+    "key": "fam-gehen",
+    "verb": "gehen",
+    "base": [
+      "irregular::gehen"
+    ],
+    "note": "All gehen verbs take ist. aus·gehen = to go out (for fun).",
+    "rows": [
+      {
+        "cards": [
+          "irregular::ausgehen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "irregular::weggehen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::los·gehen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::vorbei·gehen"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "an + Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::kaputt·gehen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::mit·gehen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::um·gehen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "mit + Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::vergehen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "Zeit vergeht"
+      },
+      {
+        "cards": [
+          "verbfamilien::unter·gehen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Gehst du heute Abend mit uns ___?",
+        "options": [
+          "aus",
+          "unter",
+          "kaputt"
+        ],
+        "answer": "aus",
+        "en": "Are you going out with us tonight?"
+      },
+      {
+        "q": "Mein Fahrrad ist ___, ich muss zu Fuß gehen.",
+        "options": [
+          "kaputtgegangen",
+          "ausgegangen",
+          "vergangen"
+        ],
+        "answer": "kaputtgegangen",
+        "en": "My bike broke down, I have to walk."
+      },
+      {
+        "q": "Das Konzert beginnt gleich. Gleich geht es ___!",
+        "options": [
+          "los",
+          "aus",
+          "mit"
+        ],
+        "answer": "los",
+        "en": "The concert is about to begin. It's starting any minute!"
+      }
+    ]
+  },
+  {
     "key": "fam-stehen",
     "verb": "stehen",
     "base": [
@@ -1151,6 +1259,178 @@
         ],
         "answer": "beschreiben",
         "en": "Can you describe the way to the station?"
+      }
+    ]
+  },
+  {
+    "key": "fam-sprechen",
+    "verb": "sprechen",
+    "base": [
+      "irregular::sprechen"
+    ],
+    "note": "aus·sprechen = pronounce · besprechen = discuss · versprechen = promise.",
+    "rows": [
+      {
+        "cards": [
+          "sprachen-lernen::nach·sprechen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·sprechen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "irregular::versprechen"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::besprechen"
+        ],
+        "sep": false,
+        "guess": true,
+        "tip": "+ Akkusativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::an·sprechen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::entsprechen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "+ Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::widersprechen"
+        ],
+        "sep": false,
+        "guess": true,
+        "tip": "+ Dativ"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Wie ___ man dieses Wort aus?",
+        "options": [
+          "spricht",
+          "verspricht",
+          "bespricht"
+        ],
+        "answer": "spricht",
+        "en": "How do you pronounce this word?"
+      },
+      {
+        "q": "Ich ___ dir, ich komme pünktlich!",
+        "options": [
+          "verspreche",
+          "bespreche",
+          "spreche nach"
+        ],
+        "answer": "verspreche",
+        "en": "I promise you I'll be on time!"
+      },
+      {
+        "q": "Bitte hören Sie zu und sprechen Sie ___.",
+        "options": [
+          "nach",
+          "ver",
+          "ent"
+        ],
+        "answer": "nach",
+        "en": "Please listen and repeat."
+      }
+    ]
+  },
+  {
+    "key": "fam-rufen",
+    "verb": "rufen",
+    "base": [
+      "irregular::rufen"
+    ],
+    "note": "rufen = to shout, to call out · an·rufen = to phone. Without an, you're shouting!",
+    "rows": [
+      {
+        "cards": [
+          "reisen::anrufen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "+ Akkusativ: Ich rufe dich an."
+      },
+      {
+        "cards": [
+          "verbfamilien::zurück·rufen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·rufen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::ab·rufen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·rufen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich ___ dich heute Abend an.",
+        "options": [
+          "rufe",
+          "rufe zurück",
+          "rufe auf"
+        ],
+        "answer": "rufe",
+        "en": "I'll call you this evening."
+      },
+      {
+        "q": "Frau Meier ist nicht da. Sie ruft Sie später ___.",
+        "options": [
+          "zurück",
+          "ab",
+          "aus"
+        ],
+        "answer": "zurück",
+        "en": "Ms Meier isn't here. She'll call you back later."
+      },
+      {
+        "q": "Das Kind ist ins Wasser gefallen! Schnell, ___ Hilfe!",
+        "options": [
+          "ruf",
+          "ruf an",
+          "ruf zurück"
+        ],
+        "answer": "ruf",
+        "en": "The child fell into the water! Quick, call for help!"
       }
     ]
   },

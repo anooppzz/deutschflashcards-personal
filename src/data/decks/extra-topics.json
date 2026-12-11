@@ -18363,7 +18363,15 @@
       "andere-quellen::verkaufen",
       "meintag::kaufen",
       "meintag::einladen",
-      "irregular::laden"
+      "irregular::laden",
+      "irregular::gehen",
+      "irregular::ausgehen",
+      "irregular::weggehen",
+      "irregular::sprechen",
+      "sprachen-lernen::nach·sprechen",
+      "irregular::versprechen",
+      "irregular::rufen",
+      "reisen::anrufen"
     ],
     "cards": [
       {
@@ -19112,6 +19120,222 @@
         "forms": {
           "praes": "lädt aus",
           "praet": "lud aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "los·gehen",
+        "sub": "ist losgegangen",
+        "english": "to start; to set off",
+        "example": "Der Film soll um acht Uhr losgehen.",
+        "exampleEn": "The film is supposed to start at eight.",
+        "note": "Jetzt geht's los! = Here we go!",
+        "level": "A2",
+        "forms": {
+          "praes": "geht los",
+          "praet": "ging los"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vorbei·gehen",
+        "sub": "ist vorbeigegangen",
+        "english": "to go past, to pass",
+        "example": "Ich bin an der Bäckerei vorbeigegangen.",
+        "exampleEn": "I walked past the bakery.",
+        "note": "an + Dativ vorbeigehen",
+        "level": "A2",
+        "forms": {
+          "praes": "geht vorbei",
+          "praet": "ging vorbei"
+        }
+      },
+      {
+        "type": "v",
+        "front": "kaputt·gehen",
+        "sub": "ist kaputtgegangen",
+        "english": "to break (down)",
+        "example": "Mein Handy ist gestern kaputtgegangen.",
+        "exampleEn": "My phone broke yesterday.",
+        "level": "A2",
+        "forms": {
+          "praes": "geht kaputt",
+          "praet": "ging kaputt"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·gehen",
+        "sub": "ist mitgegangen",
+        "english": "to go along (with sb)",
+        "example": "Ich muss zum Arzt. Kannst du mitgehen?",
+        "exampleEn": "I have to go to the doctor. Can you go with me?",
+        "level": "A2",
+        "forms": {
+          "praes": "geht mit",
+          "praet": "ging mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·gehen",
+        "sub": "ist umgegangen",
+        "english": "to deal with, to handle",
+        "example": "Er kann gut mit Kindern umgehen.",
+        "exampleEn": "He's good with children.",
+        "note": "mit + Dativ · Worum geht es? = What is it about?",
+        "level": "B1",
+        "forms": {
+          "praes": "geht um",
+          "praet": "ging um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vergehen",
+        "sub": "ist vergangen",
+        "english": "to pass (time)",
+        "example": "Die Zeit ist so schnell vergangen!",
+        "exampleEn": "Time went by so fast!",
+        "note": "vergangene Woche = last week",
+        "level": "B1",
+        "forms": {
+          "praes": "vergeht",
+          "praet": "verging"
+        }
+      },
+      {
+        "type": "v",
+        "front": "unter·gehen",
+        "sub": "ist untergegangen",
+        "english": "to sink; to set (sun)",
+        "example": "Im Sommer ist die Sonne erst spät untergegangen.",
+        "exampleEn": "In summer the sun set late.",
+        "level": "B1",
+        "forms": {
+          "praes": "geht unter",
+          "praet": "ging unter"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·sprechen",
+        "sub": "hat ausgesprochen",
+        "english": "to pronounce",
+        "example": "Ich kann das Wort nicht richtig aussprechen.",
+        "exampleEn": "I can't pronounce the word properly.",
+        "note": "die Aussprache = pronunciation",
+        "level": "A2",
+        "forms": {
+          "praes": "spricht aus",
+          "praet": "sprach aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "besprechen",
+        "sub": "hat besprochen",
+        "english": "to discuss, to talk over",
+        "example": "Wir müssen das Problem noch besprechen.",
+        "exampleEn": "We still have to discuss the problem.",
+        "note": "etwas (Akk.) besprechen – without über",
+        "level": "A2",
+        "forms": {
+          "praes": "bespricht",
+          "praet": "besprach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·sprechen",
+        "sub": "hat angesprochen",
+        "english": "to speak to, to address",
+        "example": "Ein Mann hat mich auf der Straße angesprochen.",
+        "exampleEn": "A man spoke to me in the street.",
+        "level": "A2",
+        "forms": {
+          "praes": "spricht an",
+          "praet": "sprach an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "entsprechen",
+        "sub": "hat entsprochen",
+        "english": "to correspond to, to match",
+        "example": "Das Hotel hat unseren Wünschen entsprochen.",
+        "exampleEn": "The hotel matched our wishes.",
+        "note": "+ Dativ",
+        "level": "B1",
+        "forms": {
+          "praes": "entspricht",
+          "praet": "entsprach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "widersprechen",
+        "sub": "hat widersprochen",
+        "english": "to contradict",
+        "example": "Ich muss dir leider widersprechen.",
+        "exampleEn": "I'm afraid I have to contradict you.",
+        "note": "+ Dativ · wider = against",
+        "level": "B1",
+        "forms": {
+          "praes": "widerspricht",
+          "praet": "widersprach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·rufen",
+        "sub": "hat zurückgerufen",
+        "english": "to call back",
+        "example": "Kann ich Sie morgen zurückrufen?",
+        "exampleEn": "Can I call you back tomorrow?",
+        "level": "A2",
+        "forms": {
+          "praes": "ruft zurück",
+          "praet": "rief zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·rufen",
+        "sub": "hat aufgerufen",
+        "english": "to call (a name, a number); to open (a website)",
+        "example": "Die Ärztin hat meinen Namen aufgerufen.",
+        "exampleEn": "The doctor called my name.",
+        "level": "B1",
+        "forms": {
+          "praes": "ruft auf",
+          "praet": "rief auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·rufen",
+        "sub": "hat abgerufen",
+        "english": "to retrieve, to check (e-mails, data)",
+        "example": "Du kannst deine E-Mails auch unterwegs abrufen.",
+        "exampleEn": "You can check your e-mails on the go too.",
+        "level": "B1",
+        "forms": {
+          "praes": "ruft ab",
+          "praet": "rief ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·rufen",
+        "sub": "hat ausgerufen",
+        "english": "to call out, to announce",
+        "example": "Der Schaffner hat den nächsten Halt ausgerufen.",
+        "exampleEn": "The conductor announced the next stop.",
+        "level": "B1",
+        "forms": {
+          "praes": "ruft aus",
+          "praet": "rief aus"
         }
       }
     ]
