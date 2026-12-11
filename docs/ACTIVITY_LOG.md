@@ -39,8 +39,8 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 35 families on the phone.
-  gehen, sprechen, rufen and the 12 families from the deck check: done 2026-12-11.
+- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 67 families on the phone.
+  gehen, sprechen, rufen, the 12 deck-check families and the 32 web-check families: done 2026-12-11.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
@@ -222,6 +222,30 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – 🌳 Verbfamilien: 32 families from the web check (67 in all)
+- Asked by the learner ("add all of them" – the families found by searching the web for
+  common prefix-verb families that the app didn't have yet). Appended at the end:
+  zahlen, lassen, setzen, warten, stimmen, richten, arbeiten, laufen, denken, fragen, tragen,
+  teilen, bieten, lesen, schlagen, bauen, schicken, füllen, fangen, treten, brechen, hängen,
+  treffen, führen, fassen, wählen, kehren, drücken, spielen, essen, trinken, stecken.
+  3 🎯 questions each (some contrast look-alikes: ausdrücken ≠ ausdrucken, erwarten ≠ warten).
+- 128 new cards in the 🌳 Verbfamilien chapter (2 A1, 60 A2, 66 B1; new base cards: sich
+  setzen, richten, bauen, füllen, führen, fassen, kehren, drücken, spielen, stecken). Each one
+  checked against all decks first: none existed.
+- **Already in the app → linked** (alsoCards): zahlen, bezahlen, lassen, übersetzen, warten,
+  stimmen, ab·stimmen, ein·richten, arbeiten als/bei …, laufen, denken, fragen, tragen,
+  übertragen, teilen, verteilen, bieten, an·bieten, lesen, vor·lesen, schlagen, vor·schlagen,
+  auf·bauen, schicken, ab·schicken, aus·füllen, fangen, anfangen, treten, brechen, hängen,
+  treffen, an·fassen, wählen, essen, trinken, verstecken.
+- `families.test.js`: a family needs ≥ 2 prefix verbs now (was 3) – warten (erwarten,
+  ab·warten) and bieten (an·bieten, verbieten) are real families with only two.
+- Left out on purpose: beantragen (from der Antrag, not tragen), vergessen (not from essen).
+
+| What | Where to find it |
+|---|---|
+| The 32 new families | ☰ Mehr → 🌳 Verbfamilien (at the end of the list, after werfen) |
+| Their cards | 🃏 Lernen → 📚 Themen → 🌳 Verbfamilien, or "Lernen" on a family page |
 
 ### 2026-12-11 – 🌳 Verbfamilien: 12 more families (35 in all)
 - Asked by the learner ("add all the missing families" – the candidates from the deck check).

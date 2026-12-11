@@ -18397,7 +18397,44 @@
       "kindheit::auf·passen",
       "kultur::verpassen",
       "irregular::werfen",
-      "firma-produkte::weg·werfen"
+      "firma-produkte::weg·werfen",
+      "veranstaltungen::zahlen",
+      "haus::bezahlen",
+      "irregular::lassen",
+      "sprachen-lernen::übersetzen",
+      "hotel::warten",
+      "weg::stimmen",
+      "kultur::ab·stimmen",
+      "einrichtung::ein·richten",
+      "arbeit::arbeiten als/bei …",
+      "ausbildung::laufen",
+      "meintag::denken",
+      "weg::fragen",
+      "irregular::tragen",
+      "irregular::übertragen",
+      "mobilitaet::teilen",
+      "post-pakete::verteilen",
+      "dinge::bieten",
+      "natur-tourismus::an·bieten",
+      "irregular::lesen",
+      "buecher-presse::vor·lesen",
+      "irregular::schlagen",
+      "veranstaltungen::vor·schlagen",
+      "ki-eingang::auf·bauen",
+      "hotel::schicken",
+      "post-pakete::ab·schicken",
+      "mobilitaet::aus·füllen",
+      "irregular::fangen",
+      "jahr::anfangen",
+      "irregular::treten",
+      "irregular::brechen",
+      "irregular::hängen",
+      "irregular::treffen",
+      "staat-verwaltung::an·fassen",
+      "mobilitaet::wählen",
+      "irregular::essen",
+      "irregular::trinken",
+      "einrichtung::verstecken"
     ],
     "cards": [
       {
@@ -19915,6 +19952,1727 @@
         "forms": {
           "praes": "wirft um",
           "praet": "warf um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·zahlen",
+        "sub": "hat eingezahlt",
+        "english": "to pay in, to deposit",
+        "example": "Ich möchte 200 Euro auf mein Konto einzahlen.",
+        "exampleEn": "I'd like to pay 200 euros into my account.",
+        "note": "↔ Geld abheben = to withdraw money",
+        "level": "A2",
+        "forms": {
+          "praes": "zahlt ein",
+          "praet": "zahlte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·zahlen",
+        "sub": "hat ausgezahlt",
+        "english": "to pay out",
+        "example": "Die Versicherung will das Geld bald auszahlen.",
+        "exampleEn": "The insurance wants to pay out the money soon.",
+        "note": "sich auszahlen = to pay off, to be worth it",
+        "level": "A2",
+        "forms": {
+          "praes": "zahlt aus",
+          "praet": "zahlte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·zahlen",
+        "sub": "hat abgezahlt",
+        "english": "to pay off (in instalments)",
+        "example": "Wir müssen das Auto noch abzahlen.",
+        "exampleEn": "We still have to pay off the car.",
+        "note": "in Raten = in instalments",
+        "level": "B1",
+        "forms": {
+          "praes": "zahlt ab",
+          "praet": "zahlte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·zahlen",
+        "sub": "hat zurückgezahlt",
+        "english": "to pay back",
+        "example": "Kannst du mir das Geld bis Freitag zurückzahlen?",
+        "exampleEn": "Can you pay me back the money by Friday?",
+        "level": "A2",
+        "forms": {
+          "praes": "zahlt zurück",
+          "praet": "zahlte zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·zahlen",
+        "sub": "hat nachgezahlt",
+        "english": "to pay extra (afterwards)",
+        "example": "Wir mussten für die Heizung 300 Euro nachzahlen.",
+        "exampleEn": "We had to pay an extra 300 euros for the heating.",
+        "note": "die Nachzahlung (Nebenkosten)",
+        "level": "B1",
+        "forms": {
+          "praes": "zahlt nach",
+          "praet": "zahlte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verlassen",
+        "sub": "hat verlassen",
+        "english": "to leave (a place, a person)",
+        "example": "Er hat das Haus um sieben Uhr verlassen.",
+        "exampleEn": "He left the house at seven.",
+        "note": "sich verlassen auf + Akk. = to rely on",
+        "level": "A2",
+        "forms": {
+          "praes": "verlässt",
+          "praet": "verließ"
+        }
+      },
+      {
+        "type": "v",
+        "front": "los·lassen",
+        "sub": "hat losgelassen",
+        "english": "to let go (of)",
+        "example": "Bitte das Seil nicht loslassen!",
+        "exampleEn": "Please don't let go of the rope!",
+        "level": "A2",
+        "forms": {
+          "praes": "lässt los",
+          "praet": "ließ los"
+        }
+      },
+      {
+        "type": "v",
+        "front": "weg·lassen",
+        "sub": "hat weggelassen",
+        "english": "to leave out",
+        "example": "Du kannst den Zucker auch weglassen.",
+        "exampleEn": "You can also leave out the sugar.",
+        "level": "A2",
+        "forms": {
+          "praes": "lässt weg",
+          "praet": "ließ weg"
+        }
+      },
+      {
+        "type": "v",
+        "front": "rein·lassen",
+        "sub": "hat reingelassen",
+        "english": "to let in",
+        "example": "Kannst du bitte den Hund reinlassen?",
+        "exampleEn": "Can you let the dog in, please?",
+        "note": "formal: hereinlassen",
+        "level": "A2",
+        "forms": {
+          "praes": "lässt rein",
+          "praet": "ließ rein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "entlassen",
+        "sub": "hat entlassen",
+        "english": "to dismiss, to fire; to discharge",
+        "example": "Die Firma hat 50 Mitarbeiter entlassen.",
+        "exampleEn": "The company has laid off 50 employees.",
+        "note": "aus dem Krankenhaus entlassen = discharged from hospital",
+        "level": "B1",
+        "forms": {
+          "praes": "entlässt",
+          "praet": "entließ"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·lassen",
+        "sub": "hat zugelassen",
+        "english": "to allow; to register (a car)",
+        "example": "Das neue Auto muss ich noch zulassen.",
+        "exampleEn": "I still have to register the new car.",
+        "level": "B1",
+        "forms": {
+          "praes": "lässt zu",
+          "praet": "ließ zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überlassen",
+        "sub": "hat überlassen",
+        "english": "to leave (sth) to sb",
+        "example": "Die Entscheidung überlasse ich dir.",
+        "exampleEn": "I'll leave the decision to you.",
+        "level": "B1",
+        "forms": {
+          "praes": "überlässt",
+          "praet": "überließ"
+        }
+      },
+      {
+        "type": "v",
+        "front": "hinterlassen",
+        "sub": "hat hinterlassen",
+        "english": "to leave (behind); to leave (a message)",
+        "example": "Sie können gern eine Nachricht hinterlassen.",
+        "exampleEn": "You're welcome to leave a message.",
+        "level": "B1",
+        "forms": {
+          "praes": "hinterlässt",
+          "praet": "hinterließ"
+        }
+      },
+      {
+        "type": "v",
+        "front": "setzen (sich)",
+        "sub": "hat sich gesetzt",
+        "english": "to sit down; to put",
+        "example": "Bitte setzen Sie sich!",
+        "exampleEn": "Please sit down!",
+        "note": "sich setzen = sit down (movement) · sitzen = be sitting",
+        "level": "A2",
+        "forms": {
+          "praes": "setzt sich",
+          "praet": "setzte sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "hin·setzen (sich)",
+        "sub": "hat sich hingesetzt",
+        "english": "to sit down",
+        "example": "Ich muss mich kurz hinsetzen.",
+        "exampleEn": "I need to sit down for a moment.",
+        "level": "A2",
+        "forms": {
+          "praes": "setzt sich hin",
+          "praet": "setzte sich hin"
+        }
+      },
+      {
+        "type": "v",
+        "front": "besetzen",
+        "sub": "hat besetzt",
+        "english": "to occupy, to take (a seat)",
+        "example": "Ist dieser Platz besetzt?",
+        "exampleEn": "Is this seat taken?",
+        "note": "Das Telefon ist besetzt. = The line is busy.",
+        "level": "A2",
+        "forms": {
+          "praes": "besetzt",
+          "praet": "besetzte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ersetzen",
+        "sub": "hat ersetzt",
+        "english": "to replace",
+        "example": "Wir müssen die kaputte Lampe ersetzen.",
+        "exampleEn": "We have to replace the broken lamp.",
+        "level": "B1",
+        "forms": {
+          "praes": "ersetzt",
+          "praet": "ersetzte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "fort·setzen",
+        "sub": "hat fortgesetzt",
+        "english": "to continue",
+        "example": "Wir wollen das Gespräch morgen fortsetzen.",
+        "exampleEn": "We want to continue the conversation tomorrow.",
+        "level": "B1",
+        "forms": {
+          "praes": "setzt fort",
+          "praet": "setzte fort"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·setzen",
+        "sub": "hat eingesetzt",
+        "english": "to put in, to insert; to use",
+        "example": "Bitte die richtigen Wörter einsetzen.",
+        "exampleEn": "Please fill in the right words.",
+        "note": "in exercises: Setzen Sie ein!",
+        "level": "B1",
+        "forms": {
+          "praes": "setzt ein",
+          "praet": "setzte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·setzen",
+        "sub": "hat umgesetzt",
+        "english": "to put into practice",
+        "example": "Jetzt müssen wir den Plan umsetzen.",
+        "exampleEn": "Now we have to put the plan into practice.",
+        "level": "B1",
+        "forms": {
+          "praes": "setzt um",
+          "praet": "setzte um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "voraus·setzen",
+        "sub": "hat vorausgesetzt",
+        "english": "to require; to assume",
+        "example": "Für die Stelle wird Erfahrung vorausgesetzt.",
+        "exampleEn": "Experience is required for the job.",
+        "note": "die Voraussetzung = requirement",
+        "level": "B1",
+        "forms": {
+          "praes": "setzt voraus",
+          "praet": "setzte voraus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "durch·setzen (sich)",
+        "sub": "hat sich durchgesetzt",
+        "english": "to assert oneself, to win through",
+        "example": "Am Ende hat sie sich durchgesetzt.",
+        "exampleEn": "In the end she got her way.",
+        "level": "B1",
+        "forms": {
+          "praes": "setzt sich durch",
+          "praet": "setzte sich durch"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erwarten",
+        "sub": "hat erwartet",
+        "english": "to expect",
+        "example": "Wir erwarten heute Abend 20 Gäste.",
+        "exampleEn": "We're expecting 20 guests this evening.",
+        "note": "ein Kind erwarten = to be expecting a baby",
+        "level": "A2",
+        "forms": {
+          "praes": "erwartet",
+          "praet": "erwartete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·warten",
+        "sub": "hat abgewartet",
+        "english": "to wait and see",
+        "example": "Wir müssen erst mal abwarten.",
+        "exampleEn": "We'll have to wait and see.",
+        "note": "Abwarten und Tee trinken! = Let's wait and see.",
+        "level": "A2",
+        "forms": {
+          "praes": "wartet ab",
+          "praet": "wartete ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·stimmen",
+        "sub": "hat zugestimmt",
+        "english": "to agree (with)",
+        "example": "Da kann ich dir nur zustimmen.",
+        "exampleEn": "I can only agree with you there.",
+        "note": "+ Dativ: Ich stimme dir zu.",
+        "level": "A2",
+        "forms": {
+          "praes": "stimmt zu",
+          "praet": "stimmte zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bestimmen",
+        "sub": "hat bestimmt",
+        "english": "to decide, to determine",
+        "example": "Das darfst du selbst bestimmen.",
+        "exampleEn": "You can decide that yourself.",
+        "note": "bestimmt = certainly (adverb)",
+        "level": "A2",
+        "forms": {
+          "praes": "bestimmt",
+          "praet": "bestimmte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überein·stimmen",
+        "sub": "hat übereingestimmt",
+        "english": "to agree, to match",
+        "example": "Die Zahlen müssen übereinstimmen.",
+        "exampleEn": "The figures have to match.",
+        "level": "B1",
+        "forms": {
+          "praes": "stimmt überein",
+          "praet": "stimmte überein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "richten",
+        "sub": "hat gerichtet",
+        "english": "to direct (a question, a letter)",
+        "example": "Bitte richten Sie Ihre Fragen an die Lehrerin.",
+        "exampleEn": "Please direct your questions to the teacher.",
+        "note": "sich richten nach = to go by, to depend on",
+        "level": "A2",
+        "forms": {
+          "praes": "richtet",
+          "praet": "richtete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "berichten",
+        "sub": "hat berichtet",
+        "english": "to report",
+        "example": "Die Zeitung hat über den Unfall berichtet.",
+        "exampleEn": "The newspaper reported on the accident.",
+        "note": "über + Akk. · der Bericht = report",
+        "level": "A2",
+        "forms": {
+          "praes": "berichtet",
+          "praet": "berichtete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "unterrichten",
+        "sub": "hat unterrichtet",
+        "english": "to teach",
+        "example": "Frau Müller unterrichtet Deutsch und Englisch.",
+        "exampleEn": "Ms Müller teaches German and English.",
+        "note": "der Unterricht = lessons",
+        "level": "A2",
+        "forms": {
+          "praes": "unterrichtet",
+          "praet": "unterrichtete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·richten",
+        "sub": "hat ausgerichtet",
+        "english": "to pass on (a message)",
+        "example": "Kannst du ihm etwas ausrichten?",
+        "exampleEn": "Can you pass on a message to him?",
+        "note": "Richte ihm schöne Grüße aus! = Say hello to him from me!",
+        "level": "B1",
+        "forms": {
+          "praes": "richtet aus",
+          "praet": "richtete aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·arbeiten",
+        "sub": "hat mitgearbeitet",
+        "english": "to work on (with others), to collaborate",
+        "example": "Sie hat an dem Projekt mitgearbeitet.",
+        "exampleEn": "She worked on the project.",
+        "note": "der Mitarbeiter = employee",
+        "level": "A2",
+        "forms": {
+          "praes": "arbeitet mit",
+          "praet": "arbeitete mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zusammen·arbeiten",
+        "sub": "hat zusammengearbeitet",
+        "english": "to work together",
+        "example": "Wir müssen besser zusammenarbeiten.",
+        "exampleEn": "We have to work together better.",
+        "level": "A2",
+        "forms": {
+          "praes": "arbeitet zusammen",
+          "praet": "arbeitete zusammen"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bearbeiten",
+        "sub": "hat bearbeitet",
+        "english": "to process, to deal with; to edit",
+        "example": "Das Amt muss meinen Antrag noch bearbeiten.",
+        "exampleEn": "The office still has to process my application.",
+        "level": "A2",
+        "forms": {
+          "praes": "bearbeitet",
+          "praet": "bearbeitete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verarbeiten",
+        "sub": "hat verarbeitet",
+        "english": "to process; to come to terms with",
+        "example": "In der Fabrik verarbeitet man Milch zu Käse.",
+        "exampleEn": "In the factory they process milk into cheese.",
+        "level": "B1",
+        "forms": {
+          "praes": "verarbeitet",
+          "praet": "verarbeitete"
+        }
+      },
+      {
+        "type": "v",
+        "front": "weg·laufen",
+        "sub": "ist weggelaufen",
+        "english": "to run away",
+        "example": "Unser Hund ist weggelaufen.",
+        "exampleEn": "Our dog has run away.",
+        "level": "A2",
+        "forms": {
+          "praes": "läuft weg",
+          "praet": "lief weg"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verlaufen (sich)",
+        "sub": "hat sich verlaufen",
+        "english": "to get lost (on foot)",
+        "example": "Ich habe mich in der Altstadt verlaufen.",
+        "exampleEn": "I got lost in the old town.",
+        "note": "driving: sich verfahren",
+        "level": "A2",
+        "forms": {
+          "praes": "verläuft sich",
+          "praet": "verlief sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·laufen",
+        "sub": "ist abgelaufen",
+        "english": "to expire; to go (well, badly)",
+        "example": "Mein Pass ist abgelaufen.",
+        "exampleEn": "My passport has expired.",
+        "note": "Wie ist es abgelaufen? = How did it go?",
+        "level": "A2",
+        "forms": {
+          "praes": "läuft ab",
+          "praet": "lief ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·laufen",
+        "sub": "ist ausgelaufen",
+        "english": "to leak; to run out (a contract)",
+        "example": "Die Milch ist ausgelaufen.",
+        "exampleEn": "The milk has leaked.",
+        "level": "B1",
+        "forms": {
+          "praes": "läuft aus",
+          "praet": "lief aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·laufen",
+        "sub": "ist eingelaufen",
+        "english": "to shrink (clothes); to come in (a train)",
+        "example": "Mein Pullover ist beim Waschen eingelaufen.",
+        "exampleEn": "My jumper shrank in the wash.",
+        "level": "B1",
+        "forms": {
+          "praes": "läuft ein",
+          "praet": "lief ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·denken",
+        "sub": "hat nachgedacht",
+        "english": "to think (about), to reflect",
+        "example": "Ich muss darüber nachdenken.",
+        "exampleEn": "I have to think about it.",
+        "note": "über + Akk.",
+        "level": "A2",
+        "forms": {
+          "praes": "denkt nach",
+          "praet": "dachte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·denken (sich)",
+        "sub": "hat sich ausgedacht",
+        "english": "to make up, to think up",
+        "example": "Die Geschichte hat er sich nur ausgedacht.",
+        "exampleEn": "He just made the story up.",
+        "note": "sich (Dat.) etwas ausdenken",
+        "level": "A2",
+        "forms": {
+          "praes": "denkt sich aus",
+          "praet": "dachte sich aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bedenken",
+        "sub": "hat bedacht",
+        "english": "to consider, to bear in mind",
+        "example": "Du musst auch die Kosten bedenken.",
+        "exampleEn": "You also have to consider the costs.",
+        "level": "B1",
+        "forms": {
+          "praes": "bedenkt",
+          "praet": "bedachte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·denken",
+        "sub": "hat umgedacht",
+        "english": "to rethink, to change one's thinking",
+        "example": "Beim Klima müssen wir alle umdenken.",
+        "exampleEn": "We all have to rethink when it comes to the climate.",
+        "level": "B1",
+        "forms": {
+          "praes": "denkt um",
+          "praet": "dachte um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·fragen",
+        "sub": "hat nachgefragt",
+        "english": "to ask (again), to enquire",
+        "example": "Ich muss beim Amt nachfragen.",
+        "exampleEn": "I have to enquire at the office.",
+        "level": "A2",
+        "forms": {
+          "praes": "fragt nach",
+          "praet": "fragte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "befragen",
+        "sub": "hat befragt",
+        "english": "to question, to survey",
+        "example": "Die Polizei hat die Zeugen befragt.",
+        "exampleEn": "The police questioned the witnesses.",
+        "note": "die Befragung = survey",
+        "level": "B1",
+        "forms": {
+          "praes": "befragt",
+          "praet": "befragte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·fragen",
+        "sub": "hat angefragt",
+        "english": "to enquire (formally)",
+        "example": "Ich habe bei der Firma wegen eines Praktikums angefragt.",
+        "exampleEn": "I enquired at the company about an internship.",
+        "note": "die Anfrage = enquiry",
+        "level": "B1",
+        "forms": {
+          "praes": "fragt an",
+          "praet": "fragte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·fragen",
+        "sub": "hat abgefragt",
+        "english": "to test (sb on vocabulary); to query",
+        "example": "Kannst du mich die Vokabeln abfragen?",
+        "exampleEn": "Can you test me on the vocabulary?",
+        "level": "B1",
+        "forms": {
+          "praes": "fragt ab",
+          "praet": "fragte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·tragen",
+        "sub": "hat eingetragen",
+        "english": "to enter (in a form, a list)",
+        "example": "Bitte hier den Namen eintragen.",
+        "exampleEn": "Please enter the name here.",
+        "level": "A2",
+        "forms": {
+          "praes": "trägt ein",
+          "praet": "trug ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vertragen",
+        "sub": "hat vertragen",
+        "english": "to tolerate (food, heat)",
+        "example": "Ich vertrage keine Milch.",
+        "exampleEn": "I can't tolerate milk.",
+        "note": "sich vertragen = to get on (with sb)",
+        "level": "A2",
+        "forms": {
+          "praes": "verträgt",
+          "praet": "vertrug"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ertragen",
+        "sub": "hat ertragen",
+        "english": "to bear, to endure",
+        "example": "Ich kann den Lärm nicht mehr ertragen.",
+        "exampleEn": "I can't bear the noise any more.",
+        "level": "B1",
+        "forms": {
+          "praes": "erträgt",
+          "praet": "ertrug"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·tragen",
+        "sub": "hat aufgetragen",
+        "english": "to apply (cream, paint)",
+        "example": "Du musst die Creme zweimal am Tag auftragen.",
+        "exampleEn": "You have to apply the cream twice a day.",
+        "level": "B1",
+        "forms": {
+          "praes": "trägt auf",
+          "praet": "trug auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·tragen",
+        "sub": "hat vorgetragen",
+        "english": "to present, to recite",
+        "example": "Morgen muss ich mein Referat vortragen.",
+        "exampleEn": "Tomorrow I have to give my presentation.",
+        "note": "der Vortrag = talk, presentation",
+        "level": "B1",
+        "forms": {
+          "praes": "trägt vor",
+          "praet": "trug vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·teilen",
+        "sub": "hat mitgeteilt",
+        "english": "to inform, to tell (officially)",
+        "example": "Sie müssen uns Ihre neue Adresse mitteilen.",
+        "exampleEn": "You have to inform us of your new address.",
+        "note": "+ Dativ · die Mitteilung",
+        "level": "A2",
+        "forms": {
+          "praes": "teilt mit",
+          "praet": "teilte mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·teilen",
+        "sub": "hat aufgeteilt",
+        "english": "to divide up, to split",
+        "example": "Wir haben die Kosten aufgeteilt.",
+        "exampleEn": "We split the costs.",
+        "level": "A2",
+        "forms": {
+          "praes": "teilt auf",
+          "praet": "teilte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·teilen",
+        "sub": "hat eingeteilt",
+        "english": "to divide (into); to plan (time)",
+        "example": "Du musst dir die Zeit gut einteilen.",
+        "exampleEn": "You have to plan your time well.",
+        "level": "B1",
+        "forms": {
+          "praes": "teilt ein",
+          "praet": "teilte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verbieten",
+        "sub": "hat verboten",
+        "english": "to forbid, to ban",
+        "example": "Der Arzt hat mir das Rauchen verboten.",
+        "exampleEn": "The doctor told me not to smoke.",
+        "note": "↔ erlauben · verboten = not allowed",
+        "level": "A2",
+        "forms": {
+          "praes": "verbietet",
+          "praet": "verbot"
+        }
+      },
+      {
+        "type": "v",
+        "front": "durch·lesen",
+        "sub": "hat durchgelesen",
+        "english": "to read through",
+        "example": "Bitte den Vertrag genau durchlesen!",
+        "exampleEn": "Please read the contract through carefully!",
+        "level": "A2",
+        "forms": {
+          "praes": "liest durch",
+          "praet": "las durch"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·lesen",
+        "sub": "hat nachgelesen",
+        "english": "to look up, to check (in a text)",
+        "example": "Das kannst du im Wörterbuch nachlesen.",
+        "exampleEn": "You can look that up in the dictionary.",
+        "level": "B1",
+        "forms": {
+          "praes": "liest nach",
+          "praet": "las nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·lesen",
+        "sub": "hat abgelesen",
+        "english": "to read (a meter, from notes)",
+        "example": "Wir müssen den Stromzähler ablesen.",
+        "exampleEn": "We have to read the electricity meter.",
+        "level": "B1",
+        "forms": {
+          "praes": "liest ab",
+          "praet": "las ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·schlagen",
+        "sub": "hat nachgeschlagen",
+        "english": "to look up (in a book)",
+        "example": "Du kannst das Wort im Wörterbuch nachschlagen.",
+        "exampleEn": "You can look the word up in the dictionary.",
+        "level": "A2",
+        "forms": {
+          "praes": "schlägt nach",
+          "praet": "schlug nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·schlagen",
+        "sub": "hat zugeschlagen",
+        "english": "to slam (a door); to strike",
+        "example": "Er hat die Tür laut zugeschlagen.",
+        "exampleEn": "He slammed the door loudly.",
+        "level": "B1",
+        "forms": {
+          "praes": "schlägt zu",
+          "praet": "schlug zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·schlagen",
+        "sub": "hat aufgeschlagen",
+        "english": "to open (a book)",
+        "example": "Bitte das Buch auf Seite 20 aufschlagen.",
+        "exampleEn": "Please open the book at page 20.",
+        "level": "B1",
+        "forms": {
+          "praes": "schlägt auf",
+          "praet": "schlug auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bauen",
+        "sub": "hat gebaut",
+        "english": "to build",
+        "example": "Meine Eltern bauen ein Haus.",
+        "exampleEn": "My parents are building a house.",
+        "level": "A1",
+        "forms": {
+          "praes": "baut",
+          "praet": "baute"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·bauen",
+        "sub": "hat abgebaut",
+        "english": "to take down, to dismantle; to reduce",
+        "example": "Morgen müssen wir das Zelt abbauen.",
+        "exampleEn": "Tomorrow we have to take down the tent.",
+        "note": "↔ aufbauen",
+        "level": "A2",
+        "forms": {
+          "praes": "baut ab",
+          "praet": "baute ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·bauen",
+        "sub": "hat umgebaut",
+        "english": "to convert, to rebuild",
+        "example": "Wir haben die Küche umgebaut.",
+        "exampleEn": "We've redone the kitchen.",
+        "level": "A2",
+        "forms": {
+          "praes": "baut um",
+          "praet": "baute um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·bauen",
+        "sub": "hat angebaut",
+        "english": "to grow (vegetables); to add on (a building)",
+        "example": "Wir wollen im Garten Gemüse anbauen.",
+        "exampleEn": "We want to grow vegetables in the garden.",
+        "level": "B1",
+        "forms": {
+          "praes": "baut an",
+          "praet": "baute an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·bauen",
+        "sub": "hat ausgebaut",
+        "english": "to extend, to expand",
+        "example": "Die Stadt will das Radwegnetz ausbauen.",
+        "exampleEn": "The city wants to expand the cycle path network.",
+        "level": "B1",
+        "forms": {
+          "praes": "baut aus",
+          "praet": "baute aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·schicken",
+        "sub": "hat zurückgeschickt",
+        "english": "to send back",
+        "example": "Ich muss die Schuhe zurückschicken.",
+        "exampleEn": "I have to send the shoes back.",
+        "level": "A2",
+        "forms": {
+          "praes": "schickt zurück",
+          "praet": "schickte zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "weiter·schicken",
+        "sub": "hat weitergeschickt",
+        "english": "to forward",
+        "example": "Kannst du mir die E-Mail weiterschicken?",
+        "exampleEn": "Can you forward the e-mail to me?",
+        "note": "= weiterleiten",
+        "level": "A2",
+        "forms": {
+          "praes": "schickt weiter",
+          "praet": "schickte weiter"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verschicken",
+        "sub": "hat verschickt",
+        "english": "to send out (many)",
+        "example": "Wir haben die Einladungen schon verschickt.",
+        "exampleEn": "We've already sent out the invitations.",
+        "level": "B1",
+        "forms": {
+          "praes": "verschickt",
+          "praet": "verschickte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "füllen",
+        "sub": "hat gefüllt",
+        "english": "to fill",
+        "example": "Kannst du die Gläser füllen?",
+        "exampleEn": "Can you fill the glasses?",
+        "level": "A2",
+        "forms": {
+          "praes": "füllt",
+          "praet": "füllte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·füllen",
+        "sub": "hat aufgefüllt",
+        "english": "to fill up, to top up",
+        "example": "Kannst du die Wasserflasche auffüllen?",
+        "exampleEn": "Can you fill up the water bottle?",
+        "level": "A2",
+        "forms": {
+          "praes": "füllt auf",
+          "praet": "füllte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·füllen",
+        "sub": "hat eingefüllt",
+        "english": "to pour in, to put in",
+        "example": "Hier musst du das Waschmittel einfüllen.",
+        "exampleEn": "You have to put the detergent in here.",
+        "level": "B1",
+        "forms": {
+          "praes": "füllt ein",
+          "praet": "füllte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erfüllen",
+        "sub": "hat erfüllt",
+        "english": "to fulfil, to meet (requirements)",
+        "example": "Leider erfüllen Sie die Voraussetzungen nicht.",
+        "exampleEn": "Unfortunately you don't meet the requirements.",
+        "note": "sich einen Traum erfüllen = to make a dream come true",
+        "level": "B1",
+        "forms": {
+          "praes": "erfüllt",
+          "praet": "erfüllte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "empfangen",
+        "sub": "hat empfangen",
+        "english": "to receive (guests, a signal)",
+        "example": "Hier kann ich kein Radio empfangen.",
+        "exampleEn": "I can't get any radio here.",
+        "note": "der Empfang = reception",
+        "level": "B1",
+        "forms": {
+          "praes": "empfängt",
+          "praet": "empfing"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·fangen",
+        "sub": "hat aufgefangen",
+        "english": "to catch (sth falling)",
+        "example": "Ich konnte das Glas gerade noch auffangen.",
+        "exampleEn": "I just managed to catch the glass.",
+        "level": "B1",
+        "forms": {
+          "praes": "fängt auf",
+          "praet": "fing auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·treten",
+        "sub": "ist eingetreten",
+        "english": "to enter; to join (a club)",
+        "example": "Darf ich eintreten?",
+        "exampleEn": "May I come in?",
+        "note": "in + Akk.: in einen Verein eintreten",
+        "level": "A2",
+        "forms": {
+          "praes": "tritt ein",
+          "praet": "trat ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·treten",
+        "sub": "ist ausgetreten",
+        "english": "to leave (a club, an organisation)",
+        "example": "Er ist aus dem Verein ausgetreten.",
+        "exampleEn": "He left the club.",
+        "level": "B1",
+        "forms": {
+          "praes": "tritt aus",
+          "praet": "trat aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·treten",
+        "sub": "ist aufgetreten",
+        "english": "to perform; to occur",
+        "example": "Heute Abend soll eine bekannte Band auftreten.",
+        "exampleEn": "A well-known band is to perform this evening.",
+        "level": "B1",
+        "forms": {
+          "praes": "tritt auf",
+          "praet": "trat auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "betreten",
+        "sub": "hat betreten",
+        "english": "to enter, to step onto",
+        "example": "Bitte den Rasen nicht betreten!",
+        "exampleEn": "Please keep off the grass!",
+        "note": "Betreten verboten! = No entry!",
+        "level": "B1",
+        "forms": {
+          "praes": "betritt",
+          "praet": "betrat"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vertreten",
+        "sub": "hat vertreten",
+        "english": "to stand in for; to represent",
+        "example": "Wer vertritt Sie im Urlaub?",
+        "exampleEn": "Who is standing in for you on holiday?",
+        "note": "die Vertretung = substitute",
+        "level": "B1",
+        "forms": {
+          "praes": "vertritt",
+          "praet": "vertrat"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·treten",
+        "sub": "ist zurückgetreten",
+        "english": "to step back; to resign",
+        "example": "Der Minister ist zurückgetreten.",
+        "exampleEn": "The minister has resigned.",
+        "level": "B1",
+        "forms": {
+          "praes": "tritt zurück",
+          "praet": "trat zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·brechen",
+        "sub": "hat abgebrochen",
+        "english": "to break off; to stop, to quit",
+        "example": "Sie hat ihr Studium abgebrochen.",
+        "exampleEn": "She dropped out of university.",
+        "level": "A2",
+        "forms": {
+          "praes": "bricht ab",
+          "praet": "brach ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "unterbrechen",
+        "sub": "hat unterbrochen",
+        "english": "to interrupt",
+        "example": "Entschuldigung, darf ich Sie kurz unterbrechen?",
+        "exampleEn": "Excuse me, may I interrupt you for a moment?",
+        "level": "A2",
+        "forms": {
+          "praes": "unterbricht",
+          "praet": "unterbrach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zerbrechen",
+        "sub": "ist zerbrochen",
+        "english": "to break (into pieces)",
+        "example": "Die Tasse ist auf den Boden gefallen und zerbrochen.",
+        "exampleEn": "The cup fell on the floor and broke.",
+        "note": "zer- = to pieces",
+        "level": "A2",
+        "forms": {
+          "praes": "zerbricht",
+          "praet": "zerbrach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·brechen",
+        "sub": "ist eingebrochen",
+        "english": "to break in (burglary)",
+        "example": "Diebe sind in die Wohnung eingebrochen.",
+        "exampleEn": "Thieves broke into the flat.",
+        "note": "der Einbruch = burglary",
+        "level": "B1",
+        "forms": {
+          "praes": "bricht ein",
+          "praet": "brach ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·brechen",
+        "sub": "ist ausgebrochen",
+        "english": "to break out",
+        "example": "In der Küche ist ein Feuer ausgebrochen.",
+        "exampleEn": "A fire broke out in the kitchen.",
+        "level": "B1",
+        "forms": {
+          "praes": "bricht aus",
+          "praet": "brach aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·brechen",
+        "sub": "ist aufgebrochen",
+        "english": "to set off",
+        "example": "Wir müssen um sechs Uhr aufbrechen.",
+        "exampleEn": "We have to set off at six.",
+        "level": "B1",
+        "forms": {
+          "praes": "bricht auf",
+          "praet": "brach auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·hängen",
+        "sub": "hat aufgehängt",
+        "english": "to hang up",
+        "example": "Kannst du die Wäsche aufhängen?",
+        "exampleEn": "Can you hang up the washing?",
+        "note": "on the phone: auflegen",
+        "level": "A2",
+        "forms": {
+          "praes": "hängt auf",
+          "praet": "hängte auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·hängen",
+        "sub": "hat abgehangen",
+        "english": "to depend (on)",
+        "example": "Es kann vom Wetter abhängen.",
+        "exampleEn": "It can depend on the weather.",
+        "note": "von + Dativ: Das hängt davon ab.",
+        "level": "A2",
+        "forms": {
+          "praes": "hängt ab",
+          "praet": "hing ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·hängen",
+        "sub": "hat angehängt",
+        "english": "to attach (a file)",
+        "example": "Ich habe die Datei an die E-Mail angehängt.",
+        "exampleEn": "I've attached the file to the e-mail.",
+        "note": "der Anhang = attachment",
+        "level": "B1",
+        "forms": {
+          "praes": "hängt an",
+          "praet": "hängte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "betreffen",
+        "sub": "hat betroffen",
+        "english": "to concern, to affect",
+        "example": "Die Änderung betrifft alle Mieter.",
+        "exampleEn": "The change affects all tenants.",
+        "note": "Betreff: = Subject: (in a letter, an e-mail)",
+        "level": "B1",
+        "forms": {
+          "praes": "betrifft",
+          "praet": "betraf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·treffen",
+        "sub": "ist eingetroffen",
+        "english": "to arrive (formal)",
+        "example": "Ihr Paket ist heute eingetroffen.",
+        "exampleEn": "Your parcel arrived today.",
+        "level": "B1",
+        "forms": {
+          "praes": "trifft ein",
+          "praet": "traf ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·treffen",
+        "sub": "hat zugetroffen",
+        "english": "to apply, to be true",
+        "example": "Kreuzen Sie an, was zutrifft.",
+        "exampleEn": "Tick what applies.",
+        "note": "auf + Akk.",
+        "level": "B1",
+        "forms": {
+          "praes": "trifft zu",
+          "praet": "traf zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "übertreffen",
+        "sub": "hat übertroffen",
+        "english": "to exceed, to surpass",
+        "example": "Das Ergebnis hat unsere Erwartungen übertroffen.",
+        "exampleEn": "The result exceeded our expectations.",
+        "level": "B1",
+        "forms": {
+          "praes": "übertrifft",
+          "praet": "übertraf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "führen",
+        "sub": "hat geführt",
+        "english": "to lead, to guide; to run (a business)",
+        "example": "Der Weg führt direkt zum See.",
+        "exampleEn": "The path leads straight to the lake.",
+        "level": "A2",
+        "forms": {
+          "praes": "führt",
+          "praet": "führte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·führen",
+        "sub": "hat eingeführt",
+        "english": "to introduce; to import",
+        "example": "Die Firma hat ein neues System eingeführt.",
+        "exampleEn": "The company has introduced a new system.",
+        "note": "die Einführung = introduction",
+        "level": "B1",
+        "forms": {
+          "praes": "führt ein",
+          "praet": "führte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "durch·führen",
+        "sub": "hat durchgeführt",
+        "english": "to carry out",
+        "example": "Wir müssen noch einen Test durchführen.",
+        "exampleEn": "We still have to carry out a test.",
+        "level": "B1",
+        "forms": {
+          "praes": "führt durch",
+          "praet": "führte durch"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·führen",
+        "sub": "hat vorgeführt",
+        "english": "to show, to demonstrate",
+        "example": "Der Verkäufer hat uns das Gerät vorgeführt.",
+        "exampleEn": "The salesperson demonstrated the device to us.",
+        "level": "B1",
+        "forms": {
+          "praes": "führt vor",
+          "praet": "führte vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·führen",
+        "sub": "hat ausgeführt",
+        "english": "to carry out; to take out (the dog)",
+        "example": "Ich muss noch den Hund ausführen.",
+        "exampleEn": "I still have to take the dog out.",
+        "level": "B1",
+        "forms": {
+          "praes": "führt aus",
+          "praet": "führte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "fassen",
+        "sub": "hat gefasst",
+        "english": "to grasp; to believe",
+        "example": "Ich kann es nicht fassen!",
+        "exampleEn": "I can't believe it!",
+        "level": "A2",
+        "forms": {
+          "praes": "fasst",
+          "praet": "fasste"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zusammen·fassen",
+        "sub": "hat zusammengefasst",
+        "english": "to summarise",
+        "example": "Kannst du den Text kurz zusammenfassen?",
+        "exampleEn": "Can you summarise the text briefly?",
+        "note": "die Zusammenfassung = summary",
+        "level": "A2",
+        "forms": {
+          "praes": "fasst zusammen",
+          "praet": "fasste zusammen"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verfassen",
+        "sub": "hat verfasst",
+        "english": "to write (a text, a letter)",
+        "example": "Er hat einen Brief an die Behörde verfasst.",
+        "exampleEn": "He wrote a letter to the authorities.",
+        "note": "der Verfasser = author",
+        "level": "B1",
+        "forms": {
+          "praes": "verfasst",
+          "praet": "verfasste"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·wählen",
+        "sub": "hat ausgewählt",
+        "english": "to choose, to select",
+        "example": "Sie können eine Farbe auswählen.",
+        "exampleEn": "You can choose a colour.",
+        "note": "die Auswahl = choice",
+        "level": "A2",
+        "forms": {
+          "praes": "wählt aus",
+          "praet": "wählte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·wählen",
+        "sub": "hat abgewählt",
+        "english": "to vote out; to drop (a subject)",
+        "example": "Die Bürger haben den Bürgermeister abgewählt.",
+        "exampleEn": "The citizens voted the mayor out.",
+        "level": "B1",
+        "forms": {
+          "praes": "wählt ab",
+          "praet": "wählte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "wieder·wählen",
+        "sub": "hat wiedergewählt",
+        "english": "to re-elect",
+        "example": "Die Leute haben den Präsidenten wiedergewählt.",
+        "exampleEn": "The people re-elected the president.",
+        "level": "B1",
+        "forms": {
+          "praes": "wählt wieder",
+          "praet": "wählte wieder"
+        }
+      },
+      {
+        "type": "v",
+        "front": "kehren",
+        "sub": "hat gekehrt",
+        "english": "to sweep",
+        "example": "Kannst du bitte den Hof kehren?",
+        "exampleEn": "Can you sweep the yard, please?",
+        "note": "= fegen (more in the north)",
+        "level": "A2",
+        "forms": {
+          "praes": "kehrt",
+          "praet": "kehrte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zurück·kehren",
+        "sub": "ist zurückgekehrt",
+        "english": "to return, to come back",
+        "example": "Nach zehn Jahren ist er in seine Heimat zurückgekehrt.",
+        "exampleEn": "After ten years he returned to his home country.",
+        "note": "= zurückkommen (more formal)",
+        "level": "A2",
+        "forms": {
+          "praes": "kehrt zurück",
+          "praet": "kehrte zurück"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·kehren",
+        "sub": "ist umgekehrt",
+        "english": "to turn back",
+        "example": "Der Weg war gesperrt, wir mussten umkehren.",
+        "exampleEn": "The path was closed, we had to turn back.",
+        "note": "umgekehrt = the other way round",
+        "level": "A2",
+        "forms": {
+          "praes": "kehrt um",
+          "praet": "kehrte um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·kehren",
+        "sub": "ist eingekehrt",
+        "english": "to stop (at an inn on the way)",
+        "example": "Nach der Wanderung sind wir in einem Gasthaus eingekehrt.",
+        "exampleEn": "After the hike we stopped at an inn.",
+        "level": "B1",
+        "forms": {
+          "praes": "kehrt ein",
+          "praet": "kehrte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "drücken",
+        "sub": "hat gedrückt",
+        "english": "to press, to push",
+        "example": "Drücken Sie bitte den grünen Knopf.",
+        "exampleEn": "Please press the green button.",
+        "note": "Ich drücke dir die Daumen! = Fingers crossed!",
+        "level": "A2",
+        "forms": {
+          "praes": "drückt",
+          "praet": "drückte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·drücken",
+        "sub": "hat ausgedrückt",
+        "english": "to express; to squeeze (out)",
+        "example": "Ich weiß nicht, wie ich das ausdrücken soll.",
+        "exampleEn": "I don't know how to put it.",
+        "note": "≠ ausdrucken = to print out",
+        "level": "A2",
+        "forms": {
+          "praes": "drückt aus",
+          "praet": "drückte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "bedrücken",
+        "sub": "hat bedrückt",
+        "english": "to depress, to weigh on (sb)",
+        "example": "Was bedrückt dich?",
+        "exampleEn": "What's troubling you?",
+        "level": "B1",
+        "forms": {
+          "praes": "bedrückt",
+          "praet": "bedrückte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "unterdrücken",
+        "sub": "hat unterdrückt",
+        "english": "to suppress, to oppress",
+        "example": "Er konnte ein Lachen nicht unterdrücken.",
+        "exampleEn": "He couldn't hold back a laugh.",
+        "level": "B1",
+        "forms": {
+          "praes": "unterdrückt",
+          "praet": "unterdrückte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "spielen",
+        "sub": "hat gespielt",
+        "english": "to play",
+        "example": "Die Kinder spielen im Garten.",
+        "exampleEn": "The children are playing in the garden.",
+        "level": "A1",
+        "forms": {
+          "praes": "spielt",
+          "praet": "spielte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·spielen",
+        "sub": "hat mitgespielt",
+        "english": "to play along, to join in",
+        "example": "Darf ich mitspielen?",
+        "exampleEn": "Can I play too?",
+        "level": "A2",
+        "forms": {
+          "praes": "spielt mit",
+          "praet": "spielte mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·spielen",
+        "sub": "hat vorgespielt",
+        "english": "to play (for sb); to pretend",
+        "example": "Kannst du uns etwas auf der Gitarre vorspielen?",
+        "exampleEn": "Can you play us something on the guitar?",
+        "level": "B1",
+        "forms": {
+          "praes": "spielt vor",
+          "praet": "spielte vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·spielen",
+        "sub": "hat abgespielt",
+        "english": "to play (a recording)",
+        "example": "Der Laptop kann das Video nicht abspielen.",
+        "exampleEn": "The laptop can't play the video.",
+        "note": "sich abspielen = to happen",
+        "level": "B1",
+        "forms": {
+          "praes": "spielt ab",
+          "praet": "spielte ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·essen",
+        "sub": "hat aufgegessen",
+        "english": "to eat up",
+        "example": "Du musst nicht alles aufessen.",
+        "exampleEn": "You don't have to eat it all up.",
+        "level": "A2",
+        "forms": {
+          "praes": "isst auf",
+          "praet": "aß auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "mit·essen",
+        "sub": "hat mitgegessen",
+        "english": "to eat with (sb), to join for a meal",
+        "example": "Möchtest du bei uns mitessen?",
+        "exampleEn": "Would you like to eat with us?",
+        "level": "A2",
+        "forms": {
+          "praes": "isst mit",
+          "praet": "aß mit"
+        }
+      },
+      {
+        "type": "v",
+        "front": "weg·essen",
+        "sub": "hat weggegessen",
+        "english": "to eat (sb else's food)",
+        "example": "Wer hat meine Schokolade weggegessen?",
+        "exampleEn": "Who ate my chocolate?",
+        "level": "B1",
+        "forms": {
+          "praes": "isst weg",
+          "praet": "aß weg"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·trinken",
+        "sub": "hat ausgetrunken",
+        "english": "to drink up, to finish (a drink)",
+        "example": "Ich möchte noch schnell meinen Kaffee austrinken.",
+        "exampleEn": "I'd like to quickly finish my coffee.",
+        "level": "A2",
+        "forms": {
+          "praes": "trinkt aus",
+          "praet": "trank aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "betrinken (sich)",
+        "sub": "hat sich betrunken",
+        "english": "to get drunk",
+        "example": "Auf der Party hat er sich betrunken.",
+        "exampleEn": "He got drunk at the party.",
+        "note": "betrunken = drunk",
+        "level": "B1",
+        "forms": {
+          "praes": "betrinkt sich",
+          "praet": "betrank sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ertrinken",
+        "sub": "ist ertrunken",
+        "english": "to drown",
+        "example": "Im See ist ein Mann fast ertrunken.",
+        "exampleEn": "A man almost drowned in the lake.",
+        "level": "B1",
+        "forms": {
+          "praes": "ertrinkt",
+          "praet": "ertrank"
+        }
+      },
+      {
+        "type": "v",
+        "front": "stecken",
+        "sub": "hat gesteckt",
+        "english": "to put (in), to stick",
+        "example": "Er hat den Brief in den Umschlag gesteckt.",
+        "exampleEn": "He put the letter in the envelope.",
+        "note": "Wo steckst du? = Where are you?",
+        "level": "A2",
+        "forms": {
+          "praes": "steckt",
+          "praet": "steckte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·stecken",
+        "sub": "hat eingesteckt",
+        "english": "to put in one's pocket; to plug in",
+        "example": "Hast du dein Handy eingesteckt?",
+        "exampleEn": "Have you got your phone with you?",
+        "level": "A2",
+        "forms": {
+          "praes": "steckt ein",
+          "praet": "steckte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·stecken",
+        "sub": "hat angesteckt",
+        "english": "to infect; to pin on",
+        "example": "Ich will dich nicht anstecken.",
+        "exampleEn": "I don't want to give it to you.",
+        "note": "ansteckend = contagious",
+        "level": "B1",
+        "forms": {
+          "praes": "steckt an",
+          "praet": "steckte an"
         }
       }
     ]

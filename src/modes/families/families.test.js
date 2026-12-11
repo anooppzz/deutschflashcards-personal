@@ -36,7 +36,7 @@ describe("verb families", () => {
       const ids = familyCardIds(f);
       expect(new Set(ids).size).toBe(ids.length);
       ids.forEach((id) => expect(auxOf(VERB_FORMS.get(id)), id).toMatch(/^(hat|ist)(\/(hat|ist))?$/));
-      expect(f.rows.length).toBeGreaterThanOrEqual(3);
+      expect(f.rows.length).toBeGreaterThanOrEqual(2);
     });
   });
 
