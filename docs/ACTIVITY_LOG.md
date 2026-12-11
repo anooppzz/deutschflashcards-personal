@@ -236,7 +236,7 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   fest·stehen (B1).
 - **14 new families:** finden, raten, reichen, dienen, brauchen, haben, wenden, heben, sorgen,
   fordern, schalten, tauschen, zeigen, fliegen (A1 list: ab·fliegen). 3 🎯 questions each.
-- 47 new cards (14 A2, 33 B1), none in the app before. **Already in the app → linked**:
+- 47 new cards (13 A2, 34 B1), none in the app before. **Already in the app → linked**:
   finden, statt·finden, raten, beraten, erreichen, verdienen, brauchen, gebrauchen,
   verbrauchen, haben, vor·haben, an·haben, wenden, verwenden, zeigen, fliegen, abfliegen.
 - A1 list: every other A1 prefix verb was already in a family. Pairs left as plain cards (only
