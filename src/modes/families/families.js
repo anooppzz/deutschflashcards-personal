@@ -1,10 +1,16 @@
 // Helpers for 🌳 Verbfamilien (FamilyView.jsx, families.test.js).
 
-// "auf·machen" / "anmachen" / "vor·stellen (sich)" against the base verb:
+// "auf·machen" / "anmachen" / "vor·stellen (sich)" / "an·erkennen" against the base verb:
 // { prefix: "auf", rest: "machen", sich: false } - no prefix for the base itself
 export const splitPrefix = (front, base) => {
   const sich = /\(sich\)/.test(front);
-  const bare = front.replace(/\s*\(sich\)/, "").replace(/·/g, "").trim();
+  const plain = front.replace(/\s*\(sich\)/, "").trim();
+  // a dot marks the split itself: an·erkennen → an + erkennen
+  if (plain.includes("·") && plain.replace(/·/g, "").endsWith(base)) {
+    const [prefix, rest] = plain.split("·");
+    return { prefix, rest, sich };
+  }
+  const bare = plain.replace(/·/g, "");
   if (bare !== base && bare.endsWith(base)) return { prefix: bare.slice(0, -base.length), rest: base, sich };
   return { prefix: "", rest: bare, sich };
 };

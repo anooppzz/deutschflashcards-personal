@@ -68,5 +68,6 @@ describe("splitPrefix", () => {
     expect(splitPrefix("gefallen", "fallen").prefix).toBe("ge");
     expect(splitPrefix("vor·stellen (sich)", "stellen")).toEqual({ prefix: "vor", rest: "stellen", sich: true });
     expect(splitPrefix("machen", "machen").prefix).toBe("");
+    expect(splitPrefix("an·erkennen", "kennen")).toEqual({ prefix: "an", rest: "erkennen", sich: false });
   });
 });

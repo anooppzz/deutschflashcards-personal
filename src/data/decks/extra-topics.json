@@ -18371,7 +18371,33 @@
       "sprachen-lernen::nach·sprechen",
       "irregular::versprechen",
       "irregular::rufen",
-      "reisen::anrufen"
+      "reisen::anrufen",
+      "ausbildung::anmelden",
+      "moebel::sagen",
+      "hotel::absagen",
+      "irregular::schlafen",
+      "irregular::einschlafen",
+      "essen-mengen::holen",
+      "reisen::abholen",
+      "sprachen-lernen::wiederholen",
+      "irregular::schließen",
+      "ausbildung::abschließen",
+      "post-pakete::verschließen",
+      "essen::kennen",
+      "inseparable::erkennen",
+      "post-pakete::packen",
+      "post-pakete::ein·packen",
+      "sprachen-lernen::an·schauen",
+      "meintag::aufräumen",
+      "arbeit::leben",
+      "natur-tourismus::erleben",
+      "arbeit::zusammenleben",
+      "haus::ein·leben (sich)",
+      "hotel::passen",
+      "kindheit::auf·passen",
+      "kultur::verpassen",
+      "irregular::werfen",
+      "firma-produkte::weg·werfen"
     ],
     "cards": [
       {
@@ -19336,6 +19362,559 @@
         "forms": {
           "praes": "ruft aus",
           "praet": "rief aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "melden (sich)",
+        "sub": "hat sich gemeldet",
+        "english": "to get in touch; to report",
+        "example": "Bitte melde dich, wenn du angekommen bist.",
+        "exampleEn": "Please get in touch when you've arrived.",
+        "level": "A2",
+        "forms": {
+          "praes": "meldet sich",
+          "praet": "meldete sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ab·melden",
+        "sub": "hat abgemeldet",
+        "english": "to deregister; to cancel (a registration)",
+        "example": "Wenn Sie Deutschland verlassen, müssen Sie sich abmelden.",
+        "exampleEn": "If you leave Germany, you have to deregister.",
+        "note": "↔ anmelden · die Abmeldung",
+        "level": "A2",
+        "forms": {
+          "praes": "meldet ab",
+          "praet": "meldete ab"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·melden",
+        "sub": "hat umgemeldet",
+        "english": "to re-register (a new address, a car)",
+        "example": "Nach dem Umzug musste ich mich ummelden.",
+        "exampleEn": "After the move I had to register my new address.",
+        "level": "A2",
+        "forms": {
+          "praes": "meldet um",
+          "praet": "meldete um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "krank·melden (sich)",
+        "sub": "hat sich krankgemeldet",
+        "english": "to call in sick",
+        "example": "Ich muss mich heute leider krankmelden.",
+        "exampleEn": "Unfortunately I have to call in sick today.",
+        "note": "die Krankmeldung = sick note",
+        "level": "A2",
+        "forms": {
+          "praes": "meldet sich krank",
+          "praet": "meldete sich krank"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·sagen",
+        "sub": "hat zugesagt",
+        "english": "to accept (an invitation)",
+        "example": "Hast du für die Party schon zugesagt?",
+        "exampleEn": "Have you said yes to the party yet?",
+        "note": "↔ absagen",
+        "level": "A2",
+        "forms": {
+          "praes": "sagt zu",
+          "praet": "sagte zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·sagen",
+        "sub": "hat angesagt",
+        "english": "to announce; to forecast",
+        "example": "Im Radio haben sie für morgen Regen angesagt.",
+        "exampleEn": "On the radio they forecast rain for tomorrow.",
+        "note": "Das ist angesagt. = That's trendy.",
+        "level": "B1",
+        "forms": {
+          "praes": "sagt an",
+          "praet": "sagte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "versagen",
+        "sub": "hat versagt",
+        "english": "to fail",
+        "example": "In der Prüfung habe ich leider versagt.",
+        "exampleEn": "Unfortunately I failed in the exam.",
+        "level": "B1",
+        "forms": {
+          "praes": "versagt",
+          "praet": "versagte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·schlafen",
+        "sub": "hat ausgeschlafen",
+        "english": "to sleep in, to get enough sleep",
+        "example": "Am Sonntag kann ich endlich ausschlafen.",
+        "exampleEn": "On Sunday I can finally sleep in.",
+        "note": "Bist du ausgeschlafen? = Have you had enough sleep?",
+        "level": "A2",
+        "forms": {
+          "praes": "schläft aus",
+          "praet": "schlief aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verschlafen",
+        "sub": "hat verschlafen",
+        "english": "to oversleep",
+        "example": "Ich habe heute leider verschlafen.",
+        "exampleEn": "Unfortunately I overslept today.",
+        "level": "A2",
+        "forms": {
+          "praes": "verschläft",
+          "praet": "verschlief"
+        }
+      },
+      {
+        "type": "v",
+        "front": "durch·schlafen",
+        "sub": "hat durchgeschlafen",
+        "english": "to sleep through (the night)",
+        "example": "Das Baby hat endlich durchgeschlafen.",
+        "exampleEn": "The baby finally slept through the night.",
+        "level": "B1",
+        "forms": {
+          "praes": "schläft durch",
+          "praet": "schlief durch"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überschlafen",
+        "sub": "hat überschlafen",
+        "english": "to sleep on (a decision)",
+        "example": "Das muss ich noch einmal überschlafen.",
+        "exampleEn": "I need to sleep on that.",
+        "level": "B1",
+        "forms": {
+          "praes": "überschläft",
+          "praet": "überschlief"
+        }
+      },
+      {
+        "type": "v",
+        "front": "erholen (sich)",
+        "sub": "hat sich erholt",
+        "english": "to recover, to rest",
+        "example": "Im Urlaub habe ich mich gut erholt.",
+        "exampleEn": "I had a good rest on holiday.",
+        "note": "die Erholung = rest, recovery",
+        "level": "A2",
+        "forms": {
+          "praes": "erholt sich",
+          "praet": "erholte sich"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·holen",
+        "sub": "hat nachgeholt",
+        "english": "to make up for, to catch up on",
+        "example": "Den Termin können wir nächste Woche nachholen.",
+        "exampleEn": "We can make up the appointment next week.",
+        "level": "B1",
+        "forms": {
+          "praes": "holt nach",
+          "praet": "holte nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·holen",
+        "sub": "hat eingeholt",
+        "english": "to catch up with",
+        "example": "Lauf schneller, dann kannst du ihn noch einholen!",
+        "exampleEn": "Run faster, then you can still catch up with him!",
+        "level": "B1",
+        "forms": {
+          "praes": "holt ein",
+          "praet": "holte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überholen",
+        "sub": "hat überholt",
+        "english": "to overtake",
+        "example": "Das Auto hat uns rechts überholt.",
+        "exampleEn": "The car overtook us on the right.",
+        "level": "B1",
+        "forms": {
+          "praes": "überholt",
+          "praet": "überholte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "auf·schließen",
+        "sub": "hat aufgeschlossen",
+        "english": "to unlock",
+        "example": "Kannst du bitte die Tür aufschließen?",
+        "exampleEn": "Can you unlock the door, please?",
+        "note": "↔ abschließen, zuschließen",
+        "level": "A2",
+        "forms": {
+          "praes": "schließt auf",
+          "praet": "schloss auf"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·schließen",
+        "sub": "hat zugeschlossen",
+        "english": "to lock",
+        "example": "Hast du die Haustür zugeschlossen?",
+        "exampleEn": "Did you lock the front door?",
+        "note": "= abschließen",
+        "level": "A2",
+        "forms": {
+          "praes": "schließt zu",
+          "praet": "schloss zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "beschließen",
+        "sub": "hat beschlossen",
+        "english": "to decide (officially, together)",
+        "example": "Wir haben beschlossen, nach Berlin zu ziehen.",
+        "exampleEn": "We've decided to move to Berlin.",
+        "level": "B1",
+        "forms": {
+          "praes": "beschließt",
+          "praet": "beschloss"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·schließen",
+        "sub": "hat angeschlossen",
+        "english": "to connect, to plug in",
+        "example": "Hast du den Drucker schon angeschlossen?",
+        "exampleEn": "Have you connected the printer yet?",
+        "note": "sich anschließen = to join",
+        "level": "B1",
+        "forms": {
+          "praes": "schließt an",
+          "praet": "schloss an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·kennen (sich)",
+        "sub": "hat sich ausgekannt",
+        "english": "to know one's way around",
+        "example": "Kennst du dich hier gut aus?",
+        "exampleEn": "Do you know your way around here?",
+        "note": "sich auskennen in/mit + Dativ",
+        "level": "A2",
+        "forms": {
+          "praes": "kennt sich aus",
+          "praet": "kannte sich aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·erkennen",
+        "sub": "hat anerkannt",
+        "english": "to recognise (officially), to accept",
+        "example": "Mein Abschluss wurde in Deutschland anerkannt.",
+        "exampleEn": "My degree was recognised in Germany.",
+        "note": "die Anerkennung",
+        "level": "B1",
+        "forms": {
+          "praes": "erkennt an",
+          "praet": "erkannte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·packen",
+        "sub": "hat ausgepackt",
+        "english": "to unpack, to unwrap",
+        "example": "Hast du deinen Koffer schon ausgepackt?",
+        "exampleEn": "Have you unpacked your suitcase yet?",
+        "note": "↔ einpacken",
+        "level": "A2",
+        "forms": {
+          "praes": "packt aus",
+          "praet": "packte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zusammen·packen",
+        "sub": "hat zusammengepackt",
+        "english": "to pack up",
+        "example": "Wir müssen noch unsere Sachen zusammenpacken.",
+        "exampleEn": "We still have to pack up our things.",
+        "level": "A2",
+        "forms": {
+          "praes": "packt zusammen",
+          "praet": "packte zusammen"
+        }
+      },
+      {
+        "type": "v",
+        "front": "verpacken",
+        "sub": "hat verpackt",
+        "english": "to pack, to wrap (for sending)",
+        "example": "Das Paket war gut verpackt.",
+        "exampleEn": "The parcel was well packed.",
+        "note": "die Verpackung = packaging",
+        "level": "B1",
+        "forms": {
+          "praes": "verpackt",
+          "praet": "verpackte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·packen",
+        "sub": "hat angepackt",
+        "english": "to tackle; to lend a hand",
+        "example": "Beim Umzug haben alle mit angepackt.",
+        "exampleEn": "Everybody lent a hand with the move.",
+        "level": "B1",
+        "forms": {
+          "praes": "packt an",
+          "praet": "packte an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "schauen",
+        "sub": "hat geschaut",
+        "english": "to look, to watch",
+        "example": "Schau mal, da drüben ist der Bahnhof!",
+        "exampleEn": "Look, the station is over there!",
+        "note": "= gucken, sehen (more in the south, A, CH)",
+        "level": "A2",
+        "forms": {
+          "praes": "schaut",
+          "praet": "schaute"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zu·schauen",
+        "sub": "hat zugeschaut",
+        "english": "to watch (sb doing sth)",
+        "example": "Darf ich beim Training zuschauen?",
+        "exampleEn": "May I watch the training?",
+        "note": "+ Dativ: Ich schaue dir zu.",
+        "level": "A2",
+        "forms": {
+          "praes": "schaut zu",
+          "praet": "schaute zu"
+        }
+      },
+      {
+        "type": "v",
+        "front": "nach·schauen",
+        "sub": "hat nachgeschaut",
+        "english": "to check, to look up",
+        "example": "Ich muss schnell im Internet nachschauen.",
+        "exampleEn": "I have to quickly look it up online.",
+        "note": "= nachsehen",
+        "level": "A2",
+        "forms": {
+          "praes": "schaut nach",
+          "praet": "schaute nach"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·schauen (sich)",
+        "sub": "hat sich umgeschaut",
+        "english": "to look around",
+        "example": "Ich möchte mich nur ein bisschen umschauen.",
+        "exampleEn": "I'd just like to have a look around.",
+        "note": "In a shop: Ich schaue mich nur um.",
+        "level": "A2",
+        "forms": {
+          "praes": "schaut sich um",
+          "praet": "schaute sich um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "durchschauen",
+        "sub": "hat durchschaut",
+        "english": "to see through (sb, a trick)",
+        "example": "Ich habe seinen Trick sofort durchschaut.",
+        "exampleEn": "I saw through his trick at once.",
+        "level": "B1",
+        "forms": {
+          "praes": "durchschaut",
+          "praet": "durchschaute"
+        }
+      },
+      {
+        "type": "v",
+        "front": "räumen",
+        "sub": "hat geräumt",
+        "english": "to clear (away), to vacate",
+        "example": "Wir müssen die Wohnung bis Freitag räumen.",
+        "exampleEn": "We have to vacate the flat by Friday.",
+        "level": "A2",
+        "forms": {
+          "praes": "räumt",
+          "praet": "räumte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·räumen",
+        "sub": "hat eingeräumt",
+        "english": "to put away; to fill (a cupboard)",
+        "example": "Kannst du die Spülmaschine einräumen?",
+        "exampleEn": "Can you load the dishwasher?",
+        "level": "A2",
+        "forms": {
+          "praes": "räumt ein",
+          "praet": "räumte ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "aus·räumen",
+        "sub": "hat ausgeräumt",
+        "english": "to clear out; to unload",
+        "example": "Ich muss noch die Spülmaschine ausräumen.",
+        "exampleEn": "I still have to unload the dishwasher.",
+        "note": "↔ einräumen",
+        "level": "A2",
+        "forms": {
+          "praes": "räumt aus",
+          "praet": "räumte aus"
+        }
+      },
+      {
+        "type": "v",
+        "front": "weg·räumen",
+        "sub": "hat weggeräumt",
+        "english": "to put away, to clear away",
+        "example": "Kannst du bitte deine Schuhe wegräumen?",
+        "exampleEn": "Can you put your shoes away, please?",
+        "level": "A2",
+        "forms": {
+          "praes": "räumt weg",
+          "praet": "räumte weg"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·räumen",
+        "sub": "hat umgeräumt",
+        "english": "to rearrange (furniture)",
+        "example": "Wir haben das Wohnzimmer umgeräumt.",
+        "exampleEn": "We've rearranged the living room.",
+        "level": "B1",
+        "forms": {
+          "praes": "räumt um",
+          "praet": "räumte um"
+        }
+      },
+      {
+        "type": "v",
+        "front": "überleben",
+        "sub": "hat überlebt",
+        "english": "to survive",
+        "example": "Alle Passagiere haben den Unfall überlebt.",
+        "exampleEn": "All the passengers survived the accident.",
+        "level": "B1",
+        "forms": {
+          "praes": "überlebt",
+          "praet": "überlebte"
+        }
+      },
+      {
+        "type": "v",
+        "front": "zusammen·passen",
+        "sub": "hat zusammengepasst",
+        "english": "to go together, to match",
+        "example": "Die Farben passen gut zusammen.",
+        "exampleEn": "The colours go well together.",
+        "level": "A2",
+        "forms": {
+          "praes": "passt zusammen",
+          "praet": "passte zusammen"
+        }
+      },
+      {
+        "type": "v",
+        "front": "an·passen (sich)",
+        "sub": "hat sich angepasst",
+        "english": "to adapt, to adjust",
+        "example": "Man muss sich an das neue Land anpassen.",
+        "exampleEn": "You have to adapt to the new country.",
+        "note": "an + Akkusativ",
+        "level": "B1",
+        "forms": {
+          "praes": "passt sich an",
+          "praet": "passte sich an"
+        }
+      },
+      {
+        "type": "v",
+        "front": "ein·werfen",
+        "sub": "hat eingeworfen",
+        "english": "to post (a letter); to throw in",
+        "example": "Kannst du den Brief in den Briefkasten einwerfen?",
+        "exampleEn": "Can you post the letter in the letterbox?",
+        "level": "A2",
+        "forms": {
+          "praes": "wirft ein",
+          "praet": "warf ein"
+        }
+      },
+      {
+        "type": "v",
+        "front": "vor·werfen",
+        "sub": "hat vorgeworfen",
+        "english": "to accuse, to reproach",
+        "example": "Du kannst mir nichts vorwerfen!",
+        "exampleEn": "You can't accuse me of anything!",
+        "note": "jemandem (Dat.) etwas vorwerfen",
+        "level": "B1",
+        "forms": {
+          "praes": "wirft vor",
+          "praet": "warf vor"
+        }
+      },
+      {
+        "type": "v",
+        "front": "um·werfen",
+        "sub": "hat umgeworfen",
+        "english": "to knock over",
+        "example": "Die Katze hat die Vase umgeworfen.",
+        "exampleEn": "The cat knocked the vase over.",
+        "level": "B1",
+        "forms": {
+          "praes": "wirft um",
+          "praet": "warf um"
         }
       }
     ]

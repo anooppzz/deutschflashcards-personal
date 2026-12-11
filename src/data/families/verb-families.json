@@ -1965,5 +1965,909 @@
         "en": "You can download the app for free."
       }
     ]
+  },
+  {
+    "key": "fam-melden",
+    "verb": "melden",
+    "base": [
+      "verbfamilien::melden (sich)"
+    ],
+    "note": "Important for offices: an·melden, ab·melden, um·melden – die Anmeldung, die Abmeldung.",
+    "rows": [
+      {
+        "cards": [
+          "ausbildung::anmelden"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "sich anmelden · die Anmeldung"
+      },
+      {
+        "cards": [
+          "verbfamilien::ab·melden"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::um·melden"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "um- = change"
+      },
+      {
+        "cards": [
+          "verbfamilien::krank·melden (sich)"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Nach dem Umzug müssen Sie sich beim Bürgeramt ___.",
+        "options": [
+          "ummelden",
+          "abmelden",
+          "krankmelden"
+        ],
+        "answer": "ummelden",
+        "en": "After moving you have to register your new address at the citizens' office."
+      },
+      {
+        "q": "Ich habe Fieber. Ich muss mich heute ___.",
+        "options": [
+          "krankmelden",
+          "anmelden",
+          "ummelden"
+        ],
+        "answer": "krankmelden",
+        "en": "I've got a temperature. I have to call in sick today."
+      },
+      {
+        "q": "Ich möchte mich für den Deutschkurs ___.",
+        "options": [
+          "anmelden",
+          "abmelden",
+          "krankmelden"
+        ],
+        "answer": "anmelden",
+        "en": "I'd like to sign up for the German course."
+      }
+    ]
+  },
+  {
+    "key": "fam-sagen",
+    "verb": "sagen",
+    "base": [
+      "moebel::sagen"
+    ],
+    "note": "ab·sagen ↔ zu·sagen: cancel ↔ accept.",
+    "rows": [
+      {
+        "cards": [
+          "hotel::absagen"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "einen Termin absagen"
+      },
+      {
+        "cards": [
+          "verbfamilien::zu·sagen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::an·sagen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::versagen"
+        ],
+        "sep": false,
+        "guess": true,
+        "tip": "ver- = wrong"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich bin krank und muss den Termin leider ___.",
+        "options": [
+          "absagen",
+          "zusagen",
+          "ansagen"
+        ],
+        "answer": "absagen",
+        "en": "I'm ill and unfortunately have to cancel the appointment."
+      },
+      {
+        "q": "Danke für die Einladung! Ich ___ gern zu.",
+        "options": [
+          "sage",
+          "sage ab",
+          "sage an"
+        ],
+        "answer": "sage",
+        "en": "Thanks for the invitation! I'm happy to accept."
+      },
+      {
+        "q": "Im Wetterbericht haben sie Schnee ___.",
+        "options": [
+          "angesagt",
+          "abgesagt",
+          "zugesagt"
+        ],
+        "answer": "angesagt",
+        "en": "The weather report forecast snow."
+      }
+    ]
+  },
+  {
+    "key": "fam-schlafen",
+    "verb": "schlafen",
+    "base": [
+      "irregular::schlafen"
+    ],
+    "note": "ein·schlafen takes ist (you fall into sleep) – the other schlafen verbs take hat.",
+    "rows": [
+      {
+        "cards": [
+          "irregular::einschlafen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·schlafen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::verschlafen"
+        ],
+        "sep": false,
+        "guess": true,
+        "tip": "ver- = wrong"
+      },
+      {
+        "cards": [
+          "verbfamilien::durch·schlafen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::überschlafen"
+        ],
+        "sep": false,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Der Film war so langweilig, ich bin fast ___.",
+        "options": [
+          "eingeschlafen",
+          "verschlafen",
+          "überschlafen"
+        ],
+        "answer": "eingeschlafen",
+        "en": "The film was so boring, I almost fell asleep."
+      },
+      {
+        "q": "Mein Wecker hat nicht geklingelt, ich habe ___.",
+        "options": [
+          "verschlafen",
+          "eingeschlafen",
+          "schlafen"
+        ],
+        "answer": "verschlafen",
+        "en": "My alarm didn't go off, I overslept."
+      },
+      {
+        "q": "Morgen ist Sonntag, da kann ich endlich ___!",
+        "options": [
+          "ausschlafen",
+          "einschlafen",
+          "verschlafen"
+        ],
+        "answer": "ausschlafen",
+        "en": "Tomorrow is Sunday, so I can finally sleep in!"
+      }
+    ]
+  },
+  {
+    "key": "fam-holen",
+    "verb": "holen",
+    "base": [
+      "essen-mengen::holen"
+    ],
+    "note": "wiederholen (repeat) doesn't split: Ich wiederhole. · sich erholen = to rest.",
+    "rows": [
+      {
+        "cards": [
+          "reisen::abholen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "sprachen-lernen::wiederholen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "Ich wiederhole."
+      },
+      {
+        "cards": [
+          "verbfamilien::erholen (sich)"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::nach·holen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::ein·holen"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::überholen"
+        ],
+        "sep": false,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich ___ dich um acht Uhr am Bahnhof ab.",
+        "options": [
+          "hole",
+          "wiederhole",
+          "erhole"
+        ],
+        "answer": "hole",
+        "en": "I'll pick you up at the station at eight."
+      },
+      {
+        "q": "Können Sie das bitte ___? Ich habe es nicht verstanden.",
+        "options": [
+          "wiederholen",
+          "abholen",
+          "erholen"
+        ],
+        "answer": "wiederholen",
+        "en": "Could you repeat that, please? I didn't understand it."
+      },
+      {
+        "q": "Nach der Arbeit muss ich mich erst mal ___.",
+        "options": [
+          "erholen",
+          "abholen",
+          "wiederholen"
+        ],
+        "answer": "erholen",
+        "en": "After work I need to rest first."
+      }
+    ]
+  },
+  {
+    "key": "fam-schließen",
+    "verb": "schließen",
+    "base": [
+      "irregular::schließen"
+    ],
+    "note": "ab·schließen and zu·schließen = lock · auf·schließen = unlock.",
+    "rows": [
+      {
+        "cards": [
+          "ausbildung::abschließen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "die Tür / eine Ausbildung abschließen"
+      },
+      {
+        "cards": [
+          "verbfamilien::auf·schließen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::zu·schließen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "post-pakete::verschließen"
+        ],
+        "sep": false,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::beschließen"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::an·schließen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich habe meinen Schlüssel vergessen. Kannst du mir die Tür ___?",
+        "options": [
+          "aufschließen",
+          "abschließen",
+          "beschließen"
+        ],
+        "answer": "aufschließen",
+        "en": "I've forgotten my key. Can you unlock the door for me?"
+      },
+      {
+        "q": "Wir ___, im Sommer nach Spanien zu fahren.",
+        "options": [
+          "beschließen",
+          "schließen",
+          "verschließen"
+        ],
+        "answer": "beschließen",
+        "en": "We decide to go to Spain in the summer."
+      },
+      {
+        "q": "Er hat seine Ausbildung letztes Jahr ___.",
+        "options": [
+          "abgeschlossen",
+          "aufgeschlossen",
+          "angeschlossen"
+        ],
+        "answer": "abgeschlossen",
+        "en": "He finished his training last year."
+      }
+    ]
+  },
+  {
+    "key": "fam-kennen",
+    "verb": "kennen",
+    "base": [
+      "essen::kennen"
+    ],
+    "note": "kennen·lernen = to get to know (kennen + lernen) · erkennen = to recognise.",
+    "rows": [
+      {
+        "cards": [
+          "inseparable::erkennen"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·kennen (sich)"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "in / mit + Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::an·erkennen"
+        ],
+        "sep": true,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich habe dich auf dem Foto sofort ___.",
+        "options": [
+          "erkannt",
+          "gekannt",
+          "anerkannt"
+        ],
+        "answer": "erkannt",
+        "en": "I recognised you in the photo at once."
+      },
+      {
+        "q": "Kennst du dich in Hamburg ___?",
+        "options": [
+          "aus",
+          "an",
+          "er"
+        ],
+        "answer": "aus",
+        "en": "Do you know your way around Hamburg?"
+      },
+      {
+        "q": "Woher ___ ihr euch?",
+        "options": [
+          "kennt",
+          "erkennt",
+          "kennt aus"
+        ],
+        "answer": "kennt",
+        "en": "How do you know each other?"
+      }
+    ]
+  },
+  {
+    "key": "fam-packen",
+    "verb": "packen",
+    "base": [
+      "post-pakete::packen"
+    ],
+    "note": "ein·packen ↔ aus·packen: pack / wrap ↔ unpack / unwrap.",
+    "rows": [
+      {
+        "cards": [
+          "post-pakete::ein·packen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·packen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::zusammen·packen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::verpacken"
+        ],
+        "sep": false,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::an·packen"
+        ],
+        "sep": true,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ich muss noch meinen Koffer ___. Wir fahren morgen.",
+        "options": [
+          "packen",
+          "auspacken",
+          "anpacken"
+        ],
+        "answer": "packen",
+        "en": "I still have to pack my suitcase. We're leaving tomorrow."
+      },
+      {
+        "q": "Wir sind gerade angekommen und packen jetzt ___.",
+        "options": [
+          "aus",
+          "an",
+          "ver"
+        ],
+        "answer": "aus",
+        "en": "We've just arrived and are unpacking now."
+      },
+      {
+        "q": "Kannst du das Geschenk schön ___?",
+        "options": [
+          "einpacken",
+          "auspacken",
+          "anpacken"
+        ],
+        "answer": "einpacken",
+        "en": "Can you wrap the present nicely?"
+      }
+    ]
+  },
+  {
+    "key": "fam-schauen",
+    "verb": "schauen",
+    "base": [
+      "verbfamilien::schauen"
+    ],
+    "note": "schauen = gucken = sehen (schauen is more common in the south, A and CH).",
+    "rows": [
+      {
+        "cards": [
+          "sprachen-lernen::an·schauen"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "sich etwas anschauen"
+      },
+      {
+        "cards": [
+          "verbfamilien::zu·schauen"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "+ Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::nach·schauen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::um·schauen (sich)"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::durchschauen"
+        ],
+        "sep": false,
+        "guess": false
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Danke, ich brauche keine Hilfe. Ich schaue mich nur ___.",
+        "options": [
+          "um",
+          "an",
+          "zu"
+        ],
+        "answer": "um",
+        "en": "Thanks, I don't need any help. I'm just looking around."
+      },
+      {
+        "q": "Hast du den Film schon ___?",
+        "options": [
+          "angeschaut",
+          "zugeschaut",
+          "umgeschaut"
+        ],
+        "answer": "angeschaut",
+        "en": "Have you watched the film yet?"
+      },
+      {
+        "q": "Ich weiß die Adresse nicht. Ich muss ___.",
+        "options": [
+          "nachschauen",
+          "zuschauen",
+          "umschauen"
+        ],
+        "answer": "nachschauen",
+        "en": "I don't know the address. I have to look it up."
+      }
+    ]
+  },
+  {
+    "key": "fam-räumen",
+    "verb": "räumen",
+    "base": [
+      "verbfamilien::räumen"
+    ],
+    "note": "ein·räumen ↔ aus·räumen: put in ↔ take out (dishwasher, cupboard).",
+    "rows": [
+      {
+        "cards": [
+          "meintag::aufräumen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::ein·räumen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::aus·räumen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::weg·räumen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::um·räumen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Dein Zimmer ist chaotisch. Räum es bitte ___!",
+        "options": [
+          "auf",
+          "ein",
+          "an"
+        ],
+        "answer": "auf",
+        "en": "Your room is chaotic. Please tidy it up!"
+      },
+      {
+        "q": "Das Geschirr ist sauber. Kannst du die Spülmaschine ___?",
+        "options": [
+          "ausräumen",
+          "aufräumen",
+          "umräumen"
+        ],
+        "answer": "ausräumen",
+        "en": "The dishes are clean. Can you unload the dishwasher?"
+      },
+      {
+        "q": "Die Teller gehören in den Schrank. Kannst du sie ___?",
+        "options": [
+          "einräumen",
+          "ausräumen",
+          "umräumen"
+        ],
+        "answer": "einräumen",
+        "en": "The plates belong in the cupboard. Can you put them away?"
+      }
+    ]
+  },
+  {
+    "key": "fam-leben",
+    "verb": "leben",
+    "base": [
+      "arbeit::leben"
+    ],
+    "note": "erleben = to experience · sich ein·leben = to settle in.",
+    "rows": [
+      {
+        "cards": [
+          "natur-tourismus::erleben",
+          "veranstaltungen::erleben"
+        ],
+        "sep": false,
+        "guess": false
+      },
+      {
+        "cards": [
+          "arbeit::zusammenleben"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "haus::ein·leben (sich)"
+        ],
+        "sep": true,
+        "guess": false
+      },
+      {
+        "cards": [
+          "verbfamilien::überleben"
+        ],
+        "sep": false,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Im Urlaub haben wir viel ___.",
+        "options": [
+          "erlebt",
+          "eingelebt",
+          "überlebt"
+        ],
+        "answer": "erlebt",
+        "en": "We experienced a lot on holiday."
+      },
+      {
+        "q": "Wir sind erst seit einem Monat hier und müssen uns noch ___.",
+        "options": [
+          "einleben",
+          "erleben",
+          "überleben"
+        ],
+        "answer": "einleben",
+        "en": "We've only been here for a month and still have to settle in."
+      },
+      {
+        "q": "Seit drei Jahren ___ Tom und Lisa zusammen.",
+        "options": [
+          "leben",
+          "erleben",
+          "überleben"
+        ],
+        "answer": "leben",
+        "en": "Tom and Lisa have been living together for three years."
+      }
+    ]
+  },
+  {
+    "key": "fam-passen",
+    "verb": "passen",
+    "base": [
+      "hotel::passen"
+    ],
+    "note": "passen = to fit, to suit · auf·passen = to look out · verpassen = to miss.",
+    "rows": [
+      {
+        "cards": [
+          "kindheit::auf·passen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "auf + Akkusativ"
+      },
+      {
+        "cards": [
+          "kultur::verpassen"
+        ],
+        "sep": false,
+        "guess": false,
+        "tip": "den Zug verpassen"
+      },
+      {
+        "cards": [
+          "verbfamilien::zusammen·passen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::an·passen (sich)"
+        ],
+        "sep": true,
+        "guess": true,
+        "tip": "an + Akkusativ"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Beeil dich, sonst ___ wir den Bus!",
+        "options": [
+          "verpassen",
+          "passen",
+          "passen auf"
+        ],
+        "answer": "verpassen",
+        "en": "Hurry up, or we'll miss the bus!"
+      },
+      {
+        "q": "Kannst du heute Abend auf meinen Hund ___?",
+        "options": [
+          "aufpassen",
+          "verpassen",
+          "anpassen"
+        ],
+        "answer": "aufpassen",
+        "en": "Can you look after my dog this evening?"
+      },
+      {
+        "q": "Die Hose ___ mir nicht, sie ist zu klein.",
+        "options": [
+          "passt",
+          "verpasst",
+          "passt auf"
+        ],
+        "answer": "passt",
+        "en": "The trousers don't fit me, they're too small."
+      }
+    ]
+  },
+  {
+    "key": "fam-werfen",
+    "verb": "werfen",
+    "base": [
+      "irregular::werfen"
+    ],
+    "note": "einen Brief ein·werfen = to post a letter.",
+    "rows": [
+      {
+        "cards": [
+          "firma-produkte::weg·werfen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::ein·werfen"
+        ],
+        "sep": true,
+        "guess": true
+      },
+      {
+        "cards": [
+          "verbfamilien::vor·werfen"
+        ],
+        "sep": true,
+        "guess": false,
+        "tip": "+ Dativ"
+      },
+      {
+        "cards": [
+          "verbfamilien::um·werfen"
+        ],
+        "sep": true,
+        "guess": true
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Das Brot ist alt. Ich ___ es weg.",
+        "options": [
+          "werfe",
+          "werfe ein",
+          "werfe um"
+        ],
+        "answer": "werfe",
+        "en": "The bread is old. I'm throwing it away."
+      },
+      {
+        "q": "Ich gehe zur Post und werfe die Briefe ___.",
+        "options": [
+          "ein",
+          "um",
+          "vor"
+        ],
+        "answer": "ein",
+        "en": "I'm going to the post office to post the letters."
+      },
+      {
+        "q": "Vorsicht! Du hast fast das Glas ___.",
+        "options": [
+          "umgeworfen",
+          "eingeworfen",
+          "vorgeworfen"
+        ],
+        "answer": "umgeworfen",
+        "en": "Careful! You almost knocked the glass over."
+      }
+    ]
   }
 ]

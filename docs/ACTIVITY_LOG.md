@@ -39,15 +39,8 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the families on the phone.
-  gehen, sprechen, rufen: done 2026-12-11. Candidates found in the decks (2+ prefix verbs each,
-  not in a family yet), for the learner to choose: holen (ab·holen, wiederholen + sich erholen),
-  schließen (ab·schließen, verschließen + auf·schließen), schlafen (ein·schlafen + verschlafen,
-  aus·schlafen), sagen (ab·sagen + zu·sagen), melden (an·melden + ab·melden, um·melden), kennen
-  (erkennen, kennen·lernen + sich aus·kennen), leben (erleben, zusammen·leben, ein·leben),
-  passen (auf·passen, verpassen), packen (ein·packen + aus·packen), werfen (weg·werfen +
-  ein·werfen), schauen (an·schauen + zu·schauen, nach·schauen), räumen (auf·räumen + ein·räumen,
-  aus·räumen).
+- [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 35 families on the phone.
+  gehen, sprechen, rufen and the 12 families from the deck check: done 2026-12-11.
 
 - [ ] **👄 Pronunciation – learner feedback (2026-12-02):** drills exist for L13–19. Check on the
   phone that the stress in L14, L15 and L19 sounds right in the phone voice.
@@ -229,6 +222,31 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – 🌳 Verbfamilien: 12 more families (35 in all)
+- Asked by the learner ("add all the missing families" – the candidates from the deck check).
+  New: **melden** (an·, ab·, um·, sich krank·melden), **sagen** (ab·, zu·sagen · B1 an·sagen,
+  versagen), **schlafen** (ein·, aus·schlafen, verschlafen · B1 durch·schlafen, überschlafen),
+  **holen** (ab·holen, wiederholen, sich erholen · B1 nach·, ein·holen, überholen),
+  **schließen** (ab·, auf·, zu·schließen, verschließen · B1 beschließen, an·schließen),
+  **kennen** (erkennen, sich aus·kennen · B1 an·erkennen), **packen** (ein·, aus·,
+  zusammen·packen · B1 verpacken, an·packen), **schauen** (an·, zu·, nach·schauen, sich
+  um·schauen · B1 durchschauen), **räumen** (auf·, ein·, aus·, weg·räumen · B1 um·räumen),
+  **leben** (erleben, zusammen·leben, sich ein·leben · B1 überleben), **passen** (auf·passen,
+  verpassen, zusammen·passen · B1 sich an·passen), **werfen** (weg·, ein·werfen · B1 vor·,
+  um·werfen). 3 🎯 questions each.
+- 41 new cards in the 🌳 Verbfamilien chapter (23 A2, 18 B1; new base cards: sich melden,
+  schauen, räumen). **Already in the app → linked** (alsoCards): anmelden, sagen, absagen,
+  schlafen, einschlafen, holen, abholen, wiederholen, schließen, abschließen, verschließen,
+  kennen, erkennen, packen, ein·packen, an·schauen, aufräumen, leben, erleben, zusammenleben,
+  ein·leben (sich), passen, auf·passen, verpassen, werfen, weg·werfen.
+- `families.js splitPrefix`: a dot in the front marks the split (an·erkennen = an + erkennen).
+- Not made into families: kennen·lernen (kennen + lernen, no prefix), and verbs with only one
+  prefix verb in the app (anbieten, vorschlagen, …).
+
+| What | Where to find it |
+|---|---|
+| The new families | ☰ Mehr → 🌳 Verbfamilien (at the end of the list) |
 
 ### 2026-12-11 – 🌳 Verbfamilien: gehen, sprechen, rufen
 - Asked by the learner. Three more families (now 23), each with 3 🎯 questions:
