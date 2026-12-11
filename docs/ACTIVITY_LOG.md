@@ -39,9 +39,10 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 
 ## Pending
 
-- [ ] **Goethe B1 nouns (2026-12-11):** ~767 nouns from the Goethe-Zertifikat B1 list are not in
-  the app. Suggested: themed batches of ~100 (Ämter, Arbeit, Wohnen, Gesundheit first) into
-  📗 Goethe-Wortschatz – only when the learner asks.
+- [ ] **Goethe B1 nouns (2026-12-11):** ~640 nouns from the Goethe-Zertifikat B1 list are still not
+  in the app (list: `docs/ACTIVITY_LOG.md` entry of 2026-12-11; re-extract from the PDF at
+  goethe.de). Done: Ämter & Recht, Arbeit & Beruf. Next suggested: Wohnen, Gesundheit, Verkehr,
+  Medien – one new "(B1)" chapter per theme, only when the learner asks.
 - [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 81 families on the phone.
   gehen, sprechen, rufen, the deck-check, web-check and Goethe-list families: done 2026-12-11.
 
@@ -225,6 +226,32 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
   trainer, Reverse articles, 12 grammar topics, ✏️ Üben, data cleanup, code tidying).
 
 ## Log
+
+### 2026-12-11 – Goethe B1 nouns, batch 1: ⚖️ Ämter & Recht (B1), 🧰 Arbeit & Beruf (B1)
+- Asked by the learner ("add the B1 nouns too, start with Ämter and Arbeit"). From the ~767 B1
+  nouns not in the app, the authorities/law and work ones became **two new chapters**
+  (added 2026-12-11, before 📚 Andere Quellen) instead of growing 📗 Goethe-Wortschatz:
+  - `b1-aemter` ⚖️ **Ämter & Recht (B1)** – 68 nouns: das Amt, die Behörde, der Antrag, der
+    Anspruch, die Unterlagen, die Urkunde, die Frist, die Gebühr, die Mahnung, die Überweisung,
+    das Einschreiben, das Gesetz, die Pflicht, die Voraussetzung, der Strafzettel, der Anwalt,
+    die Botschaft, die Integration, die Wahl, die Regierung, das Bundesland …
+  - `b1-arbeit` 🧰 **Arbeit & Beruf (B1)** – 60 nouns: das Vorstellungsgespräch, die
+    Arbeitserlaubnis, die Teilzeit/Vollzeit, die Überstunde, der Feierabend, der Abschluss, die
+    Weiterbildung, der/die Auszubildende (Azubi in the note), die Abteilung, der Betriebsrat,
+    die Gewerkschaft, der Streik, die Besprechung, die Kantine, der Handwerker, der Hausmeister …
+- All B1, source `Goethe-Wortliste B1`, plurals from the list, male + female form in `sub`.
+  Left out: das Formular (in the app), die Arbeitsstelle (= die Stelle, in the app),
+  der Azubi (a note on der/die Auszubildende).
+- 📰 Lesen: "Ein Brief vom Amt" and "Der erste Arbeitstag".
+- `FlipCard.jsx`: the front's font size now shrinks for long words (460 / longest word, max
+  32px) and can hyphenate (`lang="de"`, `hyphens: auto`) – "das Vorstellungsgespräch" made the
+  card 414px wide on a 360px phone.
+
+| What | Where to find it |
+|---|---|
+| Ämter nouns | 🃏 Lernen → 📚 Themen → ⚖️ Ämter & Recht (B1) (also 🆕 on the start screen) |
+| Arbeit nouns | 🃏 Lernen → 📚 Themen → 🧰 Arbeit & Beruf (B1) |
+| Reading texts | ☰ Mehr → 📰 Lesen → "Ein Brief vom Amt", "Der erste Arbeitstag" |
 
 ### 2026-12-11 – 📗 New chapter Goethe-Wortschatz: 128 A1/A2 nouns from the Goethe lists
 - Asked by the learner ("add A1 and A2 nouns"). The Goethe A1 (Start Deutsch 1) and A2 word

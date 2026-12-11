@@ -16,6 +16,9 @@ import { wordLinks, wordQuestion, wordSubject } from "../engine/lookup";
 const LEVEL_COLOR = { A1: "#5fa85f", A2: "#e0833b", B1: "#a98bd8" };
 const LEVEL_TITLE = { A1: "CEFR A1 (beginner)", A2: "CEFR A2 (elementary)", B1: "CEFR B1 (intermediate)" };
 
+// long nouns (das Vorstellungsgespräch) must fit a 360px phone: smaller type for long words
+const frontFontSize = (text) => Math.min(32, Math.floor(460 / Math.max(1, ...String(text).split(/\s+/).map((w) => w.length))));
+
 function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge, type, gender, deck, cardId, lang = "en", level, source, sources, note, showMarks = true }) {
   const { progress, mark } = useContext(ProgressCtx);
   const { openGrammar, linksFor, returnCard } = useContext(GrammarNavCtx);
@@ -140,7 +143,7 @@ function FlipCard({ front, sub, back, english, example, exampleEn, accent, badge
               }}
             >{level}</span>
           )}
-          <div style={{ fontSize: 32, fontWeight: 700, color: "#f2f5f8", textAlign: "center", lineHeight: 1.2 }}>
+          <div lang="de" style={{ fontSize: frontFontSize(front), fontWeight: 700, color: "#f2f5f8", textAlign: "center", lineHeight: 1.2, maxWidth: "100%", overflowWrap: "anywhere", hyphens: "auto" }}>
             {front}
             <button onClick={stop(() => speak(front, () => setAudioErr(true)))} title="Aussprechen" aria-label={`Aussprechen: ${front}`} style={{ ...iconBtn, fontSize: 18 }}>🔊</button>
           </div>

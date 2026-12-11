@@ -1784,5 +1784,81 @@
     "answer": "richtig"
    }
   ]
+ },
+ {
+  "key": "b1-aemter",
+  "level": "B1",
+  "deck": "b1-aemter",
+  "title": "Ein Brief vom Amt",
+  "paragraphs": [
+   "Leyla wohnt seit einem Jahr in Deutschland. Heute ist ein [[Einschreiben|das Einschreiben]] von der [[Behörde|die Behörde]] gekommen. Sie hat [[Anspruch|der Anspruch]] auf einen Integrationskurs, aber sie muss zuerst einen [[Antrag|der Antrag]] stellen. Die [[Frist|die Frist]] endet in vier Wochen.",
+   "Am Montag geht Leyla zum [[Amt|das Amt]]. Sie hat alle [[Unterlagen|die Unterlagen]] dabei: den Pass, die [[Urkunde|die Urkunde]] von ihrer Hochzeit und eine [[Bestätigung|die Bestätigung]] von ihrem [[Wohnsitz|der Wohnsitz]]. Die Beamtin prüft ihre [[Angaben|die Angabe]] und macht einen [[Stempel|der Stempel]] auf das Formular.",
+   "Der Kurs ist fast kostenlos. Die [[Gebühr|die Gebühr]] ist nur 2,29 Euro pro Stunde, den Rest bezahlt der [[Staat|der Staat]]. Leyla bezahlt per [[Überweisung|die Überweisung]] und hebt die [[Quittung|die Quittung]] gut auf. Ihre [[Muttersprache|die Muttersprache]] ist Türkisch, aber bald ist Deutsch ihre zweite Sprache."
+  ],
+  "en": [
+   "Leyla has been living in Germany for a year. Today a registered letter from the authorities arrived. She is entitled to an integration course, but she first has to submit an application. The deadline ends in four weeks.",
+   "On Monday Leyla goes to the office. She has all her documents with her: her passport, her marriage certificate and a confirmation of her place of residence. The official checks her details and puts a stamp on the form.",
+   "The course is almost free. The fee is only 2.29 euros an hour, the state pays the rest. Leyla pays by bank transfer and keeps the receipt safe. Her mother tongue is Turkish, but soon German will be her second language."
+  ],
+  "questions": [
+   {
+    "q": "Leyla muss den Antrag in vier Wochen stellen.",
+    "en": "Leyla has to submit the application within four weeks.",
+    "answer": "richtig"
+   },
+   {
+    "q": "Was macht die Beamtin auf das Formular?",
+    "en": "What does the official put on the form?",
+    "options": [
+     "eine Unterschrift",
+     "einen Stempel",
+     "eine Quittung"
+    ],
+    "answer": "einen Stempel"
+   },
+   {
+    "q": "Leyla bezahlt den Kurs bar.",
+    "en": "Leyla pays for the course in cash.",
+    "answer": "falsch"
+   }
+  ]
+ },
+ {
+  "key": "b1-arbeit",
+  "level": "B1",
+  "deck": "b1-arbeit",
+  "title": "Der erste Arbeitstag",
+  "paragraphs": [
+   "Nach dem [[Vorstellungsgespräch|das Vorstellungsgespräch]] hat Ahmed die Stelle bekommen. Er arbeitet jetzt in [[Vollzeit|die Vollzeit]] bei einem [[Hersteller|der Hersteller]] von Fahrrädern. Seine [[Abteilung|die Abteilung]] ist für die [[Lieferung|die Lieferung]] zuständig: Sie bringt die [[Ware|die Ware]] zu den Händlern.",
+   "Am ersten Tag zeigt ihm der [[Hausmeister|der Hausmeister]] das Gebäude. Mittags isst Ahmed mit den Kollegen in der [[Kantine|die Kantine]]. Am Nachmittag hat er seine erste [[Besprechung|die Besprechung]]. Die Chefin gibt ihm ihre [[Visitenkarte|die Visitenkarte]] und sagt: „Auf gute [[Zusammenarbeit|die Zusammenarbeit]]!“",
+   "Ahmed möchte später [[Karriere|die Karriere]] machen. Die Firma bezahlt ihm eine [[Weiterbildung|die Weiterbildung]]. Manchmal muss er [[Überstunden|die Überstunde]] machen, aber er hat einen guten Vertrag. Um fünf Uhr hat er [[Feierabend|der Feierabend]] und fährt müde, aber glücklich nach Hause."
+  ],
+  "en": [
+   "After the job interview Ahmed got the job. He now works full-time for a bicycle manufacturer. His department is responsible for delivery: it takes the goods to the dealers.",
+   "On the first day the caretaker shows him the building. At lunchtime Ahmed eats with his colleagues in the canteen. In the afternoon he has his first meeting. The boss gives him her business card and says: \"Here's to good teamwork!\"",
+   "Ahmed wants to have a career later. The company is paying for further training for him. Sometimes he has to do overtime, but he has a good contract. At five o'clock he finishes work and goes home tired but happy."
+  ],
+  "questions": [
+   {
+    "q": "Ahmed arbeitet Teilzeit.",
+    "en": "Ahmed works part-time.",
+    "answer": "falsch"
+   },
+   {
+    "q": "Wo isst Ahmed mittags?",
+    "en": "Where does Ahmed eat at lunchtime?",
+    "options": [
+     "in der Kantine",
+     "im Restaurant",
+     "zu Hause"
+    ],
+    "answer": "in der Kantine"
+   },
+   {
+    "q": "Die Firma bezahlt eine Weiterbildung.",
+    "en": "The company pays for further training.",
+    "answer": "richtig"
+   }
+  ]
  }
 ]
