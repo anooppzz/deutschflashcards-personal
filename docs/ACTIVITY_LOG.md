@@ -40,8 +40,8 @@ verify locally, ask "push it live?", then report the commit shown at the bottom 
 ## Pending
 
 - [ ] **Goethe B1 nouns (2026-12-11):** ~640 nouns from the Goethe-Zertifikat B1 list are still not
-  in the app (list: `docs/ACTIVITY_LOG.md` entry of 2026-12-11; re-extract from the PDF at
-  goethe.de). Done: Ämter & Recht, Arbeit & Beruf. Next suggested: Wohnen, Gesundheit, Verkehr,
+  in the app (not stored: re-extract them from the Goethe-Zertifikat B1 Wortliste PDF on
+  www.goethe.de – allowed in the cloud environment – and compare with all decks). Done: Ämter & Recht, Arbeit & Beruf. Next suggested: Wohnen, Gesundheit, Verkehr,
   Medien – one new "(B1)" chapter per theme, only when the learner asks.
 - [ ] **🌳 Verbfamilien – learner feedback (2026-12-10):** check the 81 families on the phone.
   gehen, sprechen, rufen, the deck-check, web-check and Goethe-list families: done 2026-12-11.
